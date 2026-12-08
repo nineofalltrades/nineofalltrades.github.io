@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090E">
+<title>The Major League &mdash; Week 13 Recap</title>
+<meta name="description" content="TJ leads Mike by 5.26 with nothing left while Mike still has two studs on Monday night, and the lead lasts exactly as long as you would expect. Brian wins by 70 with 38 on the bench, pat posts the lowest score of 2026 in a must-win game, and the Week 14 win-and-in math. Week 13 of The Major League.">
+<link rel="canonical" href="/the-major-league/recap/week-13/">
+<style>
+  :root{
+    --ink:#07090E; --p1:#0D1119; --p2:#141A25; --p3:#1D2534;
+    --line:#2A3446; --edge:#28324399;
+    --text:#EDF1F8; --dim:#93A3B9; --faint:#61728A;
+    --gold:#E8B44A; --good:#3DDC97; --bad:#FF6B6B; --hot:#FF8355;
+    --serif: ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    --sans: 'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --s1:8px; --s2:16px; --s3:26px; --s4:44px; --s5:76px; --s6:120px;
+    --sh1: 0 1px 2px rgba(2,5,10,.55), 0 3px 10px rgba(2,5,10,.4);
+    --sh2: 0 3px 8px rgba(2,5,10,.6), 0 16px 40px rgba(2,5,10,.5);
+    --sh3: 0 6px 16px rgba(2,5,10,.65), 0 32px 80px rgba(232,180,74,.07);
+    --pad: clamp(16px,4vw,26px);
+  }
+  *{box-sizing:border-box;}
+  html,body{background:var(--ink);}
+  body{
+    margin:0;
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    background-image:
+      radial-gradient(1100px 620px at 8% -6%, rgba(232,180,74,.10), transparent 62%),
+      radial-gradient(900px 560px at 96% 12%, rgba(63,199,174,.07), transparent 60%),
+      radial-gradient(900px 700px at 40% 62%, rgba(240,137,77,.06), transparent 64%),
+      radial-gradient(800px 600px at 70% 100%, rgba(176,126,240,.05), transparent 62%);
+    background-attachment:fixed;
+  }
+  .grain{
+    position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 var(--pad); position:relative; z-index:2;}
+  .narrow{max-width:720px; margin:0 auto;}
+
+  .sitenav{display:flex;flex-wrap:wrap;align-items:center;padding:12px 0 0}
+  .sitenav .brand{flex:1 1 auto;min-width:min(100%,160px);padding:10px 12px 10px 0;
+    font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .sitenav .links{display:flex;flex-wrap:wrap}
+  .sitenav a{color:var(--faint);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  .sitenav a:hover{color:var(--gold);background:rgba(232,180,74,.08)}
+  .sitenav a.here{color:var(--gold)}
+  .sitenav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  header.hero{padding:var(--s5) 0 var(--s4);}
+  .kicker{font-size:11.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:600;}
+  h1{font-family:var(--serif); font-weight:600; letter-spacing:-.035em; line-height:.98; font-size:clamp(34px,9vw,84px); margin:14px 0 0;}
+  .lede{font-size:clamp(17px,2.6vw,21px); color:var(--dim); max-width:64ch; margin:var(--s3) 0 0;}
+  .lede strong{color:var(--text); font-weight:700;}
+  .figs{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px,4vw,44px); margin-top:var(--s4);}
+  .fig .v{font-family:var(--serif); font-size:clamp(24px,5vw,38px); line-height:1; letter-spacing:-.03em; color:var(--gold);}
+  .fig .l{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--faint); margin-top:8px;}
+
+  .pod{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:var(--s4);
+    padding:16px 18px;background:linear-gradient(165deg,#15241C,var(--p1));
+    border:1px solid rgba(29,185,84,.32);border-radius:16px;text-decoration:none;color:inherit;
+    box-shadow:var(--sh2);position:relative;overflow:hidden;min-height:44px;
+    transition:transform .3s cubic-bezier(.2,.9,.3,1.25),box-shadow .3s}
+  .pod::before{content:'';position:absolute;inset:0 0 auto 0;height:2px;
+    background:linear-gradient(90deg,#1DB954,transparent 70%)}
+  .pod-play{flex:none;width:52px;height:52px;border-radius:50%;background:#1DB954;color:#04110a;
+    display:grid;place-items:center;box-shadow:0 8px 20px rgba(29,185,84,.28)}
+  .pod-play svg{width:22px;height:22px;margin-left:3px}
+  .pod-copy{flex:1 1 200px;min-width:0}
+  .pod-copy .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  .pod-copy strong{display:block;font-family:var(--serif);font-size:clamp(18px,2.8vw,24px);
+    letter-spacing:-.02em;line-height:1.2;margin:5px 0 4px;font-weight:600;color:var(--text)}
+  .pod-copy .m{font-size:13.5px;color:var(--dim);line-height:1.45}
+  .pod-go{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  @media(hover:hover) and (pointer:fine){
+    .pod:hover{transform:translateY(-3px);box-shadow:var(--sh3)}
+  }
+  .pod:focus-visible{outline:2px solid #1DB954;outline-offset:3px}
+
+  section{padding:clamp(40px,9vw,84px) 0; position:relative;}
+  section.act{border-top:1px solid var(--edge);}
+  h2{font-family:var(--serif); font-weight:600; letter-spacing:-.03em; line-height:1.08; font-size:clamp(24px,4.6vw,44px); margin:10px 0 0;}
+  h3{font-family:var(--serif); font-size:clamp(18px,2.4vw,24px); letter-spacing:-.02em; font-weight:600; margin:0;}
+  .narrow > p.intro{color:var(--dim); font-size:15px; max-width:60ch; margin:14px 0 0;}
+
+  .panel{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .panel h3{color:var(--gold); margin-bottom:10px;}
+  .panel p{color:var(--dim); font-size:14.5px; line-height:1.75; margin:0 0 10px;}
+  .panel p:last-child{margin-bottom:0;}
+  .panel p strong{color:var(--text);}
+
+  .matchup{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .mrow{display:flex; align-items:center; gap:clamp(10px,3vw,22px);}
+  .side{flex:1 1 0; min-width:0;}
+  .side.r{text-align:right;}
+  .side .team{font-family:var(--serif); font-size:clamp(17px,2.8vw,22px); letter-spacing:-.02em; line-height:1.15; overflow-wrap:anywhere;}
+  .side .mgr{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:4px;}
+  .side .score{font-family:var(--serif); font-size:clamp(28px,4.6vw,38px); letter-spacing:-.03em; color:var(--faint); margin-top:8px; font-variant-numeric:tabular-nums;}
+  .side .score.win{color:var(--gold);}
+  .vs{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); flex:0 0 auto; padding:0 4px;}
+  .statlines{margin-top:var(--s2); display:flex; flex-direction:column; gap:8px;}
+  .statline{display:flex; align-items:baseline; gap:10px; font-size:13px; padding:8px 10px; background:#141C29; border:1px solid #1B2432; border-radius:9px; flex-wrap:wrap;}
+  .statline .tag{font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; padding:2px 6px; border-radius:5px; flex:0 0 auto;}
+  .statline.good .tag{color:var(--good); background:rgba(61,220,151,.12);}
+  .statline.bad .tag{color:var(--bad); background:rgba(255,107,107,.12);}
+  .statline.hurt .tag{color:var(--hot); background:rgba(255,131,85,.13);}
+  .statline .who{color:var(--text); font-weight:600; flex:1 1 0; min-width:120px;}
+  .statline .ctx{color:var(--faint); font-size:12px;}
+  .statline .pts{font-variant-numeric:tabular-nums; font-weight:700; color:var(--text); flex:0 0 auto;}
+  .statline .d{font-variant-numeric:tabular-nums; font-size:11.5px; flex:0 0 auto;}
+  .statline.good .d{color:var(--good);}
+  .statline.bad .d{color:var(--bad);}
+  .statline.hurt .d{color:var(--hot);}
+  .matchup .verdict{font-size:14.5px; color:var(--dim); line-height:1.7; margin-top:var(--s3);}
+  .pred{margin-top:var(--s2); font-size:13.5px; color:var(--text); padding-top:12px; border-top:1px solid var(--edge);}
+  .pred b{color:var(--gold); text-transform:uppercase; letter-spacing:.1em; font-size:10.5px; margin-right:6px;}
+  .pred .call{color:var(--faint);}
+  .pred.hit .call{color:var(--good);}
+  .pred.miss .call{color:var(--bad);}
+.pred.alt{margin-top:6px; padding-top:0; border-top:0; font-size:12.5px; color:var(--dim);}
+.pred.alt b{color:var(--dim);}
+
+  .recbook{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; margin-top:var(--s3);}
+  .rec{background:linear-gradient(165deg,var(--p3),var(--p1)); border:1px solid var(--edge); border-radius:14px; padding:18px 20px;}
+  .rec .k{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); display:block;}
+  .rec .v{font-family:var(--serif); font-size:1.4rem; color:var(--text); font-variant-numeric:tabular-nums; display:block; margin-top:6px;}
+  .rec .v.bad{color:var(--bad);}
+  .rec .v.gold{color:var(--gold);}
+  .rec .s{color:var(--dim); font-size:13.5px; line-height:1.6; margin:8px 0 0;}
+  .rec .s .bad{color:var(--bad); font-weight:700;}
+  .rec .award-name{font-family:var(--serif); color:var(--gold); font-size:1.05rem; display:block;}
+  @media(hover:hover) and (pointer:fine){
+    .matchup:hover{box-shadow:var(--sh3)}
+  }
+
+  .keystat{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:11px; padding:14px 18px; margin-top:var(--s3); font-size:13.5px; color:var(--dim);}
+  .keystat b{color:var(--gold); font-weight:600;}
+
+  .pull{font-family:var(--serif); font-size:clamp(20px,3.6vw,32px); line-height:1.3; letter-spacing:-.02em; color:var(--text); border-left:2px solid var(--gold); padding-left:clamp(14px,3vw,26px); margin:var(--s4) 0 0; font-style:italic;}
+  .sig{font-family:var(--serif); font-style:italic; color:var(--gold); font-size:17px; margin-top:var(--s4); padding-top:var(--s2); border-top:1px solid var(--edge);}
+
+  footer{border-top:1px solid var(--edge); padding:var(--s4) 0 var(--s5); color:var(--faint); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  footer a{color:var(--gold)}
+
+  @media (max-width:720px){
+    .figs{grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px;}
+    .mrow{flex-wrap:wrap;}
+    .side.r{text-align:left;}
+    .vs{order:3; width:100%; text-align:left; padding:2px 0;}
+    .recbook{grid-template-columns:1fr;}
+    .pod{padding:14px 14px 16px;align-items:flex-start}
+    .pod-go{width:100%}
+    body{background-attachment:scroll}
+    .sitenav .links{width:100%;display:grid;grid-template-columns:1fr 1fr}
+    .sitenav a{justify-content:center;padding:12px 6px;white-space:nowrap;letter-spacing:.08em}
+  }
+
+  .checkup{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; margin-top:var(--s3);}
+  .check .q{font-family:var(--serif); font-size:1.1rem; color:var(--text); display:block; margin-top:4px;}
+  .check .verdict-tag{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--gold); display:block; margin-top:10px;}
+  .listhead{font-family:var(--serif); font-size:1.2rem; color:var(--gold); margin:var(--s4) 0 0;}
+  .ranks{list-style:none; padding:0; margin:var(--s3) 0 0; display:flex; flex-direction:column; gap:8px;}
+  .ranks li{display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; font-size:13.5px; padding:10px 12px; background:#141C29; border:1px solid #1B2432; border-radius:9px;}
+  .ranks .n{font-family:var(--serif); color:var(--gold); font-size:1.1rem; width:1.6em; flex:0 0 auto;}
+  .ranks .t{color:var(--text); font-weight:600;}
+  .ranks .r{color:var(--faint); font-variant-numeric:tabular-nums; font-size:12px;}
+  .ranks .c{color:var(--dim); flex:1 1 100%; font-size:13px; padding-left:calc(1.6em + 12px);}
+  .shout{margin:var(--s3) 0 0; padding-left:1.1em; color:var(--dim); font-size:15px;}
+  .shout li{margin:6px 0;}
+  .shout b{color:var(--text);}
+  .tagline{color:var(--faint); font-style:italic; font-size:14px; margin-top:var(--s3);}
+  .divs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s3);}
+  @media (max-width:720px){ .divs{grid-template-columns:1fr;} }
+  .stdiv h3{color:var(--gold);font-size:18px;margin:0 0 12px;}
+  .srow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;column-gap:12px;row-gap:10px;align-items:center;
+    background:linear-gradient(165deg,var(--p2),var(--p1));border:1px solid var(--edge);border-left:3px solid var(--line);
+    border-radius:12px;padding:14px 16px;margin-bottom:10px;}
+  .srow.good{border-left-color:var(--good);} .srow.bad{border-left-color:var(--bad);}
+  .srow .rk{display:flex;flex-direction:column;align-items:center;line-height:1;}
+  .srow .rk .n{font-family:var(--serif);font-size:26px;color:var(--text);font-variant-numeric:tabular-nums;}
+  .srow .mv{font-size:10.5px;font-weight:700;margin-top:5px;letter-spacing:.02em;color:var(--faint);}
+  .srow .mv.up{color:var(--good);} .srow .mv.down{color:var(--bad);}
+  .srow .nm{font-family:var(--serif);font-size:18px;letter-spacing:-.01em;line-height:1.2;color:var(--text);overflow-wrap:anywhere;}
+  .srow .mg{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:3px;}
+  .srow .rc{font-family:var(--serif);font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right;line-height:1;}
+  .srow .stk{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.1em;margin-top:6px;}
+  .srow .stk.w{color:var(--good);} .srow .stk.l{color:var(--bad);}
+  .srow .nums{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;}
+  .srow .nums span{background:#141C29;border:1px solid #1B2432;border-radius:8px;padding:6px 7px;min-width:0;
+    font-variant-numeric:tabular-nums;font-size:13px;color:var(--text);font-weight:600;line-height:1.3;}
+  .srow .nums i{display:block;font-style:normal;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;}
+  .srow .nums b{font-weight:600;} .srow .nums b.hi{color:var(--gold);} .srow .nums b.lo{color:var(--bad);}
+  .srow .tag2{grid-column:1 / -1;margin:0;color:var(--dim);font-size:13.5px;line-height:1.55;}
+  .skey{color:var(--faint);font-size:12px;margin:6px 0 0;}
+  @media (max-width:359px){ .srow .nums{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  .leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:var(--s3);}
+  .lcard{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:18px 18px 16px;border-top:2px solid var(--gold);display:flex;flex-direction:column;}
+  .lcard.good{border-top-color:var(--good);} .lcard.bad{border-top-color:var(--bad);}
+  .lhead{display:flex;flex-direction:column;gap:2px;margin-bottom:12px;}
+  .lhead .lt{font-family:var(--serif);font-size:19px;letter-spacing:-.01em;color:var(--text);}
+  .lhead .ls{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
+  .lrows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;}
+  .lrows li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:10px;row-gap:5px;align-items:baseline;}
+  .lrows .lr{font-family:var(--serif);font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums;}
+  .lrows .ln{font-size:13.5px;color:var(--text);font-weight:600;line-height:1.25;min-width:0;overflow-wrap:anywhere;}
+  .lrows .ln i,.lrows .lv i{display:block;font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;margin-top:2px;}
+  .lrows .lv{font-family:var(--serif);font-size:17px;color:var(--text);font-variant-numeric:tabular-nums;text-align:right;line-height:1.1;}
+  .lrows .lv i{letter-spacing:.06em;text-transform:none;}
+  .lrows .lbar{grid-column:2 / -1;height:4px;border-radius:3px;background:#1B2432;overflow:hidden;}
+  .lrows .lbar b{display:block;height:100%;border-radius:3px;background:var(--dim);opacity:.55;}
+  .lcard.gold li.top .lv,.lcard.gold li.top .lr{color:var(--gold);} .lcard.gold li.top .lbar b{background:var(--gold);opacity:1;}
+  .lcard.good li.top .lv,.lcard.good li.top .lr{color:var(--good);} .lcard.good li.top .lbar b{background:var(--good);opacity:1;}
+  .lcard.bad li.top .lv,.lcard.bad li.top .lr{color:var(--bad);} .lcard.bad li.top .lbar b{background:var(--bad);opacity:1;}
+  .lrows li.last{margin-top:6px;padding-top:10px;border-top:1px dashed var(--edge);}
+  .lrows li.last .lv,.lrows li.last .lr{color:var(--bad);} .lrows li.last .lbar b{background:var(--bad);opacity:.8;}
+  .lq{color:var(--dim);font-size:13px;line-height:1.55;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--edge);}
+  @media (max-width:900px){ .leaders{grid-template-columns:1fr;} }
+  .oddswrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 var(--pad);max-width:1100px;margin:var(--s3) auto 0;}
+  .odds{background:var(--p2);border:1px solid var(--edge);border-left:3px solid var(--good);border-radius:11px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;}
+  .odds.bad{border-left-color:var(--bad);}
+  .odds .nm{display:block;font-family:var(--serif);font-size:18px;line-height:1.2;color:var(--text);overflow-wrap:anywhere;}
+  .odds .mg{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:3px;}
+  .odds .ov{font-family:var(--serif);font-size:30px;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right;line-height:1;}
+  .odds .ob{grid-column:1 / -1;height:6px;background:#141C29;border-radius:3px;overflow:hidden;order:3;}
+  .odds .bar{height:100%;background:var(--good);} .odds.bad .bar{background:var(--bad);}
+  .odds .om{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;order:4;}
+  .odds .om span{background:#141C29;border:1px solid #1B2432;border-radius:8px;padding:6px 7px;font-size:12.5px;color:var(--text);font-variant-numeric:tabular-nums;}
+  .odds .om i{display:block;font-style:normal;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;}
+  .odds .tag2{grid-column:1 / -1;order:5;margin:0;color:var(--dim);font-size:13.5px;line-height:1.55;}
+  @media (max-width:720px){ .oddswrap{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="wrap">
+  <nav class="sitenav" aria-label="Site">
+    <a class="brand" href="/the-major-league/">Mohn Jadden</a>
+    <div class="links">
+      <a href="/the-major-league/">Home</a>
+      <a class="here" href="/the-major-league/recap/">Recap</a>
+      <a href="/the-major-league/draft-grades/">Draft Grades</a>
+      <a href="/the-major-league/chronicle/">Chronicle</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="kicker">The Major League &middot; Week 13 &middot; By Mohn Jadden</div>
+    <h1>A 5.26-Point Lead<br>Is Not a Lead.</h1>
+    <p class="lede">TJ finished Sunday night ahead of the defending champ by <strong>5.26</strong>, with nobody left to play. Mike still had CeeDee Lamb and Zach Charbonnet on Monday night, projected for <strong>36.64</strong> between them. Nobody looking at that matchup page thought TJ was winning, and nobody was wrong. They scored <strong>47.40</strong>, Mike won by <strong>42.14</strong>, and the elimination game ended in a tie at 6-7 with one week left. Brian won by 70.84 with 38.12 still on his bench, because of course he did. pat needed a win and scored <strong>66.00</strong>, the lowest score anyone has posted all season. Two teams have byes, two are as good as in, and Sunday is win-and-in for three teams fighting over two spots. Two of them play each other.</p>
+    <div class="figs">
+      <div class="fig"><div class="v">5.26</div><div class="l">TJ's lead when Sunday ended. Mike still had two starters projected for 36.64</div></div>
+      <div class="fig"><div class="v">47.40</div><div class="l">What Lamb and Charbonnet scored on Monday night. Mike needed 5.27</div></div>
+      <div class="fig"><div class="v">66.00</div><div class="l">pat's score in a must-win game. Nobody's gone lower in 2026</div></div>
+      <div class="fig"><div class="v">38.12</div><div class="l">Points Brian left on his bench. He won by 70.84 anyway</div></div>
+    </div>
+  <a class="pod" href="https://open.spotify.com/episode/2S6sdb1FAGqMenNqXXsYEQ" target="_blank" rel="noopener noreferrer">
+      <span class="pod-play" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg>
+      </span>
+      <span class="pod-copy">
+        <span class="k">Podcast version</span>
+        <strong>The Major League &mdash; Week 13 Recap</strong>
+        <span class="m">Prefer to hear it? The season so far and what Sunday decides, out loud, on Black Hat Fantasy Football: Mohn Jadden&rsquo;s Playbook.</span>
+      </span>
+      <span class="pod-go">Play on Spotify &rarr;</span>
+    </a>
+  </header>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Story</div>
+      <h2>The Lead That Wasn't</h2>
+      <p class="intro">TJ was ahead when Sunday ended. That was the most generous thing the scoreboard said about him all week.</p>
+    </div>
+    <div class="panel">
+      <h3>Up 5.26, Down About 31</h3>
+      <p>When the Steelers finished off Houston 13-10 on Sunday night, <strong>Bijan Claude Van Damme</strong> was done at <strong>110.86</strong>. <strong>WhoseHungry?</strong> was at <strong>105.60</strong> with two starters left, both in Monday night's Dallas-Seattle game: <strong>CeeDee Lamb</strong>, projected for 19.17, and <strong>Zach Charbonnet</strong>, projected for 17.47. Mike needed 5.27 from his WR1 and his RB1 combined. That isn't a lead, it's a countdown. On projection, TJ was really down about 31, and the only way he won was if two of the better players in the league both forgot to show up. They didn't. Seattle won 36-10, Charbonnet scored <strong>26.50</strong>, Lamb scored <strong>20.90</strong> in garbage time for the team that got buried, and the final was 153.00 to 110.86. Even if both had scored exactly their projections, Mike wins by 31.</p>
+      <p>So the game wasn't lost on Monday. It was lost on Sunday, when TJ's roster came in 17.09 under projection. TJ can't blame the lineup, either. Keenan Allen (22.90) and KC Concepcion (17.40) both outscored his WR1 from the bench, but both were projected under every receiver he started, so those are bad beats, and his best possible lineup scores 144.26, which still loses by 8.74. What he can blame is a roster that showed up for half the day. Nico Collins scored 4.50 in that Sunday night game in Pittsburgh. Chris Rodriguez Jr. went from 21.80 last week to 3.20. Bijan Robinson scored 15.20 for the team named after him. Mike's starters beat projection by 10.05, Cam Ward put up 26.10, Tyler Allgeier added 21.80, and the defending champ, who started 0-4, is 6-3 since. Three straight wins for Mike, three straight losses for TJ, and the all-time series between the last two champions is 15-15. They're both 6-7. TJ leads on points by 3.66, which is less than Nico Collins scored.</p>
+    </div>
+    <div class="panel">
+      <h3>Win and In, Times Three</h3>
+      <p>Here's the whole board with one week left. <strong>Brian</strong> and <strong>Al</strong> are 10-3 and nobody else can get past eight wins, so they both have byes. Ties go to points, and Brian leads Al by 163.48, so the top seed is Brian's unless Al beats GooNads <em>and</em> pat beats Brian. <strong>Medina Sod</strong> hasn't technically clinched, but at 7-6 with 1,846.50 points he's in unless something like a 190-point swing happens in one week. <strong>BlueGreen</strong> is in with a win over Michaeopteryx, and even a loss only knocks Kevin out if TJ and Mike both win and Ryan outscores him by about 40.</p>
+      <p>That leaves three teams for two spots. <strong>TJ and Ryan play each other</strong>, and the winner is in. <strong>Mike</strong> is in if he beats Haefner, unless Ryan loses and somehow still makes up about 60 points on him. The loser of TJ-Ryan needs Haefner to beat Mike. If Ryan loses, Haefner winning gets him in. If TJ loses, Haefner winning puts him and Mike at 6-8 for the last spot, decided on points, where TJ leads by 3.66. <strong>pat</strong> is alive on paper: he has to beat Brian, needs TJ and Mike to both lose, and then has to make up 68.34 points on TJ in one week. Black Hat gives him 0%. GooNads and Human Psentipede are already out and have one job left, which is to ruin somebody's week.</p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Storyline Checkup</div>
+      <h2>How Week 12's Calls Aged</h2>
+      <p class="intro">Five calls from last Tuesday. The elimination-game math held up exactly. The advice to Natalie was half-followed, which is the most anyone has ever followed Mohn's advice.</p>
+    </div>
+    <div class="checkup">
+      <div class="rec check">
+        <span class="k">Week 12 said</span>
+        <span class="q">Bijan vs. WhoseHungry?: "If Mike wins, they're both 6-7 and it comes down to Week 14."</span>
+        <span class="verdict-tag">Verdict: Exactly that</span>
+        <p class="s">Mike won by 42.14 and both teams are 6-7. Black Hat had TJ by 0.79 on Tuesday, then switched to Mike by kickoff. Yahoo had Mike all along.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Week 12 said</span>
+        <span class="q">Brian vs. Medina Sod: "Haefner probably gets his clinch in Week 14 against Mike."</span>
+        <span class="verdict-tag">Verdict: Still waiting</span>
+        <p class="s">Brian won 166.24&ndash;95.40, the week's biggest blowout, and leads the series 22-9. Haefner is in under any realistic outcome. He'd still like to win a game before the playoffs.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Week 12 said</span>
+        <span class="q">BlueGreen vs. Van Tine: "A win clinches it for Ryan. For Kevin, a win almost certainly does."</span>
+        <span class="verdict-tag">Verdict: Kevin cashed it</span>
+        <p class="s">Kevin won 133.32&ndash;111.98, snapped a three-game skid and sits at 99%. Ryan didn't clinch, and now he plays TJ for his season. Kevin leads the series 8-6.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Week 12 said</span>
+        <span class="q">Al vs. OJ no Kulp: "pat needs a win here and another against Brian next week, plus help."</span>
+        <span class="verdict-tag">Verdict: Needs a lot more help</span>
+        <p class="s">pat scored 66.00 and lost by 35.66. He still leads the series 13-11. Black Hat has his playoff odds at zero.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Week 12 said</span>
+        <span class="q">GooNads vs. Human Psentipede: "Natalie should start Corum."</span>
+        <span class="verdict-tag">Verdict: She did. Sutton too.</span>
+        <p class="s">Corum started and scored 13.00. Sutton kept the flex spot and scored 0.00. GooNads won by 40.94 anyway, and Natalie leads the series 13-10.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Scoreboard</div>
+      <h2>Five Games, Zero Nail-Biters</h2>
+      <p class="intro">Margins of 70.84, 42.14, 40.94, 35.66 and 21.34. The closest game of the week was decided by more than a decent flex play. Black Hat went 4-for-5 and Yahoo went 3-for-5, and both of Yahoo's misses were games it had within two points.</p>
+    </div>
+
+    <div class="matchup">
+      <div class="mrow">
+        <div class="side"><div class="team">WhoseHungry?</div><div class="mgr">Mike</div><div class="score win">153.00</div></div>
+        <div class="vs">def.</div>
+        <div class="side r"><div class="team">Bijan Claude Van Damme</div><div class="mgr">TJ</div><div class="score">110.86</div></div>
+      </div>
+      <div class="statlines">
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Zach Charbonnet</span><span class="ctx">RB &middot; WhoseHungry? &middot; the Monday night closer, in a 36-10 Seattle rout</span><span class="pts">26.50</span><span class="d">+9.03</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Cam Ward</span><span class="ctx">QB &middot; WhoseHungry? &middot; three weeks on Mike's roster, three weeks over 23. Best pickup of the title defense</span><span class="pts">26.10</span><span class="d">+10.07</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">CeeDee Lamb</span><span class="ctx">WR &middot; WhoseHungry? &middot; 20.90 in a 26-point loss. Garbage time pays the same as real time</span><span class="pts">20.90</span><span class="d">+1.73</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Nico Collins</span><span class="ctx">WR &middot; Bijan Claude Van Damme &middot; TJ's WR1 in a 13-10 Sunday night slog, and he played like it</span><span class="pts">4.50</span><span class="d">&minus;9.73</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Chris Rodriguez Jr.</span><span class="ctx">RB &middot; Bijan Claude Van Damme &middot; 21.80 last week, 3.20 this week. The Friday-pickup magic lasted exactly one Sunday</span><span class="pts">3.20</span><span class="d">&minus;7.36</span></div>
+        <div class="statline good"><span class="tag">Bench</span><span class="who">Keenan Allen</span><span class="ctx">WR &middot; Bijan Claude Van Damme &middot; projected below all three receivers TJ started, then outscored all three</span><span class="pts">22.90</span><span class="d">+14.35</span></div>
+      </div>
+      <p class="verdict">The Story has the Monday night part. Here's the rest. Khalil Shakir (20.00) and Jakobi Meyers (17.30) were the only TJ starters who beat their projections. Kyle Pitts, picked up Wednesday morning, scored 7.40, and TJ also burned a Sunday 8:37 a.m. claim on Jordan Mason, by Yahoo's clock, to watch him score 11.50 on the bench. Mike's only real miss was Dalton Schultz, his Friday night tight end pickup, who scored 1.50. Everything else beat projection or came close, and Mike left just 4.60 on his bench. TJ was 17.09 under projection. Mike was 10.05 over. You can't win a game with a 27-point swing in the other team's favor, and you definitely can't when they have two guys on Monday night and you have zero.</p>
+      <p class="pred hit"><b>Yahoo</b>WhoseHungry? by 15.00 (142.95&ndash;127.95) &mdash; <span class="call">hit, and it still undersold Mike by 27.14</span></p>
+      <p class="pred alt hit"><b>Black Hat</b>WhoseHungry? by 11.08 (137.51&ndash;126.43) &mdash; <span class="call">hit. Last Tuesday it had TJ by 0.79, then changed its mind before kickoff</span></p>
+    </div>
+
+    <div class="matchup">
+      <div class="mrow">
+        <div class="side"><div class="team">CadillacKulpDeville</div><div class="mgr">Brian Kulp</div><div class="score win">166.24</div></div>
+        <div class="vs">def.</div>
+        <div class="side r"><div class="team">Medina Sod</div><div class="mgr">Justin Haefner</div><div class="score">95.40</div></div>
+      </div>
+      <div class="statlines">
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Justin Jefferson</span><span class="ctx">WR &middot; CadillacKulpDeville &middot; the week's best score by more than 10, in a 30-17 win over Carolina</span><span class="pts">40.90</span><span class="d">+21.88</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Matthew Golden</span><span class="ctx">WR &middot; CadillacKulpDeville &middot; 4.90 last week, 25.60 this week. Same lineup spot, different guy apparently</span><span class="pts">25.60</span><span class="d">+8.27</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">AJ Barner</span><span class="ctx">TE &middot; CadillacKulpDeville &middot; claimed Saturday afternoon, 16.60 on Monday night. The commissioner's waiver timing is fine, thanks</span><span class="pts">16.60</span><span class="d">+8.73</span></div>
+        <div class="statline hurt"><span class="tag">Hurt</span><span class="who">Jayden Daniels</span><span class="ctx">QB &middot; Medina Sod &middot; carted off in the first quarter in Tennessee with an ankle injury, tried to come back, ruled out, left in a walking boot</span><span class="pts">0.40</span><span class="d">&minus;19.76</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Jaxon Smith-Njigba</span><span class="ctx">WR &middot; Medina Sod &middot; projected for 26.34 on a night Seattle scored 36. He got 5.20 of it</span><span class="pts">5.20</span><span class="d">&minus;21.14</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Malik Nabers</span><span class="ctx">WR &middot; Medina Sod &middot; a 33-23 Giants loss to the 49ers, and not much of the 23 was his</span><span class="pts">4.70</span><span class="d">&minus;10.92</span></div>
+      </div>
+      <p class="verdict">Haefner's quarterback scored 0.40, his top two receivers scored 9.90 between them, and his kicker, Will Reichard, outscored all three of them put together with 14.00. The quarterback part isn't Haefner's fault. Daniels hurt his ankle early, and Mahomes on the bench was projected lower anyway. Smith-Njigba and Nabers don't get that excuse. Isaiah Likely (18.70) and Ladd McConkey (17.20) did their jobs. Thursday pickup Josh Cameron started at flex and scored 3.50 while Josh Downs scored 16.60 on the bench, but Cameron was projected higher, 10.08 to 8.37, so that's a bad beat. Medina's best possible lineup was 124.60, which still loses by 41.64. On the other side, Brian scored 166.24 and still left 38.12 on his bench: Rome Odunze 29.90, Tetairoa McMillan 22.40 and Caleb Williams 21.16, all projected below the guys he started. Seven straight wins. Haefner's 95.40 is a new season low, a week after 98.20 was the old one.</p>
+      <p class="pred hit"><b>Yahoo</b>CadillacKulpDeville by 14.43 (153.13&ndash;138.70) &mdash; <span class="call">hit, and the real margin was almost five times that</span></p>
+      <p class="pred alt hit"><b>Black Hat</b>CadillacKulpDeville by 15.93 (151.56&ndash;135.63) &mdash; <span class="call">hit, and it had Brian within 14.68</span></p>
+    </div>
+
+    <div class="matchup">
+      <div class="mrow">
+        <div class="side"><div class="team">GooNads</div><div class="mgr">Natalie Fullerton</div><div class="score win">127.02</div></div>
+        <div class="vs">def.</div>
+        <div class="side r"><div class="team">Human Psentipede</div><div class="mgr">Michaeopteryx</div><div class="score">86.08</div></div>
+      </div>
+      <div class="statlines">
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Carnell Tate</span><span class="ctx">WR &middot; GooNads &middot; the week's best score by anyone not named Jefferson</span><span class="pts">30.70</span><span class="d">+16.62</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Christian McCaffrey</span><span class="ctx">RB &middot; GooNads &middot; reliable, which is more than the flex spot can say</span><span class="pts">24.80</span><span class="d">+4.01</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Courtland Sutton</span><span class="ctx">WR &middot; GooNads &middot; third straight week in Natalie's flex. Zero catches, then 1.40, now this</span><span class="pts">0.00</span><span class="d">&minus;7.32</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Kirk Cousins</span><span class="ctx">QB &middot; Human Psentipede &middot; outscored Natalie's quarterback by 11.86. Didn't matter, but nice</span><span class="pts">22.68</span><span class="d">+5.38</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Wil Lutz</span><span class="ctx">K &middot; Human Psentipede &middot; claimed Friday afternoon, tied for the week's best kicker score</span><span class="pts">14.00</span><span class="d">+5.10</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Stefon Diggs</span><span class="ctx">WR &middot; Human Psentipede &middot; in the same Titans loss where Washington lost its quarterback</span><span class="pts">6.00</span><span class="d">&minus;7.82</span></div>
+      </div>
+      <p class="verdict">Natalie won by 40.94 with a zero in the flex. She took last week's advice and started Corum (13.00). She just didn't take Sutton out to make room, and this time that wasn't really her fault, because the four other flex-eligible players on her bench all had zero projections. The call that was hers was at quarterback: Dak, projected 17.07, over Jared Goff, projected 20.08. Dak scored 10.82 and Goff scored 15.32 on the bench, a 4.50-point mistake in a 40.94-point win. Tate and McCaffrey carried it, Dalton Kincaid added 14.10, and the Eagles defense she claimed on waivers Wednesday scored 12.00. Michaeopteryx got 36.68 from his quarterback and his new kicker, and 13.10 from Alvin Kamara, Ollie Gordon and Diggs combined. Six straight losses. The trophy is wherever Natalie put it. Allegedly.</p>
+      <p class="pred hit"><b>Yahoo</b>GooNads by 14.36 (123.81&ndash;109.45) &mdash; <span class="call">hit, and it lowballed the margin by 26.58</span></p>
+      <p class="pred alt hit"><b>Black Hat</b>GooNads by 13.40 (117.96&ndash;104.56) &mdash; <span class="call">hit, and it missed both totals by less than 19</span></p>
+    </div>
+
+    <div class="matchup">
+      <div class="mrow">
+        <div class="side"><div class="team">Greatest_of_AL_time</div><div class="mgr">Al</div><div class="score win">101.66</div></div>
+        <div class="vs">def.</div>
+        <div class="side r"><div class="team">OJ no Kulp</div><div class="mgr">pat kulp</div><div class="score">66.00</div></div>
+      </div>
+      <div class="statlines">
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Jordan Love</span><span class="ctx">QB &middot; Greatest_of_AL_time &middot; the only Al starter over 15, which turned out to be plenty</span><span class="pts">24.76</span><span class="d">+4.65</span></div>
+        <div class="statline good"><span class="tag">Bench</span><span class="who">Brock Purdy</span><span class="ctx">QB &middot; Greatest_of_AL_time &middot; projected 0.19 below Love, scored 4.56 more on the bench. Coin flip, wrong side</span><span class="pts">29.32</span><span class="d">+9.40</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Commanders D/ST</span><span class="ctx">DEF &middot; Greatest_of_AL_time &middot; the second defense Al claimed in 24 hours. It scored 1.00 against the Titans</span><span class="pts">1.00</span><span class="d">&minus;5.19</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Chris Olave</span><span class="ctx">WR &middot; OJ no Kulp &middot; 1.90 in the week pat couldn't lose</span><span class="pts">1.90</span><span class="d">&minus;13.52</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">D'Andre Swift</span><span class="ctx">RB &middot; OJ no Kulp &middot; last week's savior, this week's 3.50</span><span class="pts">3.50</span><span class="d">&minus;10.16</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Omarion Hampton</span><span class="ctx">RB &middot; OJ no Kulp &middot; from 19.90 last week to 4.90. The whole roster took the week off together</span><span class="pts">4.90</span><span class="d">&minus;8.38</span></div>
+      </div>
+      <p class="verdict">Yahoo projected these two teams for 252.89 combined. They scored 167.66. pat needed this one and posted 66.00, the lowest score anyone has put up all season, with eight of his ten starters under 8 points. Joe Milton, the Eagles quarterback he claimed Wednesday afternoon, played in a 39-38 shootout in Arizona and still only scored 11.80. James Cook (14.30) was the high man, and the bench had nothing: pat's best possible lineup was 69.20. Al wasn't exactly sharp. Love was his only starter over 15, George Pickens scored 5.30, and the Commanders defense he claimed Friday night scored 1.00. It didn't matter. Al has won six straight, he's 10-3 a year after going 0-14, and he has a first-round bye. pat still leads the series 13-11, which is the only thing he's leading right now.</p>
+      <p class="pred miss"><b>Yahoo</b>OJ no Kulp by 1.75 (127.32&ndash;125.57) &mdash; <span class="call">miss. It called a coin flip and got a 35.66-point blowout</span></p>
+      <p class="pred alt hit"><b>Black Hat</b>Greatest_of_AL_time by 0.46 (125.30&ndash;124.84) &mdash; <span class="call">hit, by the width of a coin's edge</span></p>
+    </div>
+
+    <div class="matchup">
+      <div class="mrow">
+        <div class="side"><div class="team">BlueGreen</div><div class="mgr">Kevin</div><div class="score win">133.32</div></div>
+        <div class="vs">def.</div>
+        <div class="side r"><div class="team">Van Tine</div><div class="mgr">Ryan</div><div class="score">111.98</div></div>
+      </div>
+      <div class="statlines">
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Ja'Marr Chase</span><span class="ctx">WR &middot; BlueGreen &middot; 2.50 last week, 29.20 this week. Kevin's patience finally paid</span><span class="pts">29.20</span><span class="d">+10.24</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Drake London</span><span class="ctx">WR &middot; BlueGreen &middot; left early with a shoulder issue, came back, scored 22.80</span><span class="pts">22.80</span><span class="d">+5.48</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Kyren Williams</span><span class="ctx">RB &middot; BlueGreen &middot; 2.50 in a 17-10 Rams loss. Projected for 13.57, delivered a field goal's worth</span><span class="pts">2.50</span><span class="d">&minus;11.07</span></div>
+        <div class="statline good"><span class="tag">Boom</span><span class="who">Josh Allen</span><span class="ctx">QB &middot; Van Tine &middot; 5.54 last week, 22.68 this week. Wrong week to remember how</span><span class="pts">22.68</span><span class="d">+1.20</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Amon-Ra St. Brown</span><span class="ctx">WR &middot; Van Tine &middot; Ryan's WR1, projected for 20.68</span><span class="pts">12.10</span><span class="d">&minus;8.58</span></div>
+        <div class="statline bad"><span class="tag">Bust</span><span class="who">Cam Little</span><span class="ctx">K &middot; Van Tine &middot; 15.00 last week, 3.00 this week</span><span class="pts">3.00</span><span class="d">&minus;4.80</span></div>
+      </div>
+      <p class="verdict">Kevin's receivers finally showed up on the same day. Chase, London and Christian Watson (20.30) combined for 72.30, and Aaron Jones added 16.80 from the flex. Kyren Williams and Chig Okonkwo (3.20) tried to give it back, and Pat Freiermuth (12.80) and Hunter Henry (11.30) both outscored Okonkwo from the bench, but both were projected lower, so that's a bad beat, not a benching error. Ryan's lineup was almost perfect, 1.70 short of the best he could have started, and he still lost by 21.34. Amon-Ra, Thursday pickup Malachi Fields (4.40), Cam Little and the Broncos defense (8.00) all came in under projection, and there was nothing better on the bench. Kevin's three-game skid is over and he's 7-6. Ryan's 7-6 too, and his Week 14 opponent is TJ.</p>
+      <p class="pred miss"><b>Yahoo</b>Van Tine by 0.49 (135.60&ndash;135.11) &mdash; <span class="call">miss. Kevin showed up and Ryan didn't</span></p>
+      <p class="pred alt miss"><b>Black Hat</b>Van Tine by 4.04 (133.54&ndash;129.50) &mdash; <span class="call">miss, its only one of the week</span></p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Studs &amp; Duds</div>
+      <h2>Best, Worst, Unluckiest</h2>
+      <p class="intro">The week's best receiver was a Viking, the week's best bench belonged to the commissioner again, and the week's worst score belonged to the one guy who couldn't afford it.</p>
+    </div>
+    <div class="recbook">
+      <div class="rec">
+        <span class="k">Top Team</span>
+        <span class="v gold">CadillacKulpDeville &mdash; 166.24</span>
+        <p class="s">The week's high by 13.24, with another 38.12 on the bench. That's not a lineup, it's a depth chart with a scoreboard attached.</p>
+      </div>
+      <div class="rec">
+        <span class="k">Top Player</span>
+        <span class="v gold">Justin Jefferson &mdash; 40.90</span>
+        <p class="s">Outscored Medina Sod's quarterback and all three of its starting receivers put together, by 13.40. Nobody else in the league cleared 31.</p>
+      </div>
+      <div class="rec">
+        <span class="k">Bench Goat</span>
+        <span class="v bad">CadillacKulpDeville &mdash; 38.12</span>
+        <p class="s">Odunze 29.90, McMillan 22.40, Caleb Williams 21.16, all projected below the guys Brian started. Bad beats, two weeks running. At this point it's a lifestyle.</p>
+      </div>
+      <div class="rec">
+        <span class="k">Unluckiest</span>
+        <span class="v bad">Van Tine &mdash; 111.98, a loss</span>
+        <p class="s">The highest losing score of the week, 98.5% of the best possible lineup and 1.70 left on the bench. Ryan did everything right with a roster that didn't.</p>
+      </div>
+    </div>
+    <div class="narrow"><h3 class="listhead">&#x1F4AA; Studs of the Week</h3></div>
+    <div class="statlines">
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Justin Jefferson</span><span class="ctx">CadillacKulpDeville &middot; ten points clear of everybody, in the week Brian least needed it</span><span class="pts">40.90</span><span class="d">+21.88</span></div>
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Carnell Tate</span><span class="ctx">GooNads &middot; carried a lineup that had a zero in the flex and lived to tell about it</span><span class="pts">30.70</span><span class="d">+16.62</span></div>
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Ja'Marr Chase</span><span class="ctx">BlueGreen &middot; from last week's Duds list to this week's Studs list in seven days</span><span class="pts">29.20</span><span class="d">+10.24</span></div>
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Zach Charbonnet</span><span class="ctx">WhoseHungry? &middot; projected for 17.47, scored 26.50, and only needed to be worth about a field goal</span><span class="pts">26.50</span><span class="d">+9.03</span></div>
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Cam Ward</span><span class="ctx">WhoseHungry? &middot; the waiver quarterback quietly saving a title defense</span><span class="pts">26.10</span><span class="d">+10.07</span></div>
+      <div class="statline good"><span class="tag">Stud</span><span class="who">Matthew Golden</span><span class="ctx">CadillacKulpDeville &middot; 4.90 last week. Brian kept starting him, and for once that worked</span><span class="pts">25.60</span><span class="d">+8.27</span></div>
+    </div>
+    <div class="narrow"><h3 class="listhead">&#x1F4A9; Duds of the Week</h3></div>
+    <div class="statlines">
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">Jaxon Smith-Njigba</span><span class="ctx">Medina Sod &middot; projected for 26.34, on a Monday night when Seattle scored 36. He found 5.20 of it</span><span class="pts">5.20</span><span class="d">&minus;21.14</span></div>
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">Chris Olave</span><span class="ctx">OJ no Kulp &middot; 1.90 in a must-win week. pat needed a WR2 and got a rounding error</span><span class="pts">1.90</span><span class="d">&minus;13.52</span></div>
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">Kyren Williams</span><span class="ctx">BlueGreen &middot; projected for a starter's day, delivered a field goal and change</span><span class="pts">2.50</span><span class="d">&minus;11.07</span></div>
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">D'Andre Swift</span><span class="ctx">OJ no Kulp &middot; 29.20 to 3.50 in one week. pat's pulse went with him</span><span class="pts">3.50</span><span class="d">&minus;10.16</span></div>
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">Nico Collins</span><span class="ctx">Bijan Claude Van Damme &middot; TJ's WR1, on the Sunday night TJ needed one more good game</span><span class="pts">4.50</span><span class="d">&minus;9.73</span></div>
+      <div class="statline bad"><span class="tag">Dud</span><span class="who">Courtland Sutton</span><span class="ctx">GooNads &middot; three straight weeks in the flex: zero catches, then 1.40, now 0.00. The streak lives</span><span class="pts">0.00</span><span class="d">&minus;7.32</span></div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Awards</div>
+      <h2>This Week's Hardware</h2>
+      <p class="intro">One real lineup mistake this week: Natalie's Dak-over-Goff call, which cost 4.50 in a 40.94-point win. Everything else on the benches was bad luck, so the trophies went to the weirder stuff.</p>
+    </div>
+    <div class="recbook">
+      <div class="rec">
+        <span class="award-name">&#x1F43B; The Wrong Bear Award</span>
+        <p class="s">Brian, who started Luther Burden (8.50) while Rome Odunze scored 29.90 on his bench, and started Joe Burrow (11.24) while Caleb Williams scored 21.16 on it. Both starters were projected higher, so no penalty. It's just the second straight week the Bears on Brian's bench outscored the ones in his lineup. Two weeks, 103.06 points from bench Bears.</p>
+      </div>
+      <div class="rec">
+        <span class="award-name">&#x1F573;&#xFE0F; The Basement Award</span>
+        <p class="s">pat, for 66.00, the lowest score anyone has posted in 2026, in the one week he couldn't afford it. Eight of ten starters under 8. Even his perfect lineup tops out at 69.20, so there's no one to blame but the whole roster.</p>
+      </div>
+      <div class="rec">
+        <span class="award-name">&#x1F501; The Groundhog Day Award</span>
+        <p class="s">Natalie, whose flex spot has belonged to Courtland Sutton for three straight weeks: zero catches, then 1.40, then 0.00. Mohn told her to start Corum. She did. She just found him a different spot.</p>
+      </div>
+      <div class="rec">
+        <span class="award-name">&#x1F504; The 24-Hour Defense Award</span>
+        <p class="s">Al, who claimed the Lions defense Thursday at 8:54 p.m., cut it Friday at 9:29 p.m. for the Commanders, and got 1.00 point for the trouble. He swapped kickers the same Thursday night too. Six straight wins says process is optional.</p>
+      </div>
+      <div class="rec">
+        <span class="award-name">&#x1F97E; The Walking Boot Award</span>
+        <p class="s">Haefner, whose quarterback left in a boot with 0.40 and whose kicker scored 14.00. When the kicker outscores the quarterback by 13.60, something has gone wrong, and for once none of it was the manager.</p>
+      </div>
+      <div class="rec">
+        <span class="award-name">&#x1FA99; The Coin's Edge Award</span>
+        <p class="s">Black Hat, which had Al by 0.46. Al won by 35.66. Right answer, wrong decimal place.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Standings Move</div>
+      <h2>&#x1F4CA; The Table After Week 13</h2>
+      <p class="intro">Two byes are locked, two teams are cooked, and the last Sunday of the regular season is basically a three-team playoff for two spots.</p>
+    </div>
+    <div class="divs">
+      <div class="stdiv">
+        <h3>Inside the Line</h3>
+        <div class="srow good">
+          <div class="rk"><span class="n">1</span><span class="mv">&ndash;</span></div>
+          <div class="tm"><div class="nm">CadillacKulpDeville</div><div class="mg">Brian Kulp</div></div>
+          <div class="rc">10-3<span class="stk w">W7</span></div>
+          <div class="nums"><span><i>PF</i><b class="hi">1,978.62</b></span><span><i>PA</i><b>1,528.40</b></span><span><i>Week 13</i><b class="hi">166.24</b></span><span><i>PF Rank</i><b>1st</b></span></div>
+          <p class="tag2">Seven straight wins, a bye, and the top seed unless pat beats him Sunday. Still last in lineup efficiency. Imagine if he tried.</p>
+        </div>
+        <div class="srow good">
+          <div class="rk"><span class="n">2</span><span class="mv">&ndash;</span></div>
+          <div class="tm"><div class="nm">Greatest_of_AL_time</div><div class="mg">Al</div></div>
+          <div class="rc">10-3<span class="stk w">W6</span></div>
+          <div class="nums"><span><i>PF</i><b>1,815.14</b></span><span><i>PA</i><b class="hi">1,430.72</b></span><span><i>Week 13</i><b>101.66</b></span><span><i>PF Rank</i><b>3rd</b></span></div>
+          <p class="tag2">Bye locked. At this point last year he was 0-13. Now he's rooting for pat, which is a sentence nobody expected to write.</p>
+        </div>
+        <div class="srow good">
+          <div class="rk"><span class="n">3</span><span class="mv">&ndash;</span></div>
+          <div class="tm"><div class="nm">Medina Sod</div><div class="mg">Justin Haefner</div></div>
+          <div class="rc">7-6<span class="stk l">L2</span></div>
+          <div class="nums"><span><i>PF</i><b>1,846.50</b></span><span><i>PA</i><b>1,797.46</b></span><span><i>Week 13</i><b>95.40</b></span><span><i>PF Rank</i><b>2nd</b></span></div>
+          <p class="tag2">Second in points, two straight weeks under 100, and as good as in anyway. Stumbling through the door still gets you in the building.</p>
+        </div>
+        <div class="srow good">
+          <div class="rk"><span class="n">4</span><span class="mv up">&#x25B2;2</span></div>
+          <div class="tm"><div class="nm">BlueGreen</div><div class="mg">Kevin</div></div>
+          <div class="rc">7-6<span class="stk w">W1</span></div>
+          <div class="nums"><span><i>PF</i><b>1,695.04</b></span><span><i>PA</i><b>1,721.76</b></span><span><i>Week 13</i><b>133.32</b></span><span><i>PF Rank</i><b>6th</b></span></div>
+          <p class="tag2">Skid over, win and in. His last obstacle is a team that hasn't won in six weeks, which is either a gift or a trap.</p>
+        </div>
+        <div class="srow good">
+          <div class="rk"><span class="n">5</span><span class="mv down">&#x25BC;1</span></div>
+          <div class="tm"><div class="nm">Van Tine</div><div class="mg">Ryan</div></div>
+          <div class="rc">7-6<span class="stk l">L1</span></div>
+          <div class="nums"><span><i>PF</i><b>1,655.48</b></span><span><i>PA</i><b>1,675.36</b></span><span><i>Week 13</i><b>111.98</b></span><span><i>PF Rank</i><b>7th</b></span></div>
+          <p class="tag2">Seventh in points with the second-worst tiebreak on the bubble. Beat TJ and none of that matters.</p>
+        </div>
+        <div class="srow good">
+          <div class="rk"><span class="n">6</span><span class="mv down">&#x25BC;1</span></div>
+          <div class="tm"><div class="nm">Bijan Claude Van Damme</div><div class="mg">TJ</div></div>
+          <div class="rc">6-7<span class="stk l">L3</span></div>
+          <div class="nums"><span><i>PF</i><b>1,718.58</b></span><span><i>PA</i><b>1,759.44</b></span><span><i>Week 13</i><b>110.86</b></span><span><i>PF Rank</i><b>4th</b></span></div>
+          <p class="tag2">Three straight losses and inside the line by 3.66 points of tiebreak over Mike. That's not a cushion, that's a coaster.</p>
+        </div>
+      </div>
+      <div class="stdiv">
+        <h3>Outside Looking In</h3>
+        <div class="srow bad">
+          <div class="rk"><span class="n">7</span><span class="mv up">&#x25B2;1</span></div>
+          <div class="tm"><div class="nm">WhoseHungry?</div><div class="mg">Mike</div></div>
+          <div class="rc">6-7<span class="stk w">W3</span></div>
+          <div class="nums"><span><i>PF</i><b>1,714.92</b></span><span><i>PA</i><b class="lo">1,868.66</b></span><span><i>Week 13</i><b>153.00</b></span><span><i>PF Rank</i><b>5th</b></span></div>
+          <p class="tag2">0-4 to 6-7, the most points against in the league, and in control. Beat Haefner and the defending champ is in.</p>
+        </div>
+        <div class="srow bad">
+          <div class="rk"><span class="n">8</span><span class="mv down">&#x25BC;1</span></div>
+          <div class="tm"><div class="nm">OJ no Kulp</div><div class="mg">pat kulp</div></div>
+          <div class="rc">5-8<span class="stk l">L1</span></div>
+          <div class="nums"><span><i>PF</i><b>1,650.24</b></span><span><i>PA</i><b>1,763.72</b></span><span><i>Week 13</i><b class="lo">66.00</b></span><span><i>PF Rank</i><b>8th</b></span></div>
+          <p class="tag2">Mathematically alive, spiritually somewhere around 66 points. The path runs through the commissioner and a 68-point tiebreak swing.</p>
+        </div>
+        <div class="srow bad">
+          <div class="rk"><span class="n">9</span><span class="mv">&ndash;</span></div>
+          <div class="tm"><div class="nm">GooNads</div><div class="mg">Natalie Fullerton</div></div>
+          <div class="rc">4-9<span class="stk w">W1</span></div>
+          <div class="nums"><span><i>PF</i><b>1,577.28</b></span><span><i>PA</i><b>1,789.94</b></span><span><i>Week 13</i><b>127.02</b></span><span><i>PF Rank</i><b>9th</b></span></div>
+          <p class="tag2">Won by 40 with a zero in the flex. The spoiler gets Al next, and Al needs her to lose.</p>
+        </div>
+        <div class="srow bad">
+          <div class="rk"><span class="n">10</span><span class="mv">&ndash;</span></div>
+          <div class="tm"><div class="nm">Human Psentipede</div><div class="mg">Michaeopteryx</div></div>
+          <div class="rc">3-10<span class="stk l">L6</span></div>
+          <div class="nums"><span><i>PF</i><b class="lo">1,479.60</b></span><span><i>PA</i><b>1,795.94</b></span><span><i>Week 13</i><b>86.08</b></span><span><i>PF Rank</i><b>10th</b></span></div>
+          <p class="tag2">Six straight losses and the league's lowest PF. Next up is Kevin's clinch game, which is the best chance he's had all year to matter.</p>
+        </div>
+      </div>
+    </div>
+    <p class="skey">Straight head-to-head &middot; Top six make the playoffs, top two get byes &middot; Tiebreaker: season points, then last week's score &middot; &#x25B2;&#x25BC; spots moved since Week 12 &middot; gold is the league's best, red its worst</p>
+    <div class="keystat"><b>The top seed:</b> Brian and Al are both 10-3 and both have byes. Ties go to points, and Brian leads by 163.48, so Al gets the No. 1 seed only if he beats GooNads and pat beats Brian. pat has never been more popular with Al.</div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Black Hat Odds</div>
+      <h2>&#x1F3B2; Playoff Odds After Week 13</h2>
+      <p class="intro">Three thousand simulated seasons. Mike had the biggest jump on the board, from 16% to 58%. TJ had the biggest drop, from 84% to 59%. TJ and Mike are now one point apart, and Ryan dropped 17 after one loss. Black Hat shows its own projections here, not the clinching math, which is why Medina Sod reads 100% without having technically clinched.</p>
+    </div>
+    <div class="oddswrap">
+      <div class="odds good"><div class="on"><span class="nm">CadillacKulpDeville</span><span class="mg">Brian Kulp</span></div><div class="ob"><div class="bar" style="width:100%"></div></div><div class="ov">100%</div><div class="om"><span><i>Proj record</i>10.8-3.2</span><span><i>Win range</i>10-11</span><span><i>Proj seed</i>1.1</span></div><p class="tag2">No change. Projected seed 1.1, which is what a 163-point tiebreak lead buys you.</p></div>
+      <div class="odds good"><div class="on"><span class="nm">Greatest_of_AL_time</span><span class="mg">Al</span></div><div class="ob"><div class="bar" style="width:100%"></div></div><div class="ov">100%</div><div class="om"><span><i>Proj record</i>10.6-3.4</span><span><i>Win range</i>10-11</span><span><i>Proj seed</i>1.9</span></div><p class="tag2">No change, but his projected seed slid from 1.5 to 1.9. Moving up now depends on pat, and pat just scored 66.</p></div>
+      <div class="odds good"><div class="on"><span class="nm">Medina Sod</span><span class="mg">Justin Haefner</span></div><div class="ob"><div class="bar" style="width:100%"></div></div><div class="ov">100%</div><div class="om"><span><i>Proj record</i>7.6-6.4</span><span><i>Win range</i>7-8</span><span><i>Proj seed</i>3.5</span></div><p class="tag2">Up 4, after losing by 70.84. The model looked at the tiebreak math and stopped worrying.</p></div>
+      <div class="odds good"><div class="on"><span class="nm">BlueGreen</span><span class="mg">Kevin</span></div><div class="ob"><div class="bar" style="width:99%"></div></div><div class="ov">99%</div><div class="om"><span><i>Proj record</i>7.7-6.3</span><span><i>Win range</i>7-8</span><span><i>Proj seed</i>4.3</span></div><p class="tag2">Up 2. One win over a six-game losing streak and the last 1% disappears.</p></div>
+      <div class="odds good"><div class="on"><span class="nm">Van Tine</span><span class="mg">Ryan</span></div><div class="ob"><div class="bar" style="width:83%"></div></div><div class="ov">83%</div><div class="om"><span><i>Proj record</i>7.5-6.5</span><span><i>Win range</i>7-8</span><span><i>Proj seed</i>5.2</span></div><p class="tag2">Down 17. The model still likes him more than the coin flip in front of him, because even a loss works if Haefner beats Mike.</p></div>
+      <div class="odds good"><div class="on"><span class="nm">Bijan Claude Van Damme</span><span class="mg">TJ</span></div><div class="ob"><div class="bar" style="width:59%"></div></div><div class="ov">59%</div><div class="om"><span><i>Proj record</i>6.5-7.5</span><span><i>Win range</i>6-7</span><span><i>Proj seed</i>5.9</span></div><p class="tag2">Down 25, the biggest drop on the board. From 94% two weeks ago to barely better than a coin flip. Beat Ryan and none of this matters.</p></div>
+      <div class="odds bad"><div class="on"><span class="nm">WhoseHungry?</span><span class="mg">Mike</span></div><div class="ob"><div class="bar" style="width:58%"></div></div><div class="ov">58%</div><div class="om"><span><i>Proj record</i>6.4-7.6</span><span><i>Win range</i>6-7</span><span><i>Proj seed</i>6.2</span></div><p class="tag2">Up 42, the biggest gain on the board. From 16% to a coin flip in one Monday night. The catch: he's a 38-point underdog Sunday.</p></div>
+      <div class="odds bad"><div class="on"><span class="nm">OJ no Kulp</span><span class="mg">pat kulp</span></div><div class="ob"><div class="bar" style="width:0%"></div></div><div class="ov">0%</div><div class="om"><span><i>Proj record</i>5.2-8.8</span><span><i>Win range</i>5-6</span><span><i>Proj seed</i>8.0</span></div><p class="tag2">Down 7, to zero. Three thousand simulations and not one where 66 points works out.</p></div>
+      <div class="odds bad"><div class="on"><span class="nm">GooNads</span><span class="mg">Natalie Fullerton</span></div><div class="ob"><div class="bar" style="width:0%"></div></div><div class="ov">0%</div><div class="om"><span><i>Proj record</i>4.4-9.6</span><span><i>Win range</i>4-5</span><span><i>Proj seed</i>9.0</span></div><p class="tag2">Still zero. Still a person of interest in the case of the missing trophy.</p></div>
+      <div class="odds bad"><div class="on"><span class="nm">Human Psentipede</span><span class="mg">Michaeopteryx</span></div><div class="ob"><div class="bar" style="width:0%"></div></div><div class="ov">0%</div><div class="om"><span><i>Proj record</i>3.3-10.7</span><span><i>Win range</i>3-4</span><span><i>Proj seed</i>10.0</span></div><p class="tag2">Still zero. Projected seed 10.0, the only number on this board with no uncertainty in it.</p></div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Season Leaders</div>
+      <h2>Thirteen Weeks of Receipts</h2>
+      <p class="intro">Brian leads the league in points by 132.12 and in points left on the bench by 103.42. He's winning both races, and only one of them is a compliment.</p>
+    </div>
+    <div class="leaders"><div class="lcard gold"><div class="lhead"><span class="lt">Points For</span><span class="ls">Season total &middot; per week</span></div><ol class="lrows"><li class="top"><span class="lr">1</span><span class="ln">CadillacKulpDeville<i>Brian</i></span><span class="lv">1,978.62<i>152.20/wk</i></span><span class="lbar"><b style="width:100%"></b></span></li><li class=""><span class="lr">2</span><span class="ln">Medina Sod<i>Justin</i></span><span class="lv">1,846.50<i>142.04/wk</i></span><span class="lbar"><b style="width:83%"></b></span></li><li class=""><span class="lr">3</span><span class="ln">Greatest_of_AL_time<i>Al</i></span><span class="lv">1,815.14<i>139.63/wk</i></span><span class="lbar"><b style="width:80%"></b></span></li><li class=""><span class="lr">4</span><span class="ln">Bijan Claude Van Damme<i>TJ</i></span><span class="lv">1,718.58<i>132.20/wk</i></span><span class="lbar"><b style="width:67%"></b></span></li><li class=""><span class="lr">5</span><span class="ln">WhoseHungry?<i>Mike</i></span><span class="lv">1,714.92<i>131.92/wk</i></span><span class="lbar"><b style="width:67%"></b></span></li><li class="last"><span class="lr">10</span><span class="ln">Human Psentipede<i>Michaeopteryx</i></span><span class="lv">1,479.60<i>113.82/wk</i></span><span class="lbar"><b style="width:38%"></b></span></li></ol><p class="lq">Fourth and fifth in points are fighting for the last playoff spot, while sixth and seventh sit inside the line. Points for is a tiebreaker here, not a ticket.</p></div><div class="lcard good"><div class="lhead"><span class="lt">Lineup Efficiency</span><span class="ls">Actual points &divide; best possible lineup</span></div><ol class="lrows"><li class="top"><span class="lr">1</span><span class="ln">OJ no Kulp<i>pat</i></span><span class="lv">94.8%</span><span class="lbar"><b style="width:100%"></b></span></li><li class=""><span class="lr">2</span><span class="ln">Medina Sod<i>Justin</i></span><span class="lv">93.2%</span><span class="lbar"><b style="width:89%"></b></span></li><li class=""><span class="lr">3</span><span class="ln">WhoseHungry?<i>Mike</i></span><span class="lv">91.2%</span><span class="lbar"><b style="width:75%"></b></span></li><li class=""><span class="lr">4</span><span class="ln">Bijan Claude Van Damme<i>TJ</i></span><span class="lv">91.0%</span><span class="lbar"><b style="width:74%"></b></span></li><li class=""><span class="lr">5</span><span class="ln">Van Tine<i>Ryan</i></span><span class="lv">89.8%</span><span class="lbar"><b style="width:65%"></b></span></li><li class="last"><span class="lr">10</span><span class="ln">CadillacKulpDeville<i>Brian</i></span><span class="lv">85.8%</span><span class="lbar"><b style="width:38%"></b></span></li></ol><p class="lq">pat is the best lineup-setter in the league and just scored 66.00. It's easy to leave nothing on the bench when there's nothing on the bench.</p></div><div class="lcard bad"><div class="lhead"><span class="lt">Points Left on the Bench</span><span class="ls">Season total vs. best possible lineup</span></div><ol class="lrows"><li class="top"><span class="lr">1</span><span class="ln">CadillacKulpDeville<i>Brian</i></span><span class="lv">326.78</span><span class="lbar"><b style="width:100%"></b></span></li><li class=""><span class="lr">2</span><span class="ln">BlueGreen<i>Kevin</i></span><span class="lv">223.36</span><span class="lbar"><b style="width:45%"></b></span></li><li class=""><span class="lr">3</span><span class="ln">GooNads<i>Natalie</i></span><span class="lv">216.86</span><span class="lbar"><b style="width:42%"></b></span></li><li class=""><span class="lr">4</span><span class="ln">Human Psentipede<i>Michaeopteryx</i></span><span class="lv">215.10</span><span class="lbar"><b style="width:41%"></b></span></li><li class=""><span class="lr">5</span><span class="ln">Greatest_of_AL_time<i>Al</i></span><span class="lv">208.98</span><span class="lbar"><b style="width:38%"></b></span></li></ol><p class="lq">Brian's 326.78 is more than two full weeks of his own average scoring, sitting on the pine. The bench alone would be a playoff team.</p></div></div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Week 14 Storylines</div>
+      <h2>Last Sunday of the Regular Season</h2>
+      <p class="intro">Yahoo's and Black Hat's lines as of Tuesday afternoon. Every game is a Week 5 rematch. One of them is projected to be decided by 0.02.</p>
+    </div>
+    <div class="checkup">
+      <div class="rec check">
+        <span class="k">Bijan Claude Van Damme vs. Van Tine &middot; Yahoo 115.16&ndash;115.87 &middot; Black Hat 112.57&ndash;112.55</span>
+        <span class="q">Winner's In</span>
+        <p class="s">Both teams are win-and-in, and neither system can separate them: Yahoo has Ryan by 0.71, Black Hat has TJ by 0.02, and they disagree on the favorite. Ryan won Week 5, 132.40&ndash;130.18, which tied the all-time series 5-5. The loser needs Haefner to beat Mike, and if the loser is TJ, he also needs to outscore Mike on the day, or close to it.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Medina Sod vs. WhoseHungry? &middot; Yahoo 141.83&ndash;104.08 &middot; Black Hat 136.50&ndash;97.95</span>
+        <span class="q">The Champ's Final Exam</span>
+        <p class="s">Mike wins and the defending champion is in. Haefner is in either way, and both systems have him by about 38, the biggest line of the week, against the team with the most riding on it. Mike won Week 5 by 1.76, 157.22&ndash;155.46, and Haefner leads the series 19-12. Daniels's ankle is a question, and Washington hosts Houston, the defense Mike started this week.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">CadillacKulpDeville vs. OJ no Kulp &middot; Yahoo 141.35&ndash;121.56 &middot; Black Hat 139.20&ndash;120.77</span>
+        <span class="q">Al Is Watching</span>
+        <p class="s">A Brian win all but locks the top seed. A pat win keeps a long-shot path alive for pat and hands Al the No. 1 seed if Al beats GooNads. Brian won Week 5 by 7.26 and leads the series 16-10. Both systems have him by about 19.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">BlueGreen vs. Human Psentipede &middot; Yahoo 129.58&ndash;110.21 &middot; Black Hat 125.72&ndash;112.10</span>
+        <span class="q">One Win From In</span>
+        <p class="s">Kevin is in with a win. Michaeopteryx is out, on a six-game losing streak, and still leads this series 16-12. Kevin won Week 5, 181.24&ndash;152.56. Yahoo has him by 19.37, Black Hat by 13.62.</p>
+      </div>
+      <div class="rec check">
+        <span class="k">Greatest_of_AL_time vs. GooNads &middot; Yahoo 114.06&ndash;105.71 &middot; Black Hat 112.41&ndash;101.60</span>
+        <span class="q">The Spoiler</span>
+        <p class="s">Al is playing for the top seed, and he needs a win plus a pat upset to get it. Natalie is playing for nothing except the chance to take it away. The all-time series is 15-15. Al won Week 5, 135.56&ndash;92.92. Somebody check the flex.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Mohn's Closing Thought</div>
+      <blockquote class="pull">A 5.26-point lead against two studs isn't a lead, it's a waiting room, and TJ found that out Monday night. The game was already gone on Sunday. Now it's one Sunday, three teams for two spots, and two of them playing each other for one. Week 14's Monday game is Pittsburgh at Jacksonville, so check who has Steelers and Jaguars before you get comfortable.</blockquote>
+      <h3 class="listhead">Special Shoutouts</h3>
+      <ul class="shout">
+        <li><b>Mike</b>, for being down 5.26 with your two best players still to play, which is the most comfortable deficit in fantasy football. 0-4 to win-and-in. The trophy is still missing, but at least you're still playing for it.</li>
+        <li><b>TJ</b>, for a 5.26-point lead that had a Monday night expiration date and a 42-point loss once it expired. Three straight losses, a 59% that's dropping, and Ryan on Sunday. No more math. Just win.</li>
+        <li><b>Brian Kulp</b>, for 166.24, seven straight wins and another 51.06 from bench Bears. First in points, last in efficiency, and the top seed is one win away.</li>
+        <li><b>Al</b>, for six straight and a bye, a year after 0-14. You changed defenses twice in 24 hours and got one point for it. Nobody's asking you to explain.</li>
+        <li><b>pat kulp</b>, for 66.00 in a must-win game, the lowest score of 2026. Your best shot at mattering now is beating the commissioner for Al.</li>
+        <li><b>Justin Haefner</b>, for a quarterback who scored 0.40 and a kicker who scored 14.00. Two straight weeks under 100 and still in. Go ruin Mike's Sunday.</li>
+        <li><b>Kevin</b>, for 72.30 from three receivers and a snapped skid. Beat the team that hasn't won since October and you're in.</li>
+        <li><b>Ryan</b>, for the best lineup anyone set in a loss this week. Sunday is TJ. Winner's in. No pressure.</li>
+        <li><b>Natalie</b>, for starting Corum like Mohn said and keeping Sutton like nobody said. Al needs you to lose Sunday. Don't.</li>
+        <li><b>Michaeopteryx</b>, for a 14-point kicker pickup in a 40-point loss. Six straight. Kevin needs one more win, and you're the only thing in his way.</li>
+      </ul>
+      <p class="tagline">May your Monday night guys outscore theirs, your flex player catch a ball, and your tiebreak never come up.</p>
+      <p class="sig">Mohn Jadden &mdash; Keeping it real since 2014</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>The Major League &middot; Week 13, 2026 &middot; Compiled by Mohn Jadden.</span>
+    <span><a href="/the-major-league/recap/">All recaps</a> &middot; <a href="/the-major-league/recap/week-12/">Week 12 recap</a> &middot; <a href="/the-major-league/draft-grades/">Draft grades</a></span>
+  </footer>
+</div>
+</body>
+</html>
