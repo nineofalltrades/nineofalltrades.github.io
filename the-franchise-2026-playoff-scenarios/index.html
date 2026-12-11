@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090E">
+<title>The Franchise &mdash; Week 14: Every Scenario</title>
+<meta name="description" content="Two byes, one last chair, and 1,632 ways the regular season can end. Every Week 14 scenario for The Franchise, we ran every one.">
+<link rel="canonical" href="/the-franchise-2026-playoff-scenarios/">
+<style>
+  :root{
+    --ink:#07090E; --p1:#0D1119; --p2:#141A25; --p3:#1D2534;
+    --line:#2A3446; --edge:#28324399;
+    --text:#EDF1F8; --dim:#93A3B9; --faint:#61728A;
+    --gold:#E8B44A; --good:#3DDC97; --bad:#FF6B6B; --hot:#FF8355;
+    --serif: ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    --sans: 'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --s1:8px; --s2:16px; --s3:26px; --s4:44px; --s5:76px; --s6:120px;
+    --sh1: 0 1px 2px rgba(2,5,10,.55), 0 3px 10px rgba(2,5,10,.4);
+    --sh2: 0 3px 8px rgba(2,5,10,.6), 0 16px 40px rgba(2,5,10,.5);
+    --sh3: 0 6px 16px rgba(2,5,10,.65), 0 32px 80px rgba(232,180,74,.07);
+    --pad: clamp(16px,4vw,26px);
+  }
+  *{box-sizing:border-box;}
+  html,body{background:var(--ink);}
+  body{
+    margin:0;
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    background-image:
+      radial-gradient(1100px 620px at 8% -6%, rgba(232,180,74,.10), transparent 62%),
+      radial-gradient(900px 560px at 96% 12%, rgba(63,199,174,.07), transparent 60%),
+      radial-gradient(900px 700px at 40% 62%, rgba(240,137,77,.06), transparent 64%),
+      radial-gradient(800px 600px at 70% 100%, rgba(176,126,240,.05), transparent 62%);
+    background-attachment:fixed;
+  }
+  .grain{
+    position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 var(--pad); position:relative; z-index:2;}
+  .narrow{max-width:720px; margin:0 auto;}
+
+  .sitenav{display:flex;flex-wrap:wrap;align-items:center;padding:12px 0 0}
+  .sitenav .brand{flex:1 1 auto;min-width:min(100%,160px);padding:10px 12px 10px 0;
+    font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .sitenav .links{display:flex;flex-wrap:wrap}
+  .sitenav a{color:var(--faint);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  .sitenav a:hover{color:var(--gold);background:rgba(232,180,74,.08)}
+  .sitenav a.here{color:var(--gold)}
+  .sitenav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  header.hero{padding:var(--s5) 0 var(--s4);}
+  .kicker{font-size:11.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:600;}
+  h1{font-family:var(--serif); font-weight:600; letter-spacing:-.035em; line-height:.98; font-size:clamp(34px,9vw,84px); margin:14px 0 0;}
+  .lede{font-size:clamp(17px,2.6vw,21px); color:var(--dim); max-width:64ch; margin:var(--s3) 0 0;}
+  .lede strong{color:var(--text); font-weight:700;}
+  .figs{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px,4vw,44px); margin-top:var(--s4);}
+  .fig .v{font-family:var(--serif); font-size:clamp(24px,5vw,38px); line-height:1; letter-spacing:-.03em; color:var(--gold);}
+  .fig .l{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--faint); margin-top:8px;}
+
+  .pod{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:var(--s4);
+    padding:16px 18px;background:linear-gradient(165deg,#15241C,var(--p1));
+    border:1px solid rgba(29,185,84,.32);border-radius:16px;text-decoration:none;color:inherit;
+    box-shadow:var(--sh2);position:relative;overflow:hidden;min-height:44px;
+    transition:transform .3s cubic-bezier(.2,.9,.3,1.25),box-shadow .3s}
+  .pod::before{content:'';position:absolute;inset:0 0 auto 0;height:2px;
+    background:linear-gradient(90deg,#1DB954,transparent 70%)}
+  .pod-play{flex:none;width:52px;height:52px;border-radius:50%;background:#1DB954;color:#04110a;
+    display:grid;place-items:center;box-shadow:0 8px 20px rgba(29,185,84,.28)}
+  .pod-play svg{width:22px;height:22px;margin-left:3px}
+  .pod-copy{flex:1 1 200px;min-width:0}
+  .pod-copy .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  .pod-copy strong{display:block;font-family:var(--serif);font-size:clamp(18px,2.8vw,24px);
+    letter-spacing:-.02em;line-height:1.2;margin:5px 0 4px;font-weight:600;color:var(--text)}
+  .pod-copy .m{font-size:13.5px;color:var(--dim);line-height:1.45}
+  .pod-go{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  @media(hover:hover) and (pointer:fine){
+    .pod:hover{transform:translateY(-3px);box-shadow:var(--sh3)}
+  }
+  .pod:focus-visible{outline:2px solid #1DB954;outline-offset:3px}
+
+  section{padding:clamp(40px,9vw,84px) 0; position:relative;}
+  section.act{border-top:1px solid var(--edge);}
+  h2{font-family:var(--serif); font-weight:600; letter-spacing:-.03em; line-height:1.08; font-size:clamp(24px,4.6vw,44px); margin:10px 0 0;}
+  h3{font-family:var(--serif); font-size:clamp(18px,2.4vw,24px); letter-spacing:-.02em; font-weight:600; margin:0;}
+  .narrow > p.intro{color:var(--dim); font-size:15px; max-width:60ch; margin:14px 0 0;}
+
+  .panel{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .panel h3{color:var(--gold); margin-bottom:10px;}
+  .panel p{color:var(--dim); font-size:14.5px; line-height:1.75; margin:0 0 10px;}
+  .panel p:last-child{margin-bottom:0;}
+  .panel p strong{color:var(--text);}
+
+  .matchup{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .mrow{display:flex; align-items:center; gap:clamp(10px,3vw,22px);}
+  .side{flex:1 1 0; min-width:0;}
+  .side.r{text-align:right;}
+  .side .team{font-family:var(--serif); font-size:clamp(17px,2.8vw,22px); letter-spacing:-.02em; line-height:1.15;}
+  .side .mgr{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:4px;}
+  .side .score{font-family:var(--serif); font-size:clamp(28px,4.6vw,38px); letter-spacing:-.03em; color:var(--faint); margin-top:8px; font-variant-numeric:tabular-nums;}
+  .side .score.win{color:var(--gold);}
+  .vs{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); flex:0 0 auto; padding:0 4px;}
+  .statlines{margin-top:var(--s2); display:flex; flex-direction:column; gap:8px;}
+  .statline{display:flex; align-items:baseline; gap:10px; font-size:13px; padding:8px 10px; background:#141C29; border:1px solid #1B2432; border-radius:9px; flex-wrap:wrap;}
+  .statline .tag{font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; padding:2px 6px; border-radius:5px; flex:0 0 auto;}
+  .statline.good .tag{color:var(--good); background:rgba(61,220,151,.12);}
+  .statline.bad .tag{color:var(--bad); background:rgba(255,107,107,.12);}
+  .statline .who{color:var(--text); font-weight:600; flex:1 1 0; min-width:120px;}
+  .statline .ctx{color:var(--faint); font-size:12px;}
+  .statline .pts{font-variant-numeric:tabular-nums; font-weight:700; color:var(--text); flex:0 0 auto;}
+  .statline .d{font-variant-numeric:tabular-nums; font-size:11.5px; flex:0 0 auto;}
+  .statline.good .d{color:var(--good);}
+  .statline.bad .d{color:var(--bad);}
+  .matchup .verdict{font-size:14.5px; color:var(--dim); line-height:1.7; margin-top:var(--s3);}
+  .pred{margin-top:var(--s2); font-size:13.5px; color:var(--text); padding-top:12px; border-top:1px solid var(--edge);}
+  .pred b{color:var(--gold); text-transform:uppercase; letter-spacing:.1em; font-size:10.5px; margin-right:6px;}
+  .pred.alt{margin-top:6px; padding-top:0; border-top:none; color:var(--faint); font-size:12.5px;}
+  .pred.alt b{color:var(--faint);}
+  .pred .call{color:var(--faint);}
+  .pred.hit .call{color:var(--good);}
+  .pred.miss .call{color:var(--bad);}
+
+  .recbook{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; margin-top:var(--s3);}
+  .rec{background:linear-gradient(165deg,var(--p3),var(--p1)); border:1px solid var(--edge); border-radius:14px; padding:18px 20px;}
+  .rec .k{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); display:block;}
+  .rec .v{font-family:var(--serif); font-size:1.4rem; color:var(--text); font-variant-numeric:tabular-nums; display:block; margin-top:6px;}
+  .rec .v.bad{color:var(--bad);}
+  .rec .v.gold{color:var(--gold);}
+  .rec .s{color:var(--dim); font-size:13.5px; line-height:1.6; margin:8px 0 0;}
+  .rec .s .bad{color:var(--bad); font-weight:700;}
+  .rec .award-name{font-family:var(--serif); color:var(--gold); font-size:1.05rem; display:block;}
+  @media(hover:hover) and (pointer:fine){
+    .matchup:hover{box-shadow:var(--sh3)}
+  }
+
+  .keystat{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:11px; padding:14px 18px; margin-top:var(--s3); font-size:13.5px; color:var(--dim);}
+  .keystat b{color:var(--gold); font-weight:600;}
+
+  .pull{font-family:var(--serif); font-size:clamp(20px,3.6vw,32px); line-height:1.3; letter-spacing:-.02em; color:var(--text); border-left:2px solid var(--gold); padding-left:clamp(14px,3vw,26px); margin:var(--s4) 0 0; font-style:italic;}
+  .sig{font-family:var(--serif); font-style:italic; color:var(--gold); font-size:17px; margin-top:var(--s4); padding-top:var(--s2); border-top:1px solid var(--edge);}
+
+  footer{border-top:1px solid var(--edge); padding:var(--s4) 0 var(--s5); color:var(--faint); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  footer a{color:var(--gold)}
+
+  @media (max-width:720px){
+    .figs{grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px;}
+    .mrow{flex-wrap:wrap;}
+    .side.r{text-align:left;}
+    .vs{order:3; width:100%; text-align:left; padding:2px 0;}
+    .recbook{grid-template-columns:1fr;}
+    .pod{padding:14px 14px 16px;align-items:flex-start}
+    .pod-go{width:100%}
+    body{background-attachment:scroll}
+    .sitenav .links{width:100%}
+    .sitenav a{flex:1 1 auto;justify-content:center;padding:12px 8px}
+  }
+  .vhead{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:var(--s3);}
+  .vhead + .verdict{margin-top:6px;}
+  .divs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s3);}
+  .divs h3{color:var(--gold);font-size:18px;margin-bottom:10px;}
+  .shout{margin:var(--s3) 0 0;padding:0;list-style:none;}
+  .shout li{color:var(--dim);font-size:15px;line-height:1.6;padding:8px 0;border-bottom:1px solid var(--edge);}
+  .shout li b{color:var(--text);}
+  .bless{color:var(--dim);font-size:16px;margin-top:var(--s3);}
+  .tagline{font-family:var(--serif);color:var(--gold);font-size:19px;margin-top:var(--s2);}
+  @media (max-width:720px){ .divs{grid-template-columns:1fr;} }
+  .stdiv h3{color:var(--gold);font-size:18px;margin:0 0 12px;}
+  .srow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;column-gap:12px;row-gap:10px;align-items:center;
+    background:linear-gradient(165deg,var(--p2),var(--p1));border:1px solid var(--edge);border-left:3px solid var(--line);
+    border-radius:12px;padding:14px 16px;margin-bottom:10px;}
+  .srow.good{border-left-color:var(--good);} .srow.bad{border-left-color:var(--bad);}
+  .srow .rk{display:flex;flex-direction:column;align-items:center;line-height:1;}
+  .srow .rk .n{font-family:var(--serif);font-size:26px;color:var(--text);font-variant-numeric:tabular-nums;}
+  .srow .mv{font-size:10.5px;font-weight:700;margin-top:5px;letter-spacing:.02em;}
+  .srow .mv.up{color:var(--good);} .srow .mv.down{color:var(--bad);}
+  .srow .nm{font-family:var(--serif);font-size:18px;letter-spacing:-.01em;line-height:1.2;color:var(--text);}
+  .srow .mg{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:3px;}
+  .srow .rc{font-family:var(--serif);font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right;line-height:1;}
+  .srow .stk{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.1em;margin-top:6px;}
+  .srow .stk.w{color:var(--good);} .srow .stk.l{color:var(--bad);}
+  .srow .nums{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;}
+  .srow .nums span{background:#141C29;border:1px solid #1B2432;border-radius:8px;padding:6px 7px;min-width:0;
+    font-variant-numeric:tabular-nums;font-size:13px;color:var(--text);font-weight:600;line-height:1.3;}
+  .srow .nums i{display:block;font-style:normal;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;}
+  .srow .nums b{font-weight:600;} .srow .nums b.hi{color:var(--gold);} .srow .nums b.lo{color:var(--bad);}
+  .srow .tag2{grid-column:1 / -1;margin:0;color:var(--dim);font-size:13.5px;line-height:1.55;}
+  .skey{color:var(--faint);font-size:12px;margin:6px 0 0;}
+  @media (max-width:359px){ .srow .nums{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  .checkup{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; margin-top:var(--s3);}
+  .check .q{font-family:var(--serif); font-size:1.1rem; line-height:1.4; color:var(--text); display:block; margin-top:4px;}
+  .check .verdict-tag{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--gold); display:block; margin-top:10px;}
+  @media (max-width:720px){ .checkup{grid-template-columns:1fr;} }
+  .leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:var(--s3);}
+  .lcard{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:18px 18px 16px;border-top:2px solid var(--gold);display:flex;flex-direction:column;}
+  .lcard.good{border-top-color:var(--good);} .lcard.bad{border-top-color:var(--bad);}
+  .lhead{display:flex;flex-direction:column;gap:2px;margin-bottom:12px;}
+  .lhead .lt{font-family:var(--serif);font-size:19px;letter-spacing:-.01em;color:var(--text);}
+  .lhead .ls{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
+  .lrows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;}
+  .lrows li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:10px;row-gap:5px;align-items:baseline;}
+  .lrows .lr{font-family:var(--serif);font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums;}
+  .lrows .ln{font-size:13.5px;color:var(--text);font-weight:600;line-height:1.25;min-width:0;overflow-wrap:anywhere;}
+  .lrows .ln i,.lrows .lv i{display:block;font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;margin-top:2px;}
+  .lrows .lv{font-family:var(--serif);font-size:17px;color:var(--text);font-variant-numeric:tabular-nums;text-align:right;line-height:1.1;}
+  .lrows .lv i{letter-spacing:.06em;text-transform:none;}
+  .lrows .lbar{grid-column:2 / -1;height:4px;border-radius:3px;background:#1B2432;overflow:hidden;}
+  .lrows .lbar b{display:block;height:100%;border-radius:3px;background:var(--dim);opacity:.55;}
+  .lcard.gold li.top .lv,.lcard.gold li.top .lr{color:var(--gold);} .lcard.gold li.top .lbar b{background:var(--gold);opacity:1;}
+  .lcard.good li.top .lv,.lcard.good li.top .lr{color:var(--good);} .lcard.good li.top .lbar b{background:var(--good);opacity:1;}
+  .lcard.bad li.top .lv,.lcard.bad li.top .lr{color:var(--bad);} .lcard.bad li.top .lbar b{background:var(--bad);opacity:1;}
+  .lrows li.last{margin-top:6px;padding-top:10px;border-top:1px dashed var(--edge);}
+  .lrows li.last .lv,.lrows li.last .lr{color:var(--bad);} .lrows li.last .lbar b{background:var(--bad);opacity:.8;}
+  .lq{color:var(--dim);font-size:13px;line-height:1.55;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--edge);}
+  @media (max-width:900px){ .leaders{grid-template-columns:1fr;} }
+  .fn{color:var(--faint);font-size:13px;line-height:1.6;max-width:72ch;margin:var(--s3) 0 0;padding-left:12px;border-left:2px solid var(--line);}
+  .fn b{color:var(--gold);font-weight:700;}
+
+  .tbl{width:100%;border-collapse:collapse;margin-top:var(--s3);font-size:14.5px}
+  .tbl th{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  .tbl td{padding:11px 10px;border-bottom:1px solid var(--edge);color:var(--dim);vertical-align:top}
+  .tbl td:first-child{color:var(--text);font-weight:600}
+  .tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--serif);font-size:18px;color:var(--text)}
+  .tbl td.g{color:var(--gold)}
+  .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .grid3{display:grid;grid-template-columns:auto repeat(3,1fr);gap:6px;margin-top:var(--s3);font-size:13px}
+  .grid3 div{padding:10px 8px;border-radius:9px;background:#141C29;border:1px solid #1B2432;text-align:center;color:var(--dim)}
+  .grid3 .h{background:none;border:none;color:var(--faint);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  .grid3 .in{color:var(--good);border-color:rgba(61,220,151,.3);background:rgba(61,220,151,.07);font-weight:700}
+  .grid3 .out{color:var(--bad);border-color:rgba(255,107,107,.3);background:rgba(255,107,107,.07);font-weight:700}
+  .grid3 .tie{color:var(--gold);border-color:rgba(232,180,74,.35);background:rgba(232,180,74,.07);font-weight:700}
+  .bar{height:8px;border-radius:6px;background:#141C29;overflow:hidden;margin-top:6px}
+  .bar b{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#F7B13B)}
+  .routes{list-style:none;margin:var(--s3) 0 0;padding:0}
+  .routes li{padding:12px 0;border-bottom:1px solid var(--edge);color:var(--dim);font-size:15px;line-height:1.6}
+  .routes li b{color:var(--text)}
+  .routes li .pc{float:right;font-family:var(--serif);color:var(--gold);font-size:20px;margin-left:12px}
+  .small{font-size:13px;color:var(--faint);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+  <nav class="sitenav" aria-label="Site">
+    <a class="brand" href="/">Mohn Jadden</a>
+    <div class="links">
+      <a href="/">Home</a>
+      <a href="/the-franchise-2026-primer/">Primer</a>
+      <a href="/the-franchise-2026-recap/">Recap</a>
+      <a href="/the-franchise-2026-preseason/">Preseason</a>
+      <a href="/the-franchise-chronicle/">The Franchise</a>
+      <a href="/the-franchise-2026-draft-grades/">Draft Grades</a>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="kicker">The Franchise &middot; Week 14 &middot; Every Scenario &middot; By Mohn Jadden</div>
+    <h1>Every Way<span style="display:block;color:#F7B13B;font-style:italic">This Ends.</span></h1>
+    <p class="lede">Two byes. One last chair. Five games, ten matchup results, ten median results, and exactly 1,632 ways the regular season can finish. We ran every single one, so nobody has to do bye math on a napkin. <strong>Here is who needs what, and how likely it is.</strong></p>
+    <div class="figs">
+      <div class="fig"><div class="v">57%</div><div class="l">Dao gets the Strong Side bye</div></div>
+      <div class="fig"><div class="v">68%</div><div class="l">Chad gets the Weak Side bye</div></div>
+      <div class="fig"><div class="v">85%</div><div class="l">Janice takes the last chair</div></div>
+      <div class="fig"><div class="v">1,632</div><div class="l">Ways Week 14 can end</div></div>
+    </div>
+  </header>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Rules That Decide It</div>
+      <h2>Read This Before You Argue</h2>
+    </div>
+    <div class="panel">
+      <p><strong>The two division winners take seeds 1 and 2, and those are the byes.</strong> The other four spots go by record, and a tie there goes to total points. A tie for the division title goes to division record first.</p>
+      <p><strong>Division records going in:</strong> Chad 6&ndash;1, Dao 5&ndash;2, Nico&rsquo;d &amp; Dimed 5&ndash;2, Eric 4&ndash;3, Rob 4&ndash;4. Chad&rsquo;s game is a division game, so a Chad win moves him to 7&ndash;1 and a loss to 6&ndash;2. Eric&rsquo;s game is too, 5&ndash;3 or 4&ndash;4. Rob&rsquo;s isn&rsquo;t, because Janice is in the other division. He stays 4&ndash;4 no matter what.</p>
+      <p><strong>Eliminated:</strong> The Annexation of PR, Henrys Heros, Njigba Please. They can still spoil things, which is the whole point of Week 14.</p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Board</div>
+      <h2>Where Everyone Lands</h2>
+      <p class="intro">Bye chance and playoff chance for every team still alive, plus the most likely seed.</p>
+    </div>
+    <div class="panel tblwrap">
+      <table class="tbl">
+        <tr><th>Team</th><th class="n">Bye</th><th class="n">In</th><th>Most likely seed</th></tr>
+        <tr><td>TEAM HoldMyCHUBBBA (Chad)</td><td class="n">68%</td><td class="n">100%</td><td>2nd, 63%</td></tr>
+        <tr><td>D-Unit (Dao)</td><td class="n">57%</td><td class="n">100%</td><td>1st, 54%</td></tr>
+        <tr><td>Nico&rsquo;d &amp; Dimed (TJ)</td><td class="n">43%</td><td class="n">100%</td><td>1st, 40%</td></tr>
+        <tr><td>Ken You Not Pickett (Rob)</td><td class="n">26%</td><td class="n">100%</td><td>4th, 29%</td></tr>
+        <tr><td>The McClusterfucks (Eric)</td><td class="n">5.5%</td><td class="n">100%</td><td>5th, 47%</td></tr>
+        <tr><td>J Squad (Janice)</td><td class="n">0%</td><td class="n">85%</td><td>6th, 85%</td></tr>
+        <tr><td>Team KAS</td><td class="n">0%</td><td class="n">15%</td><td>Out, 85%</td></tr>
+      </table>
+    </div>
+    <p class="small narrow" style="margin-top:14px">The scenarios are exact. The percentages are estimates, built from Friday afternoon&rsquo;s projections and 300,000 simulated weeks. They&rsquo;ll move when lineups lock and Sunday starts.</p>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Strong Side</div>
+      <h2>Winner Gets the Week Off</h2>
+    </div>
+    <div class="panel">
+      <h3>D-Unit vs. Nico&rsquo;d &amp; Dimed</h3>
+      <p>Both are 17&ndash;9, and the game decides it.</p>
+      <ul class="routes">
+        <li><b>Dao beats TJ:</b> Dao wins the Strong Side and takes a bye. TJ is a wild card (3rd to 5th).</li>
+        <li><b>TJ beats Dao:</b> TJ wins the Strong Side and takes a bye. Dao is a wild card (3rd to 5th).</li>
+      </ul>
+      <p><strong>Dao, about 57%.</strong> Win and you&rsquo;re in the top two. Lose and you&rsquo;re a wild card: third about 35% of the time, fourth about 7%.</p>
+      <p><strong>TJ, about 43%.</strong> Same deal. Lose and it&rsquo;s third (34%), fourth (17%), or even fifth (6.5%) if a few results pile up behind him on points.</p>
+      <p>Dao has scored 202 more points than TJ. Points don&rsquo;t matter here. The game does.</p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Weak Side</div>
+      <h2>Chad Holds the Cards. Rob Holds a Knife.</h2>
+      <p class="intro">Three teams can still win the division, and which one does comes down to three results. Here is the exact rule, with probabilities.</p>
+    </div>
+    <ul class="routes">
+      <li><span class="pc">68%</span><b>HoldMyCHUBBBA (Chad) wins the Weak Side if:</b> he sweeps (any result from Rob and Eric), or he splits and Rob doesn&rsquo;t sweep, or he goes 0&ndash;2 while Rob goes 0&ndash;2 and Eric doesn&rsquo;t sweep. Chad wins every tie with Eric or Rob, because his division record is the best of the three.</li>
+      <li><span class="pc">26%</span><b>Ken You Not Pickett (Rob) wins it if:</b> he sweeps and Chad doesn&rsquo;t, or he goes 1&ndash;1 while Chad goes 0&ndash;2 and Eric doesn&rsquo;t sweep. A 1&ndash;1 Rob ties Chad at 17&ndash;11 only if Chad goes 1&ndash;1 too, and Chad wins that on division record.</li>
+      <li><span class="pc">5.6%</span><b>The McClusterfucks (Eric) wins it if:</b> he sweeps, Chad goes 0&ndash;2 and Rob doesn&rsquo;t sweep. If Rob goes 1&ndash;1 and ties Eric at 17&ndash;11, Eric wins on division record (5&ndash;3 against Rob&rsquo;s 4&ndash;4). Rob only beats Eric if Rob sweeps.</li>
+    </ul>
+    <div class="panel">
+      <h3>Every Weak Side scenario, all 27</h3>
+      <p>Each team gets 0, 1 or 2 results this week (the game plus the median). That makes 27 combinations, and every one is below. Written as Chad / Rob / Eric.</p>
+      <h3 style="margin-top:18px">Eric wins the division (2 of 27)</h3>
+      <ul class="routes">
+        <li><b>Chad 0, Rob 0, Eric 2:</b> Eric sweeps, the other two get shut out. Eric finishes 17&ndash;11 and wins the title.</li>
+        <li><b>Chad 0, Rob 1, Eric 2:</b> Eric and Rob tie at 17&ndash;11, and Eric wins it on division record. Chad is out at 16&ndash;12.</li>
+      </ul>
+      <p>That&rsquo;s it. Eric needs the full parlay: win his game, clear the median, Chad gets nothing, and Rob doesn&rsquo;t sweep. About 5.6%.</p>
+      <h3 style="margin-top:18px">Rob wins the division (8 of 27)</h3>
+      <ul class="routes">
+        <li><b>Chad 0, Rob 1, Eric 0:</b> Rob 17&ndash;11 beats Chad 16&ndash;12 and Eric 15&ndash;13.</li>
+        <li><b>Chad 0, Rob 1, Eric 1:</b> Rob 17&ndash;11 beats Eric 16&ndash;12 and Chad 16&ndash;12.</li>
+        <li><b>Chad 0, Rob 2, Eric 0:</b> Rob 18&ndash;10, clear winner.</li>
+        <li><b>Chad 0, Rob 2, Eric 1:</b> Rob 18&ndash;10, clear winner.</li>
+        <li><b>Chad 0, Rob 2, Eric 2:</b> Rob 18&ndash;10 beats Eric 17&ndash;11.</li>
+        <li><b>Chad 1, Rob 2, Eric 0:</b> Rob 18&ndash;10 beats Chad 17&ndash;11.</li>
+        <li><b>Chad 1, Rob 2, Eric 1:</b> Rob 18&ndash;10 beats Chad 17&ndash;11.</li>
+        <li><b>Chad 1, Rob 2, Eric 2:</b> Rob 18&ndash;10 beats Chad and Eric at 17&ndash;11.</li>
+      </ul>
+      <h3 style="margin-top:18px">Chad wins the division (17 of 27)</h3>
+      <ul class="routes">
+        <li><b>Chad 2, any Rob, any Eric (9 combos):</b> Chad finishes 18&ndash;10. If Rob also goes 2&ndash;0 they tie, and Chad wins it on division record.</li>
+        <li><b>Chad 1, Rob 0 or 1, any Eric (6 combos):</b> Chad finishes 17&ndash;11. Anyone who ties him loses on division record.</li>
+        <li><b>Chad 0, Rob 0, Eric 0 or 1 (2 combos):</b> Chad finishes 16&ndash;12, tied with Rob (and with Eric if he gets one result), and wins on division record.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <p><strong>The swing game is Chad vs. Team KAS.</strong> Chad is a clear favorite (about 74%) and the bye is nearly his if he wins it: about 86%. If Team KAS wins, Chad&rsquo;s bye chance falls to about 19%.</p>
+      <p>Everyone who misses the Weak Side title is a wild card, landing anywhere from 3rd to 5th. Rob finishes 3rd to 5th about 74% of the time. Eric lands in 4th or 5th about 84% of the time.</p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Last Chair</div>
+      <h2>J Squad vs. Team KAS</h2>
+      <p class="intro">Janice is 13&ndash;13. Team KAS is 12&ndash;14. Only seed six is open, and the equation is simple: how many results each of them gets this week, out of two.</p>
+    </div>
+    <div class="panel">
+      <div class="grid3">
+        <div class="h"></div><div class="h">KAS 0</div><div class="h">KAS 1</div><div class="h">KAS 2</div>
+        <div class="h">Janice 0</div><div class="in">Janice in</div><div class="tie">Points decide</div><div class="out">KAS in</div>
+        <div class="h">Janice 1</div><div class="in">Janice in</div><div class="in">Janice in</div><div class="tie">Points decide</div>
+        <div class="h">Janice 2</div><div class="in">Janice in</div><div class="in">Janice in</div><div class="in">Janice in</div>
+      </div>
+      <p style="margin-top:16px">Janice is <strong>in about 85%</strong> of the time. She&rsquo;s out cleanly only if Team KAS sweeps and she&rsquo;s swept. The two gold boxes are record ties, and total points decide them. Janice starts with a 7.14-point lead, and this week&rsquo;s scores add to it or erase it.</p>
+            <ul class="routes">
+        <li><b>Janice gets 2:</b> Janice is in, whatever KAS does.</li>
+        <li><b>Janice gets 1, KAS gets 0 or 1:</b> Janice is in.</li>
+        <li><b>Janice gets 1, KAS gets 2:</b> tied on record, total points decide.</li>
+        <li><b>Janice gets 0, KAS gets 0:</b> Janice is in.</li>
+        <li><b>Janice gets 0, KAS gets 1:</b> tied on record, total points decide.</li>
+        <li><b>Janice gets 0, KAS gets 2:</b> Team KAS is in.</li>
+      </ul>
+      <p><strong>Team KAS needs to beat Chad first.</strong> That&rsquo;s a game they win about one time in four, and most of their paths to the chair run through it.</p>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Strange Bedfellows</div>
+      <h2>Who Should Root for Whom</h2>
+      <p class="intro">Two of this week&rsquo;s games are about somebody else&rsquo;s fate. Here is how the loyalties line up.</p>
+    </div>
+    <div class="recbook">
+      <div class="rec"><span class="award-name">Rob &amp; Team KAS</span><p class="s">Rob needs Chad to lose, so he&rsquo;s rooting for Team KAS. Team KAS needs Janice to lose, so it&rsquo;s rooting for Rob. If Rob beats Janice, Team KAS&rsquo;s odds jump from about 3% to about 23%.</p></div>
+      <div class="rec"><span class="award-name">Chad &amp; Janice</span><p class="s">Chad needs Rob to stay under a sweep, so he&rsquo;s rooting for Janice. Janice needs Team KAS beaten, so she&rsquo;s rooting for Chad.</p></div>
+      <div class="rec"><span class="award-name">Eric</span><p class="s">Needs the whole parlay: beat Henrys Heros and clear the median, Chad swept, Rob not. About one in eighteen.</p></div>
+      <div class="rec"><span class="award-name">Dao &amp; TJ</span><p class="s">Nobody to root for but themselves. Win the game, get the week off.</p></div>
+    </div>
+  </section>
+
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Byes</div>
+      <h2>Who Actually Gets the Week Off</h2>
+      <p class="intro">Put the two divisions together and these are the most likely pairs.</p>
+    </div>
+    <div class="panel tblwrap">
+      <table class="tbl">
+        <tr><th>The byes go to</th><th class="n">Chance</th></tr>
+        <tr><td>Chad and Dao</td><td class="n">39%</td></tr>
+        <tr><td>Chad and TJ</td><td class="n">29%</td></tr>
+        <tr><td>Dao and Rob</td><td class="n">15%</td></tr>
+        <tr><td>Rob and TJ</td><td class="n">11%</td></tr>
+        <tr><td>Dao and Eric</td><td class="n">3%</td></tr>
+        <tr><td>Eric and TJ</td><td class="n">2%</td></tr>
+      </table>
+    </div>
+    <div class="narrow">
+      <p class="pull">Two of you get the week off. One of you gets a chair. Everyone else gets the dip.</p>
+      <p class="small" style="margin-top:22px">The odds are estimates from Friday&rsquo;s projections and will shift once lineups lock and Sunday starts.</p>
+      <p class="tagline">The Franchise: thirteen weeks of planning, one week of panic.</p>
+      <p class="sig">Mohn Jadden &mdash; Keeping it real for a while</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>The Franchise &middot; Week 14, 2026 &middot; Compiled by Mohn Jadden.</span>
+    <span><a href="/the-franchise-2026-recap/">All recaps</a> &middot; <a href="/the-franchise-2026-recap/week-13/">Week 13 recap</a></span>
+  </footer>
+</div>
+</body>
+</html>
