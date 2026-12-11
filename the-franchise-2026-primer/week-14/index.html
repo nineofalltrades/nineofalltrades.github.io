@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090E">
+<title>The Franchise &mdash; Week 14 Primer: Ten to Nine</title>
+<meta name="description" content="The Vikings win 10–9, Team KAS gets 26.80 out of three starters, Nico’d &amp; Dimed and D-Unit meet at 17–9, and J Squad starts nobody at defense.">
+<link rel="canonical" href="/the-franchise-2026-primer/week-14/">
+<style>
+:root{
+ --ink:#07090E; --p1:#0D1119; --p2:#141A25; --p3:#1D2534; --line:#2A3446;
+ --edge:#28324399; --text:#EDF1F8; --dim:#93A3B9; --faint:#61728A;
+ --rb:#F0894D; --wr:#3FC7AE; --qb:#B07EF0; --te:#F2C94C;
+ --gold:#E8B44A; --good:#3DDC97; --bad:#FF6B6B; --hot:#FF8355;
+ --serif:ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+ --sans:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+ --s1:8px;--s2:16px;--s3:26px;--s4:44px;--s5:76px;--s6:120px;
+ --sh1:0 1px 2px rgba(2,5,10,.55),0 3px 10px rgba(2,5,10,.4);
+ --sh2:0 3px 8px rgba(2,5,10,.6),0 16px 40px rgba(2,5,10,.5);
+ --pad:clamp(16px,4vw,26px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font-family:var(--sans);line-height:1.75;
+ -webkit-font-smoothing:antialiased;overflow-x:hidden;
+ background-image:
+  radial-gradient(1100px 620px at 8% -6%,rgba(232,180,74,.10),transparent 62%),
+  radial-gradient(900px 560px at 96% 12%,rgba(63,199,174,.07),transparent 60%),
+  radial-gradient(900px 700px at 40% 62%,rgba(240,137,77,.06),transparent 64%),
+  radial-gradient(800px 600px at 70% 100%,rgba(176,126,240,.05),transparent 62%);
+ background-attachment:fixed;}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.035;z-index:1;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");}
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--pad);position:relative;z-index:2}
+.narrow{max-width:720px;margin:0 auto}
+h1{font-family:var(--serif);font-weight:600;letter-spacing:-.035em;line-height:.98;
+ font-size:clamp(34px,9vw,88px)}
+h2{font-family:var(--serif);font-weight:600;letter-spacing:-.03em;line-height:1.08;
+ font-size:clamp(26px,5.2vw,52px)}
+.kicker{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+p{font-size:clamp(16px,2.4vw,17.5px);color:var(--dim);margin-top:var(--s2)}
+p strong,li strong{color:var(--text);font-weight:600}
+em{color:var(--text);font-style:italic}
+section{padding:clamp(56px,12vw,120px) 0;position:relative}
+.act{border-top:1px solid var(--edge)}
+.reveal{opacity:0;transform:translateY(22px);
+ transition:opacity .85s cubic-bezier(.16,.8,.3,1),transform .85s cubic-bezier(.16,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+ padding:clamp(40px,8vw,76px) 0 clamp(56px,10vw,76px)}
+.hero h1{margin:var(--s3) 0}
+.hero .lede{font-size:clamp(17px,2.6vw,21px);color:var(--dim);max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,4vw,44px);margin-top:var(--s4)}
+.fig .v{font-family:var(--serif);font-size:clamp(28px,6vw,46px);line-height:1;letter-spacing:-.03em;color:var(--gold)}
+.fig .l{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-top:8px}
+.scrollcue{margin-top:var(--s4);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
+.scrollcue span{display:inline-block;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+.pull{font-family:var(--serif);font-size:clamp(22px,4vw,40px);line-height:1.25;letter-spacing:-.02em;
+ color:var(--text);border-left:2px solid var(--gold);padding-left:clamp(14px,3vw,26px);margin:var(--s4) 0}
+
+.keystat{background:linear-gradient(170deg,#1B2432,#131A26);border:1px solid var(--edge);
+ border-left:2px solid var(--gold);border-radius:11px;padding:var(--s2) var(--s3);margin:var(--s3) 0;
+ font-size:clamp(14.5px,2.2vw,15.5px);color:var(--dim)}
+.keystat b{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;
+ display:block;margin-bottom:5px}
+.keystat.bad{border-left-color:var(--bad)} .keystat.bad b{color:var(--bad)}
+.keystat.good{border-left-color:var(--good)} .keystat.good b{color:var(--good)}
+
+.panel{background:linear-gradient(170deg,var(--p2),var(--p1));border:1px solid var(--edge);
+ border-radius:17px;padding:clamp(14px,3vw,26px);box-shadow:var(--sh2);margin-top:var(--s3)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:right;font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--faint);
+ font-weight:600;padding:8px 10px;border-bottom:1px solid var(--edge);white-space:nowrap}
+td{text-align:right;padding:9px 10px;border-bottom:1px solid #161E2B;font-variant-numeric:tabular-nums}
+th.l,td.l{text-align:left}
+tbody tr{transition:background .16s}
+.good{color:var(--good)} .bad{color:var(--bad)} .gold{color:var(--gold)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.scroll table{min-width:560px}
+td .sub{display:block;font-size:12px;color:var(--faint);line-height:1.3}
+
+.matchup{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);
+ border-radius:16px;padding:clamp(16px,3vw,26px);box-shadow:var(--sh2);position:relative;
+ overflow:hidden;margin-top:var(--s2)}
+.matchup::before{content:'';position:absolute;inset:0 0 auto 0;height:2px;
+ background:linear-gradient(90deg,var(--gold),transparent 70%)}
+.matchup.flip::before{background:linear-gradient(90deg,var(--bad),transparent 70%)}
+.matchup.clean::before{background:linear-gradient(90deg,var(--good),transparent 70%)}
+.matchup.light::before{background:linear-gradient(90deg,var(--wr),transparent 70%)}
+.mhead{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.mtitle{font-family:var(--serif);font-size:clamp(19px,3vw,28px);letter-spacing:-.02em;line-height:1.2}
+.mtitle .sm{color:var(--faint);font-size:.62em;font-family:var(--sans);letter-spacing:.02em}
+.flag{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;
+ padding:4px 9px;border-radius:6px;background:rgba(255,107,107,.12);color:var(--bad);flex:none}
+.flag.calm{background:#161E2B;color:var(--faint)}
+
+.swingbar{margin-top:var(--s3);display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(8px,2vw,18px);
+ align-items:center;background:#111825;border:1px solid #1D2634;border-radius:12px;
+ padding:clamp(12px,2.5vw,18px)}
+.sb{min-width:0}
+.sb .lbl{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.sb .val{font-family:var(--serif);font-size:clamp(15px,2.6vw,20px);letter-spacing:-.015em;
+ line-height:1.25;margin-top:5px;color:var(--dim)}
+.sb.now .val{color:var(--text)}
+.sb.now .lbl{color:var(--gold)}
+.arrow{font-size:20px;color:var(--gold);line-height:1;flex:none}
+.swingnote{margin-top:10px;font-size:12.5px;color:var(--faint);text-align:center}
+.swingnote b{color:var(--bad);font-weight:700}
+
+.statlines{margin-top:var(--s3);border-top:1px solid var(--edge);padding-top:var(--s2)}
+.statlines .hd{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.statline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:4px 0;font-size:13.5px}
+.statline .tag{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
+ padding:2px 7px;border-radius:5px;background:#161E2B;color:var(--faint);flex:none}
+.statline .tag.good{color:var(--good);background:rgba(61,220,151,.10)}
+.statline .tag.bad{color:var(--bad);background:rgba(255,107,107,.10)}
+.statline .nm{color:var(--text);font-weight:600;flex:none}
+.statline .who{color:var(--faint);font-size:12px;flex:1 1 auto;min-width:0}
+.statline .pts{font-variant-numeric:tabular-nums;font-weight:700;flex:none}
+.statline .d{font-size:12px;color:var(--faint);font-weight:400;margin-left:4px}
+.matchup .vl{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
+ font-weight:600;margin-top:var(--s3);display:block}
+.matchup .verdict{font-size:14.5px;color:var(--dim);line-height:1.68;margin-top:var(--s1)}
+.pred{margin-top:var(--s2);padding-top:var(--s2);border-top:1px solid var(--edge);
+ font-size:14px;color:var(--text);font-variant-numeric:tabular-nums}
+.pred b{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:10.5px;
+ margin-right:8px;font-weight:600}
+.pred.alt{margin-top:6px;padding-top:0;border-top:none;font-size:12.5px;color:var(--faint)}
+.pred.alt b{color:var(--faint)}
+.pred.adj{margin-top:6px;padding-top:0;border-top:none;font-size:12.5px;color:var(--wr)}
+.pred.adj b{color:var(--wr)}
+
+.recbook{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--s2);margin-top:var(--s3)}
+.rec{background:linear-gradient(165deg,#1E2A3C,var(--p1));border:1px solid rgba(232,180,74,.22);
+ border-radius:14px;padding:16px 18px;position:relative;overflow:hidden}
+.rec::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+.rec.bad::before{background:var(--bad)}
+.rec.teal::before{background:var(--wr)}
+.rec.rb::before{background:var(--rb)}
+.rec .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.rec.bad .k{color:var(--bad)}
+.rec.teal .k{color:var(--wr)}
+.rec.rb .k{color:var(--rb)}
+.rec .v{font-family:var(--serif);font-size:26px;line-height:1.1;margin:8px 0 6px;letter-spacing:-.02em}
+.rec .s{font-size:13.5px;color:var(--dim);line-height:1.45}
+
+.sig{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:17px;margin-top:var(--s4);
+ padding-top:var(--s2);border-top:1px solid var(--edge)}
+footer{border-top:1px solid var(--edge);padding:var(--s4) 0 var(--s5);color:var(--faint);font-size:13.5px}
+
+@media(hover:hover) and (pointer:fine){ tbody tr:hover{background:#18202Ecc} }
+@media(max-width:720px){
+ .figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+ .hero{min-height:0}
+ table{font-size:12.5px}
+ .scroll{box-shadow:inset -22px 0 16px -12px rgba(7,9,14,.92)}
+ body{background-attachment:scroll}
+ .swingbar{grid-template-columns:1fr;gap:10px;text-align:center}
+ .arrow{transform:rotate(90deg)}
+}
+@media(max-width:420px){ .figs{grid-template-columns:1fr 1fr} }
+.sitenav{display:flex;flex-wrap:wrap;align-items:center;padding:12px 0 0}
+.sitenav .brand{flex:1 1 auto;min-width:min(100%,160px);padding:10px 12px 10px 0;
+ font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;
+ text-decoration:none;border-bottom:none}
+.sitenav .links{display:flex;flex-wrap:wrap}
+.sitenav a{color:var(--faint);text-decoration:none;border-bottom:none;font-size:11.5px;letter-spacing:.12em;
+ text-transform:uppercase;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;
+ border-radius:8px}
+.sitenav a:hover{color:var(--gold);background:rgba(232,180,74,.08);border-bottom:none}
+.sitenav a.here{color:var(--gold)}
+.sitenav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:720px){
+ .sitenav .links{width:100%}
+ .sitenav a{flex:1 1 auto;justify-content:center;padding:12px 8px}
+}
+footer a{color:var(--gold);text-decoration:none}
+.tag.mid{color:var(--gold);background:rgba(232,180,74,.10)}
+@media(max-width:720px){
+ .ledger table{font-size:14px}
+ .ledger thead{display:none}
+ .ledger tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;padding:14px 2px;border-bottom:1px solid #161E2B}
+ .ledger tbody tr:last-child{border-bottom:none}
+ .ledger td{border:none;padding:0;text-align:left}
+ .ledger td:nth-child(1){grid-column:1/-1;color:var(--text);font-weight:600}
+ .ledger td:nth-child(1) .sub{font-weight:400;margin-top:2px}
+ .ledger td:nth-child(2){grid-column:1/-1;font-size:12px;color:var(--gold);letter-spacing:.04em;margin-bottom:6px}
+ .ledger td[data-l]::before{content:attr(data-l);display:block;font-size:9.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--faint);font-weight:600;margin-bottom:1px}
+}
+@media(max-width:720px){
+ .tape thead{display:none}
+ .tape tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;padding:14px 2px;border-bottom:1px solid #161E2B}
+ .tape tbody tr:last-child{border-bottom:none}
+ .tape td{border:none;padding:0;text-align:left}
+ .tape td:first-child{grid-column:1/-1;color:var(--text);font-weight:600;font-size:13.5px}
+ .tape td[data-l]::before{content:attr(data-l);display:block;font-size:9.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--faint);font-weight:600;margin-bottom:2px}
+}
+</style></head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+<nav class="sitenav" aria-label="Site">
+  <a class="brand" href="/">Mohn Jadden</a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a class="here" href="/the-franchise-2026-primer/">Primer</a>
+    <a href="/the-franchise-2026-recap/">Recap</a>
+    <a href="/the-franchise-2026-preseason/">Preseason</a>
+    <a href="/the-franchise-chronicle/">The Franchise</a>
+    <a href="/the-franchise-2026-draft-grades/">Draft Grades</a>
+  </div>
+</nav>
+<header class="hero">
+  <div class="kicker">The Franchise · 2026 Week 14 Primer · By Mohn Jadden</div>
+  <h1>Ten<br>to Nine.</h1>
+  <p class="lede">The Vikings beat the Patriots 10–9 on Thursday night in a game with one touchdown, three Kirk Cousins turnovers and two Tommy DeVito interceptions. Eight Franchise starters played in it and combined for 70.20 points, 3.96 under what they were supposed to do. Team KAS put three of them on the field, needed all three to boom, and got 26.80. Now it’s the last week of the regular season: Nico’d &amp; Dimed and D-Unit meet tied at 17–9, two teams are tied at 16–10 for the Weak Side, and J Squad is one ugly Sunday from handing sixth place to Team KAS.</p>
+  <div class="scrollcue"><span>↓ Sunday is coming</span></div>
+</header>
+</div>
+<section class="act"><div class="wrap">
+  <div class="narrow reveal">
+    <div class="kicker">The Headline</div>
+    <h2>One touchdown. Jordan Mason scored it.</h2>
+    <p>Foxborough got the lowest-scoring first half in the league this year, four field goals all night and exactly one trip into the end zone, a Jordan Mason run that held up because rookie safety Jacob Thomas caught a Byron Murphy deflection off DeVito in the final minute. DeVito, making his third start for the injured Drake Maye, finished 16 of 33 for 163 yards. Mason ran 12 times for 38 yards and that touchdown, good for 11.70 for Nico’d &amp; Dimed; Justin Jefferson caught seven for 83 and still came up 4.02 short for Team KAS, with his quarterback giving the ball away three times.</p>
+    <p>The league tie-in is mostly one team. Team KAS had Jefferson, Aaron Jones and Hunter Henry in this game, projected for 32.43 combined, and got 26.80, which leaves it at a 106.08 Live Proj against a median of 126.04 in the one week it can’t afford it. On the other end, Ken You Not Pickett’s Vikings defense held New England to nine points with two picks and three sacks for 11.00, and Will Reichard’s one field goal and extra point left D-Unit 2.49 light.</p>
+  </div>
+  <div class="panel narrow reveal ledger"><table><thead><tr><th class="l">Already played</th><th class="l">Team</th><th>Proj</th><th>Actual</th><th>+/−</th></tr></thead><tbody>
+<tr><td class="l">Justin Jefferson <span class="sub">7 catches, 83 yards</span></td><td class="l">Team KAS</td><td data-l="Proj">15.82</td><td data-l="Actual" class="gold">11.80</td><td data-l="Delta">−4.02</td></tr>
+<tr><td class="l">Jordan Mason <span class="sub">12 carries, 38 yards, TD</span></td><td class="l">Nico’d &amp; Dimed</td><td data-l="Proj">10.13</td><td data-l="Actual" class="gold">11.70</td><td data-l="Delta">+1.57</td></tr>
+<tr><td class="l">Vikings DEF <span class="sub">9 allowed, 2 INT, 3 sacks</span></td><td class="l">Ken You Not Pickett</td><td data-l="Proj">8.08</td><td data-l="Actual" class="gold">11.00</td><td data-l="Delta">+2.92</td></tr>
+<tr><td class="l">Aaron Jones <span class="sub">34 rush yards, 3 catches for 33</span></td><td class="l">Team KAS</td><td data-l="Proj">10.08</td><td data-l="Actual" class="gold">9.20</td><td data-l="Delta">−0.88</td></tr>
+<tr><td class="l">Romeo Doubs <span class="sub">4 catches, 54 yards</span></td><td class="l">Njigba Please</td><td data-l="Proj">5.99</td><td data-l="Actual" class="gold">7.40</td><td data-l="Delta">+1.41</td></tr>
+<tr><td class="l">T.J. Hockenson <span class="sub">5 catches, 48 yards</span></td><td class="l">J Squad</td><td data-l="Proj">9.04</td><td data-l="Actual" class="gold">7.30</td><td data-l="Delta">−1.74</td></tr>
+<tr><td class="l">Will Reichard <span class="sub">FG 50+, PAT</span></td><td class="l">D-Unit</td><td data-l="Proj">8.49</td><td data-l="Actual" class="gold">6.00</td><td data-l="Delta">−2.49</td></tr>
+<tr><td class="l">Hunter Henry <span class="sub">3 catches, 43 yards</span></td><td class="l">Team KAS</td><td data-l="Proj">6.53</td><td data-l="Actual" class="gold">5.80</td><td data-l="Delta">−0.73</td></tr>
+</tbody></table></div>
+  <div class="narrow reveal"><div class="keystat bad"><b>Key Stat</b>The best Franchise score of the night was Justin Jefferson’s <strong class="gold">11.80</strong>. A defense finished 0.80 behind him.</div></div>
+</div></section>
+<section class="act"><div class="wrap">
+  <div class="narrow reveal">
+    <div class="kicker">The Matchups</div>
+    <h2>Last call.</h2>
+    <p>Fourteen weeks come down to this one: a Strong Side lead decided head-to-head, a Weak Side tie that two teams settle against other people, and a sixth seed that only goes away if J Squad lets it.</p>
+  </div>
+  <article class="matchup reveal">
+    <div class="mhead"><div class="mtitle">Nico’d &amp; Dimed <span class="sm">TJ</span> vs. D-Unit <span class="sm">Dao</span></div><div class="flag ">Strong Side</div></div>
+    <div class="swingbar"><div class="sb now"><div class="lbl">Nico’d &amp; Dimed</div><div class="val">133.93</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">D-Unit</div><div class="val">141.50</div></div></div>
+    <div class="swingnote">Two teams at 17–9, and <b>the favorite’s best back hasn’t practiced</b>.</div>
+    <div class="statlines"><div class="hd">Already Played</div><div class="statline"><span class="tag good">Boom</span><span class="nm">Jordan Mason</span><span class="who">MIN · Nico’d &amp; Dimed</span><span class="pts">11.70<span class="d">+1.57</span></span></div><div class="statline"><span class="tag bad">Bust</span><span class="nm">Will Reichard</span><span class="who">MIN · D-Unit</span><span class="pts">6.00<span class="d">−2.49</span></span></div></div>
+    <span class="vl">The read</span>
+    <p class="verdict">Mason’s 38 yards won’t make anybody’s highlight reel, but in a 10–9 game the only touchdown is a boom, while Dao’s kicker got one swing from 50-plus and an extra point. The whole matchup hangs on Jahmyr Gibbs, who missed Wednesday and Thursday with a low ankle sprain and carries a 26.17 projection, though TJ has a bad ankle of his own in the flex: Bhayshul Tuten, out the last two games, plays Monday night. Around him are Brock Purdy, DeVonta Smith and a Bijan Robinson playing without Michael Penix. D-Unit by 7.57 if Gibbs plays; Dao has two titles, TJ has last year’s, and the winner takes the inside track on the Strong Side.</p>
+    <div class="pred"><b>Yahoo</b>D-Unit 141.50 – 133.93 (by 7.57)</div>
+  </article>
+  <article class="matchup reveal">
+    <div class="mhead"><div class="mtitle">The McClusterfucks <span class="sm">Eric</span> vs. Henrys Heros <span class="sm">Chris</span></div><div class="flag calm">Seeding vs. spite</div></div>
+    <div class="swingbar"><div class="sb now"><div class="lbl">The McClusterfucks</div><div class="val">133.09</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Henrys Heros</div><div class="val">121.10</div></div></div>
+    <div class="swingnote">Nobody has played, and <b>one side has nothing to play for</b>.</div>
+    <span class="vl">The read</span>
+    <p class="verdict">Neither lineup had anyone in Foxborough, so this is all Sunday: C.J. Stroud, Christian McCaffrey and Sam LaPorta against Jared Goff, Derrick Henry and Tee Higgins. Henrys Heros is starting Kyle Pitts, questionable and picked up for $0, and Quinshon Judkins, who sat Thursday in concussion protocol. The McClusterfucks have clinched and still have a sliver of a path to the Weak Side if both 16–10 teams stumble twice. McClusterfucks by 11.99, and Chris, at 9–17, gets to decide how annoying he wants to be about it.</p>
+    <div class="pred"><b>Yahoo</b>The McClusterfucks 133.09 – 121.10 (by 11.99)</div>
+  </article>
+  <article class="matchup reveal">
+    <div class="mhead"><div class="mtitle">TEAM HoldMyCHUBBBA <span class="sm">Chad</span> vs. Team KAS</div><div class="flag ">Weak Side tie</div></div>
+    <div class="swingbar"><div class="sb now"><div class="lbl">TEAM HoldMyCHUBBBA</div><div class="val">130.97</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Team KAS</div><div class="val">106.08</div></div></div>
+    <div class="swingnote">Three Vikings and a Patriot <b>needed to boom, and none did</b>.</div>
+    <div class="statlines"><div class="hd">Already Played</div><div class="statline"><span class="tag bad">Bust</span><span class="nm">Justin Jefferson</span><span class="who">MIN · Team KAS</span><span class="pts">11.80<span class="d">−4.02</span></span></div><div class="statline"><span class="tag mid">Decent</span><span class="nm">Aaron Jones</span><span class="who">MIN · Team KAS</span><span class="pts">9.20<span class="d">−0.88</span></span></div><div class="statline"><span class="tag mid">Decent</span><span class="nm">Hunter Henry</span><span class="who">NE · Team KAS</span><span class="pts">5.80<span class="d">−0.73</span></span></div></div>
+    <span class="vl">The read</span>
+    <p class="verdict">Jefferson was the bust that mattered, seven catches for 83 and no score with Cousins throwing the ball to everyone; Jones (34 rushing, 33 receiving) and Henry (3 for 43) landed within a point of their numbers, which is exactly the problem when you need ceiling. What’s left for Team KAS is Josh Allen on Sunday night, Ashton Jeanty and Ladd McConkey, and it needs a win, the median and a J Squad collapse all at once. Chad brings Chuba Hubbard, James Cook and Jonathan Taylor, and he needs the win too, with Ken You Not Pickett sitting at the same 16–10. TEAM HoldMyCHUBBBA by 24.89.</p>
+    <div class="pred"><b>Yahoo</b>TEAM HoldMyCHUBBBA 130.97 – 106.08 (by 24.89)</div>
+  </article>
+  <article class="matchup reveal">
+    <div class="mhead"><div class="mtitle">The Annexation of PR <span class="sm">Curtis</span> vs. Njigba Please</div><div class="flag calm">Consolation</div></div>
+    <div class="swingbar"><div class="sb now"><div class="lbl">The Annexation of PR</div><div class="val">102.51</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Njigba Please</div><div class="val">120.66</div></div></div>
+    <div class="swingnote">Both eliminated. <b>Somebody still has to win it.</b></div>
+    <div class="statlines"><div class="hd">Already Played</div><div class="statline"><span class="tag mid">Decent</span><span class="nm">Romeo Doubs</span><span class="who">NE · Njigba Please</span><span class="pts">7.40<span class="d">+1.41</span></span></div></div>
+    <span class="vl">The read</span>
+    <p class="verdict">Romeo Doubs caught four for 54 in a nine-point offense, 1.41 over his number, which counts as a highlight in Foxborough this week. Curtis answers with Matthew Stafford against the 49ers and three questionable tags in D’Andre Swift, Matthew Golden and KC Concepcion. Njigba Please by 18.15, and the only people watching are the two managers.</p>
+    <div class="pred"><b>Yahoo</b>Njigba Please 120.66 – 102.51 (by 18.15)</div>
+  </article>
+  <article class="matchup reveal">
+    <div class="mhead"><div class="mtitle">J Squad <span class="sm">Janice</span> vs. Ken You Not Pickett <span class="sm">Rob</span></div><div class="flag ">Sixth seed</div></div>
+    <div class="swingbar"><div class="sb now"><div class="lbl">J Squad</div><div class="val">118.22</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Ken You Not Pickett</div><div class="val">133.74</div></div></div>
+    <div class="swingnote">Rob’s best Thursday player <b>was a defense</b>.</div>
+    <div class="statlines"><div class="hd">Already Played</div><div class="statline"><span class="tag good">Boom</span><span class="nm">Vikings DEF</span><span class="who">MIN · Ken You Not Pickett</span><span class="pts">11.00<span class="d">+2.92</span></span></div><div class="statline"><span class="tag bad">Bust</span><span class="nm">T.J. Hockenson</span><span class="who">MIN · J Squad</span><span class="pts">7.30<span class="d">−1.74</span></span></div></div>
+    <span class="vl">The read</span>
+    <p class="verdict">The Vikings defense boomed for Rob, nine points allowed, two interceptions and three sacks, while Hockenson’s five catches for 48 left J Squad 1.74 short, and J Squad has no defense in its lineup at all (see below). Ken You Not Pickett needs this to keep pace with CHUBBBA at 16–10, and has Caleb Williams, Bucky Irving and Saquon Barkley to get it. J Squad can lose and still be fine: Team KAS only catches her with a 2–0 week against her 0–2, and she carries 7.14 more points for into that tie. Ken You Not Pickett by 15.52.</p>
+    <div class="pred"><b>Yahoo</b>Ken You Not Pickett 133.74 – 118.22 (by 15.52)</div>
+  </article>
+</div></section>
+<section class="act"><div class="wrap">
+  <div class="narrow reveal">
+    <div class="kicker">Bye Week Check</div>
+    <h2>Two teams off. One empty chair.</h2>
+    <p>The Cardinals and Cowboys are on bye, and every lineup cleared them, Njigba Please and The Annexation of PR included. One lineup found a different way to start a zero.</p>
+  </div>
+  <div class="recbook">
+    <article class="rec bad reveal"><div class="k">DEF · (Empty)</div><div class="v">Browns DEF, on the bench</div><div class="s"><strong>J Squad</strong> paid $3 for the Browns on this week’s waivers, dropped Green Bay to do it, and left the Browns on the bench with the defense slot reading “(Empty).” Last week it was 41.00 points on her bench; this week it’s a whole position.</div></article>
+  </div>
+</div></section>
+<section class="act"><div class="wrap">
+  <div class="narrow reveal">
+    <div class="kicker">Sick Bay</div>
+    <h2>Watch the Friday report.</h2>
+  </div>
+  <div class="recbook">
+    <article class="rec bad reveal"><div class="k">Ankle · DNP Wed &amp; Thu</div><div class="v">Jahmyr Gibbs</div><div class="s">A low ankle sprain from Week 13, and Detroit is reportedly being careful. He starts for <strong>D-Unit</strong> in the biggest game of the week.</div></article>
+    <article class="rec bad reveal"><div class="k">Ankle/foot · Limited Thu</div><div class="v">Bhayshul Tuten</div><div class="s">He’s missed two straight games and got back to a limited practice Thursday. He’s the <strong>Nico’d &amp; Dimed</strong> flex, on Monday night.</div></article>
+    <article class="rec bad reveal"><div class="k">Concussion · DNP Thu</div><div class="v">Quinshon Judkins</div><div class="s">In the protocol and off the practice field. He starts for <strong>Henrys Heros</strong>.</div></article>
+    <article class="rec  reveal"><div class="k">Finger/ankle · Limited Thu</div><div class="v">Josh Jacobs</div><div class="s">Back from a broken finger last week and limited again. He starts for <strong>Ken You Not Pickett</strong> on Sunday night.</div></article>
+    <article class="rec  reveal"><div class="k">Ankle · Expected to play</div><div class="v">Brock Bowers</div><div class="s">Limited Wednesday, and Klint Kubiak says he expects him to go. He’s the <strong>Nico’d &amp; Dimed</strong> tight end.</div></article>
+  </div>
+</div></section>
+<section class="act"><div class="wrap">
+  <div class="narrow reveal">
+    <div class="kicker">The Wire</div>
+    <h2>Insurance, and a returned gift.</h2>
+  </div>
+  <div class="recbook">
+    <article class="rec teal reveal"><div class="k">$5 · Lions RB</div><div class="v">Sione Vaki</div><div class="s"><strong>D-Unit</strong> bought Detroit’s other back on Wednesday morning’s waivers, the same day Gibbs started missing practice. Dao has $2 left.</div></article>
+    <article class="rec  reveal"><div class="k">$0 · Straight into the lineup</div><div class="v">Kyle Pitts</div><div class="s">TEAM HoldMyCHUBBBA cut him last week to make room for Kyle Monangai. <strong>Henrys Heros</strong> took him for nothing and is starting him, questionable tag and all.</div></article>
+    <article class="rec  reveal"><div class="k">$9 · Kraft out</div><div class="v">Pat Bryant</div><div class="s"><strong>The McClusterfucks</strong> paid for the Broncos receiver and cut Tucker Kraft to do it. Eric also grabbed Isiah Pacheco off free agency while he’s still on IR.</div></article>
+    <article class="rec  reveal"><div class="k">Name dropped</div><div class="v">Brandon Aiyuk</div><div class="s"><strong>Nico’d &amp; Dimed</strong> cut him Tuesday night along with Devin Singletary, then paid $4 for Audric Estime.</div></article>
+  </div>
+</div></section>
+<section class="act"><div class="wrap narrow reveal">
+  <div class="kicker">Final Word</div>
+  <h2>Set the lineup. All of it.</h2>
+  <p class="pull">Last week of the regular season. Two division races, one sixth seed, and one defense slot with nobody in it.</p>
+  <p>TJ: you trail by 7.57 to a team whose best player hasn’t practiced, and your flex has barely practiced either. Refresh the injury report like it owes you money.</p>
+  <p>Dao: you paid $5 for Sione Vaki, so you already know. Two titles in this league, and the Strong Side rides on an ankle.</p>
+  <p>Janice: you’re in unless the worst version of Sunday happens. The Browns are on your bench. Put them in.</p>
+  <p>Team KAS: a win, the median and a J Squad collapse. Josh Allen on Sunday night is the whole plan.</p>
+  <p class="sig">— Mohn Jadden. Keep it real for a while.</p>
+</div></section>
+<div class="wrap"><footer>
+  The Franchise, 2026 Week 14. Ten teams, head-to-head plus the league median. Numbers as of Friday morning, December 11, after Thursday night’s game; lineups can still change. Projections are Yahoo’s live numbers unless marked. Historical notes from the Franchise Chronicle, 2014–2025.
+  · <a href="/the-franchise-2026-recap/week-13/">Week 13 recap</a>
+  · <a href="/the-franchise-2026-primer/week-13/">Week 13 primer</a>
+  · <a href="/the-franchise-chronicle/">The Chronicle</a>
+</footer></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const revealIn=()=>document.querySelectorAll('.reveal:not(.in)').forEach(e=>{
+  const r=e.getBoundingClientRect();
+  if(r.top<innerHeight*0.92 && r.bottom>0) e.classList.add('in');
+});
+revealIn();
+addEventListener('load',revealIn,{once:true});
+</script>
+</body>
+</html>
