@@ -214,6 +214,26 @@ footer a{color:var(--gold);text-decoration:none}
 .drow.off .dp,.drow.off .dv,.drow.off .dd{color:var(--faint)}
 .mapnote{font-size:14px;color:var(--faint);margin-top:var(--s3)}
 @media(max-width:720px){.daymap{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.daygrid{padding:var(--s2) var(--s3);margin-top:var(--s3);overflow-x:auto}
+.daygrid table{width:100%;border-collapse:collapse;font-size:15px}
+.daygrid th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid #161E2B}
+.daygrid td{text-align:right;padding:14px 10px;border-bottom:1px solid #161E2B;font-family:var(--serif);font-size:20px;color:var(--text);vertical-align:top}
+.daygrid tr:last-child td{border-bottom:none}
+.daygrid .l{text-align:left;font-family:var(--sans);font-size:15px;font-weight:600}
+.daygrid .l .sub{display:block;font-weight:400;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:2px}
+.daygrid .n{display:block;font-family:var(--sans);font-size:11px;color:var(--faint);margin-top:2px}
+.daygrid th.l{font-size:11px;font-weight:600;letter-spacing:.14em}
+.daygrid .off{color:var(--faint)}
+.beat .vl{margin-top:0}
+.daygrid .tot{color:var(--gold)}
+.bigcall{background:linear-gradient(170deg,#1B2432,#131A26);border:1px solid var(--edge);border-left:3px solid var(--good);border-radius:13px;padding:var(--s3);margin:var(--s3) 0 var(--s2);font-family:var(--serif);font-size:clamp(20px,3.2vw,27px);line-height:1.35;letter-spacing:-.01em;color:var(--text)}
+.bigcall b{display:block;font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--good);margin-bottom:10px}
+.beats{margin-top:var(--s2)}
+.beat{padding:12px 0;border-top:1px solid #161E2B}
+.beat:first-child{border-top:none}
+.beat p{color:var(--dim);font-size:15.5px;line-height:1.6;margin-top:4px}
+@media(max-width:720px){.daygrid{padding:var(--s1) 6px}.daygrid td{font-size:16px;padding:12px 5px}.daygrid th{padding:8px 5px;font-size:10px;letter-spacing:.08em}.daygrid .l{font-size:13px}.daygrid .n{display:none}}
 </style></head>
 <body>
 <div class="grain"></div>
@@ -232,12 +252,12 @@ footer a{color:var(--gold);text-decoration:none}
 <header class="hero">
   <div class="kicker">The Franchise · 2026 Quarterfinals · Week 15 Primer · By Mohn Jadden</div>
   <h1>Nobody Gets<br>the Median Now.</h1>
-  <p class="lede">For fourteen weeks every team in The Franchise got a second game against the league median, and the team that leaned on it hardest didn’t get a bye for it. Ken You Not Pickett went 11–3 against the median and 7–7 against actual people; Team KAS got in on 6.08 points with a 6–8 head-to-head record. Across the bracket, the league’s top scorer meets the commissioner, and Yahoo has changed its pick in both games since Tuesday. Single elimination starts tonight at SoFi Stadium and ends Monday night in Kansas City, with one tight end still playing after everyone else is finished.</p>
+  <p class="lede">All season, a bad week in The Franchise cost you twice, the matchup and the median, and a good week in a losing matchup still banked a median win. Starting tonight there is one result per team, a bad week ends your year, and there’s no second game on Sunday night to bail you out. That’s worst news for Ken You Not Pickett, which went 11–3 against the median and 7–7 against people. It’s also why D-Unit’s league-best 2,055.60 points buy exactly one thing this week: a ten-point line against the commissioner.</p>
   <div class="figs">
-    <div class="fig"><div class="v">3.35</div><div class="l">Real Pickett gap, Bucky excluded</div></div>
+    <div class="fig"><div class="v">1</div><div class="l">Result per team this week</div></div>
     <div class="fig"><div class="v">11–3</div><div class="l">Rob’s median record, now useless</div></div>
     <div class="fig"><div class="v">3</div><div class="l">Straight quarterfinal losses for Dao</div></div>
-    <div class="fig"><div class="v">1</div><div class="l">Starter still playing Monday night</div></div>
+    <div class="fig"><div class="v">3.35</div><div class="l">Real Pickett gap, Bucky excluded</div></div>
   </div>
   <div class="scrollcue"><span>↓ Kickoff is tonight</span></div>
 </header>
@@ -247,65 +267,45 @@ footer a{color:var(--gold);text-decoration:none}
   <div class="narrow reveal">
     <div class="kicker">The Four-Day Map</div>
     <h2>Thursday to Monday, by team.</h2>
-    <p>Tonight’s 49ers–Chargers game has a starter from all four teams in it: Mike Evans for Ken You Not Pickett, Ladd McConkey for Team KAS, Christian McCaffrey for The McClusterfucks and the 49ers defense for D-Unit. Saturday night puts Caleb Williams and Josh Allen in the same game in Buffalo, a few hours after Saquon Barkley runs at the Seattle defense Team KAS is starting. Sunday night’s Lions–Vikings game carries six starters from three teams. Monday belongs to Travis Kelce, alone.</p>
+    <p>Each team’s Yahoo projection, split by the day its starters play.</p>
   </div>
-  <div class="daymap reveal">
-    <div class="dteam">
-      <div class="dname">D-Unit <span class="sm">4 seed</span></div>
-      <div class="drow"><span class="dd">Thu</span><span class="dp">49ers DEF</span><span class="dv">7.91</span></div>
-      <div class="drow off"><span class="dd">Sat</span><span class="dp">Nobody</span><span class="dv">—</span></div>
-      <div class="drow"><span class="dd">Sun</span><span class="dp">Burrow, Chase, Fannin, Washington early · Wilson, Corum, Coleman late · Gibbs, Reichard at night</span><span class="dv">146.41</span></div>
-      <div class="drow off"><span class="dd">Mon</span><span class="dp">Nobody</span><span class="dv">—</span></div>
-    </div>
-    <div class="dteam">
-      <div class="dname">The McClusterfucks <span class="sm">5 seed</span></div>
-      <div class="drow"><span class="dd">Thu</span><span class="dp">McCaffrey</span><span class="dv">20.08</span></div>
-      <div class="drow"><span class="dd">Sat</span><span class="dp">Myers</span><span class="dv">8.52</span></div>
-      <div class="drow"><span class="dd">Sun</span><span class="dp">Stroud, Pollard, Tate, Flowers, Croskey-Merritt early · Lamb, Broncos DEF late</span><span class="dv">105.11</span></div>
-      <div class="drow"><span class="dd">Mon</span><span class="dp">Kelce</span><span class="dv">9.88</span></div>
-    </div>
-    <div class="dteam">
-      <div class="dname">Ken You Not Pickett <span class="sm">3 seed</span></div>
-      <div class="drow"><span class="dd">Thu</span><span class="dp">Evans</span><span class="dv">12.28</span></div>
-      <div class="drow"><span class="dd">Sat</span><span class="dp">Caleb Williams, Barkley</span><span class="dv">31.79</span></div>
-      <div class="drow"><span class="dd">Sun</span><span class="dp">Jacobs, Watson, London, Likely early · a flex to be named · Bates, Vikings DEF at night</span><span class="dv">83.17</span></div>
-      <div class="drow off"><span class="dd">Mon</span><span class="dp">Nobody</span><span class="dv">—</span></div>
-    </div>
-    <div class="dteam">
-      <div class="dname">Team KAS <span class="sm">6 seed</span></div>
-      <div class="drow"><span class="dd">Thu</span><span class="dp">McConkey</span><span class="dv">11.86</span></div>
-      <div class="drow"><span class="dd">Sat</span><span class="dp">Allen, Seahawks DEF</span><span class="dv">35.23</span></div>
-      <div class="drow"><span class="dd">Sun</span><span class="dp">Freiermuth, Boswell early · Jeanty, J. Williams, Pickens late · Jefferson, Aaron Jones at night</span><span class="dv">83.50</span></div>
-      <div class="drow off"><span class="dd">Mon</span><span class="dp">Nobody</span><span class="dv">—</span></div>
-    </div>
-  </div>
-  <div class="narrow reveal"><p class="mapnote">Numbers are each day’s Yahoo projection for that team’s starters as of Thursday morning. Ken You Not Pickett’s Sunday counts the best healthy flex on its bench instead of Bucky Irving. Ken You Not Pickett and Team KAS will both have three starters in the books before a single 1:00 game kicks off.</p></div>
+  <div class="panel reveal daygrid"><table>
+    <thead><tr><th class="l">Team</th><th>Thu</th><th>Sat</th><th>Sun</th><th>Mon</th><th>Total</th></tr></thead>
+    <tbody>
+      <tr><td class="l">D-Unit <span class="sub">4 seed</span></td><td>7.91<span class="n">1 starter</span></td><td class="off">—</td><td>146.41<span class="n">9 starters</span></td><td class="off">—</td><td class="tot">154.32</td></tr>
+      <tr><td class="l">The McClusterfucks <span class="sub">5 seed</span></td><td>20.08<span class="n">1 starter</span></td><td>8.52<span class="n">1 starter</span></td><td>105.11<span class="n">7 starters</span></td><td>9.88<span class="n">1 starter</span></td><td class="tot">143.59</td></tr>
+      <tr><td class="l">Ken You Not Pickett <span class="sub">3 seed</span></td><td>12.28<span class="n">1 starter</span></td><td>31.79<span class="n">2 starters</span></td><td>83.17<span class="n">7 starters*</span></td><td class="off">—</td><td class="tot">127.24*</td></tr>
+      <tr><td class="l">Team KAS <span class="sub">6 seed</span></td><td>11.86<span class="n">1 starter</span></td><td>35.23<span class="n">2 starters</span></td><td>83.50<span class="n">7 starters</span></td><td class="off">—</td><td class="tot">130.59</td></tr>
+    </tbody>
+  </table></div>
+  <div class="narrow reveal"><p class="mapnote">*With a healthy flex in place of Bucky Irving. Tonight’s game has a starter from all four teams; Monday night belongs to The McClusterfucks alone.</p></div>
 </div></section>
 
 <section class="act"><div class="wrap">
   <div class="narrow reveal">
     <div class="kicker">The Quarterfinals</div>
-    <h2>Two games. Four days. No median.</h2>
-    <p>Six teams went in, two are asleep, and the other four get one Sunday, plus a Thursday, a Saturday and possibly a Monday, to stay alive.</p>
+    <h2>One result. No net.</h2>
+    <div class="bigcall"><b>The Real Line</b>Yahoo has Team KAS by <span class="gold">14.01</span>. That spread counts Bucky Irving, projected for 0.09 in Ken You Not Pickett’s flex. Put a healthy body there and it’s <span class="gold">3.35</span>. The market is off by 10.66 points, and all of it is one Buccaneer.</div>
   </div>
   <article class="matchup reveal">
     <div class="mhead"><div class="mtitle">Ken You Not Pickett <span class="sm">Rob</span> vs. Team KAS</div><div class="flag">Quarterfinal · 3 v 6</div></div>
     <div class="swingbar"><div class="sb now"><div class="lbl">Ken You Not Pickett</div><div class="val">127.24</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Team KAS</div><div class="val">130.59</div></div></div>
-    <div class="swingnote">Yahoo says 14.01, but that counts Bucky Irving’s 0.09. <b>With a real flex, it’s a 3.35-point game.</b></div>
-    <span class="vl">The read</span>
-    <p class="verdict">Ken You Not Pickett tied for the best record in the league and still drew a Thursday-to-Sunday-night quarterfinal, because Chad’s 7–1 division record beat Rob’s 4–4 for the Weak Side. The catch is how that 18–10 got built: 11–3 against the median, 7–7 against people, and the median doesn’t get a playoff seed. Rob has made four playoffs, had a bye in every one, and is 1–4 in playoff games, the last loss a 0.86-point title game in 2024, so this is the first quarterfinal of his life. Friday’s scenarios page gave Team KAS a 15% chance to get in, and said that number jumped from about 3% to about 23% if Rob beat Janice. Rob beat Janice, Team KAS took the chair by 6.08 points, and now Rob plays the team he let in, one that has never won a playoff game.</p>
-    <p class="verdict">The rosters meet early and often. Evans and McConkey share a field tonight, then Caleb Williams (21.51) and Josh Allen (26.48) share one Saturday night in Buffalo. Barkley, coming off 10 carries for 43 yards against the Colts, gets 10.28 against the Seattle defense Team KAS is starting in that same Philadelphia game. Yahoo lists Team KAS by 14.01, but that number has Bucky Irving and his 0.09 sitting in Rob’s flex; put the best healthy option from his bench there and it’s 130.59 to 127.24, which makes the 4.97 between the two quarterbacks bigger than the whole spread. Team KAS by 3.35, and the team that needed a J Squad collapse to get here is still the favorite.</p>
-    <div class="pred"><b>Yahoo</b>Team KAS 130.59 – 127.24 (by 3.35), with a healthy Pickett flex</div>
-    <div class="pred alt"><b>As listed</b>Team KAS 130.59 – 116.58 (by 14.01), Bucky Irving included</div>
+    <div class="beats">
+      <div class="beat"><span class="vl">The line</span><p>Team KAS by 3.35 with a healthy Pickett flex. Yahoo lists 14.01.</p></div>
+      <div class="beat"><span class="vl">The swing</span><p>Tuesday it was Rob by 11.99; even with a real flex he’s down 11.30 since then, Team KAS is up 4.04, and the 6 seed is the favorite.</p></div>
+      <div class="beat"><span class="vl">The hinge</span><p>Saturday night in Buffalo, where Josh Allen (26.48) and Caleb Williams (21.51) play the same game and the 4.97 between them is bigger than the spread. An hour earlier, Saquon Barkley gets 10.28 against the Seattle defense Team KAS is starting.</p></div>
+      <div class="beat"><span class="vl">The verdict</span><p>Rob’s 11–3 against the median doesn’t travel; his 7–7 against people does. Team KAS is here only because Rob beat Janice, and has never won a playoff game. Team KAS by 3.35.</p></div>
+    </div>
   </article>
   <article class="matchup reveal">
     <div class="mhead"><div class="mtitle">D-Unit <span class="sm">Dao</span> vs. The McClusterfucks <span class="sm">Eric</span></div><div class="flag">Quarterfinal · 4 v 5</div></div>
     <div class="swingbar"><div class="sb now"><div class="lbl">D-Unit</div><div class="val">154.32</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">The McClusterfucks</div><div class="val">143.59</div></div></div>
-    <div class="swingnote">Tuesday it was Eric by 2.44. <b>Gibbs is expected back, and now it’s Dao by 10.73.</b></div>
-    <span class="vl">The read</span>
-    <p class="verdict">D-Unit scored 2,055.60 points, 129.48 more than anybody else, has already collected the $200 for it, and still has to win Sunday to see Week 16. Dao’s last three quarterfinals went like this: a 9.86-point loss to Eric in 2022, then losses to Curtis by 2.04 and by 55.56 the last two Decembers. Friday’s scenarios page also had Dao at 57% for a bye. Across the bracket is the commissioner, who owns four titles and a 14–5 playoff record, the best in league history, and who allowed more points than anyone this season (1,940.62) and won his last four anyway.</p>
-    <p class="verdict">The swing is Jahmyr Gibbs, who missed Week 14 with an ankle, whose coach calls a return this week “the plan,” and who is projected for 21.82 on Sunday night as the last D-Unit starter to play. In front of him is a Cincinnati stack, Joe Burrow (29.38) and Ja’Marr Chase (17.03) at Carolina. Eric spreads out: McCaffrey tonight, Jason Myers on Saturday, CeeDee Lamb late Sunday and Kelce alone on Monday night, so the commissioner will know exactly what he needs before his last starter kicks off, and Dao will know too, with nothing left to do about it. D-Unit by 10.73.</p>
-    <div class="pred"><b>Yahoo</b>D-Unit 154.32 – 143.59 (by 10.73)</div>
+    <div class="beats">
+      <div class="beat"><span class="vl">The line</span><p>D-Unit by 10.73.</p></div>
+      <div class="beat"><span class="vl">The swing</span><p>Tuesday it was Eric by 2.44. Jahmyr Gibbs is expected back from his ankle, and D-Unit is up 12.19 since.</p></div>
+      <div class="beat"><span class="vl">The hinge</span><p>Gibbs, projected for 21.82 on Sunday night as D-Unit’s last starter, behind a Joe Burrow–Ja’Marr Chase stack worth 46.41 at Carolina. Eric has Christian McCaffrey tonight and Travis Kelce alone on Monday, so he’ll know his number before his last starter plays.</p></div>
+      <div class="beat"><span class="vl">The verdict</span><p>All season a D-Unit loss could still come with a median win. This week an off week is Dao’s fourth straight quarterfinal loss, against a commissioner who is 14–5 in playoff games. D-Unit by 10.73.</p></div>
+    </div>
   </article>
 </div></section>
 
@@ -322,39 +322,26 @@ footer a{color:var(--gold);text-decoration:none}
   </div>
 </div></section>
 
-<section class="act"><div class="wrap">
-  <div class="narrow reveal">
-    <div class="kicker">The Wire</div>
-    <h2>Nobody paid a dollar.</h2>
-  </div>
-  <div class="recbook">
-    <article class="rec teal reveal"><div class="k">Free agent · Straight into the lineup</div><div class="v">Pat Freiermuth</div><div class="s"><strong>Team KAS</strong> picked him up Wednesday morning for Malachi Fields and has him at tight end in Pittsburgh.</div></article>
-    <article class="rec bad reveal"><div class="k">Insurance cancelled</div><div class="v">Sione Vaki</div><div class="s"><strong>D-Unit</strong> paid $5 for him as Gibbs insurance last week and cut him Wednesday, along with Samaje Perine. That’s a bet on an ankle.</div></article>
-    <article class="rec reveal"><div class="k">$0 · Waivers</div><div class="v">Sean Tucker</div><div class="s"><strong>Nico’d &amp; Dimed</strong> claimed the Tampa back for nothing, dropped the $4 Audric Estime from last week’s boomerang, and swapped the Eagles defense for Houston’s. Shopping on a bye with a $0 budget.</div></article>
-    <article class="rec reveal"><div class="k">Free agent · Tank Dell out</div><div class="v">Marvin Harrison Jr.</div><div class="s"><strong>TEAM HoldMyCHUBBBA</strong> added Harrison for Dell and Jonathon Brooks for Eli Raridon on Wednesday morning, a lot of shopping for a team with no game.</div></article>
-  </div>
+<section class="act"><div class="wrap narrow reveal">
+  <div class="kicker">The Wire</div>
+  <h2>Nobody paid a dollar.</h2>
+  <p>Team KAS put free-agent Pat Freiermuth straight in at tight end, and D-Unit cut Sione Vaki, its $5 Gibbs insurance, which is a bet on an ankle. The byes went shopping anyway: Nico’d &amp; Dimed claimed Sean Tucker for $0, and TEAM HoldMyCHUBBBA added Marvin Harrison Jr. and Jonathon Brooks.</p>
 </div></section>
 
-<section class="act"><div class="wrap">
-  <div class="narrow reveal">
-    <div class="kicker">On Bye</div>
-    <h2>Two seeds on the couch.</h2>
-  </div>
-  <div class="recbook">
-    <article class="rec teal reveal"><div class="k">1 seed · Draws D-Unit or McClusterfucks</div><div class="v">Nico’d &amp; Dimed</div><div class="s">The defending champ is 0–2 against Dao in the playoffs and beat Eric by 49.20 in last year’s quarterfinal, so <strong>TJ</strong> should be pulling for the commissioner. That makes the man chasing the league’s third back-to-back a fan of the guy who owns the other two.</div></article>
-    <article class="rec teal reveal"><div class="k">2 seed · Draws Pickett or Team KAS</div><div class="v">TEAM HoldMyCHUBBBA</div><div class="s"><strong>Chad</strong> beat Team KAS by 42.60 last Sunday and beat Rob by 32.26 in the 2021 semifinal, so the only question is which beating he’d rather repeat. His ten head-to-head wins were the most in the league, which is the only kind of win left.</div></article>
-  </div>
-  <div class="narrow reveal"><p class="mapnote">J Squad, The Annexation of PR, Henrys Heros and Njigba Please also have the week off. Theirs doesn’t come with a semifinal.</p></div>
+<section class="act"><div class="wrap narrow reveal">
+  <div class="kicker">On Bye</div>
+  <h2>Two seeds on the couch.</h2>
+  <p>Nico’d &amp; Dimed and TEAM HoldMyCHUBBBA watch, and there’s no reseeding. The D-Unit/McClusterfucks winner draws TJ, who is 0–2 against Dao in the playoffs and beat Eric in last year’s quarterfinal; the Pickett/Team KAS winner draws Chad.</p>
 </div></section>
 
 <section class="act"><div class="wrap narrow reveal">
   <div class="kicker">Final Word</div>
-  <h2>Four teams. One Sunday each.</h2>
+  <h2>Four teams. One result each.</h2>
   <p class="pull">Fourteen weeks of a second game every Sunday, and now it’s just the one.</p>
-  <p>Rob: Saturday night your quarterback plays in the same building as theirs, and Allen is projected for 4.97 more, which is more than this whole game’s spread. Win the game inside the game and you’re probably winning the game.</p>
-  <p>Team KAS: nobody expected you here, Yahoo and the scenarios page included. Being the favorite is a new feeling. Try not to waste it.</p>
-  <p>Dao: the money for most points is already in your pocket. Your last starter kicks off at 8:20 Sunday night, which is a long time to sit with a quarterfinal record like yours.</p>
-  <p>Eric: most points allowed in the league and four straight wins anyway. On Monday night you’ll be the only manager still watching, with Kelce and a calculator.</p>
+  <p>Rob: your quarterback plays theirs Saturday night, and the gap between them is bigger than the spread. Win that and you’re probably winning.</p>
+  <p>Team KAS: nobody expected you here, Yahoo and the scenarios page included. Being the favorite is new. Try not to waste it.</p>
+  <p>Dao: the money for most points is already in your pocket. Your last starter kicks off at 8:20 Sunday night, which is a long time to sit with your quarterfinal record.</p>
+  <p>Eric: most points allowed in the league and four straight wins anyway. Monday night it’s you, Kelce and a calculator.</p>
   <p class="sig">— Mohn Jadden. Keep it real for a while.</p>
 </div></section>
 <div class="wrap"><footer>
