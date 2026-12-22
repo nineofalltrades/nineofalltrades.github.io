@@ -227,6 +227,10 @@ footer a{color:var(--gold);text-decoration:none}
 .daygrid .off{color:var(--faint)}
 .beat .vl{margin-top:0}
 .daygrid .tot{color:var(--gold)}
+.lines{margin-top:var(--s2);font-size:14px;color:var(--text)}
+.lines div{padding:3px 0}
+.lines b{display:inline-block;min-width:64px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.lines .m b{color:var(--good)}
 .bigcall{background:linear-gradient(170deg,#1B2432,#131A26);border:1px solid var(--edge);border-left:3px solid var(--good);border-radius:13px;padding:var(--s3);margin:var(--s3) 0 var(--s2);font-family:var(--serif);font-size:clamp(20px,3.2vw,27px);line-height:1.35;letter-spacing:-.01em;color:var(--text)}
 .bigcall b{display:block;font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--good);margin-bottom:10px}
 .beats{margin-top:var(--s2)}
@@ -252,12 +256,12 @@ footer a{color:var(--gold);text-decoration:none}
 <header class="hero">
   <div class="kicker">The Franchise · 2026 Quarterfinals · Week 15 Primer · By Mohn Jadden</div>
   <h1>Nobody Gets<br>the Median Now.</h1>
-  <p class="lede">All season, a bad week in The Franchise cost you twice, the matchup and the median, and a good week in a losing matchup still banked a median win. Starting tonight there is one result per team, a bad week ends your year, and there’s no second game on Sunday night to bail you out. That’s worst news for Ken You Not Pickett, which went 11–3 against the median and 7–7 against people. It’s also why D-Unit’s league-best 2,055.60 points buy exactly one thing this week: a ten-point line against the commissioner.</p>
+  <p class="lede">All season, a bad week in The Franchise cost you twice, and a good week in a losing matchup still banked a median win. Starting tonight there is one result per team. A bad week ends your year, and nothing comes along at the end of Sunday to save it.</p>
   <div class="figs">
-    <div class="fig"><div class="v">1</div><div class="l">Result per team this week</div></div>
-    <div class="fig"><div class="v">11–3</div><div class="l">Rob’s median record, now useless</div></div>
-    <div class="fig"><div class="v">3</div><div class="l">Straight quarterfinal losses for Dao</div></div>
-    <div class="fig"><div class="v">3.35</div><div class="l">Real Pickett gap, Bucky excluded</div></div>
+    <div class="fig"><div class="v">11–3</div><div class="l">Rob’s median record, now worthless</div></div>
+    <div class="fig"><div class="v">2,055.60</div><div class="l">League’s most points, no bye</div></div>
+    <div class="fig"><div class="v">15%</div><div class="l">Team KAS’s odds last Friday</div></div>
+    <div class="fig"><div class="v">3</div><div class="l">Dao’s straight quarterfinal losses</div></div>
   </div>
   <div class="scrollcue"><span>↓ Kickoff is tonight</span></div>
 </header>
@@ -266,45 +270,42 @@ footer a{color:var(--gold);text-decoration:none}
 <section class="act"><div class="wrap">
   <div class="narrow reveal">
     <div class="kicker">The Four-Day Map</div>
-    <h2>Thursday to Monday, by team.</h2>
-    <p>Each team’s Yahoo projection, split by the day its starters play.</p>
+    <h2>Starters by day.</h2>
   </div>
   <div class="panel reveal daygrid"><table>
-    <thead><tr><th class="l">Team</th><th>Thu</th><th>Sat</th><th>Sun</th><th>Mon</th><th>Total</th></tr></thead>
+    <thead><tr><th class="l">Team</th><th>Thu</th><th>Sat</th><th>Sun</th><th>Mon</th></tr></thead>
     <tbody>
-      <tr><td class="l">D-Unit <span class="sub">4 seed</span></td><td>7.91<span class="n">1 starter</span></td><td class="off">—</td><td>146.41<span class="n">9 starters</span></td><td class="off">—</td><td class="tot">154.32</td></tr>
-      <tr><td class="l">The McClusterfucks <span class="sub">5 seed</span></td><td>20.08<span class="n">1 starter</span></td><td>8.52<span class="n">1 starter</span></td><td>105.11<span class="n">7 starters</span></td><td>9.88<span class="n">1 starter</span></td><td class="tot">143.59</td></tr>
-      <tr><td class="l">Ken You Not Pickett <span class="sub">3 seed</span></td><td>12.28<span class="n">1 starter</span></td><td>31.79<span class="n">2 starters</span></td><td>83.17<span class="n">7 starters*</span></td><td class="off">—</td><td class="tot">127.24*</td></tr>
-      <tr><td class="l">Team KAS <span class="sub">6 seed</span></td><td>11.86<span class="n">1 starter</span></td><td>35.23<span class="n">2 starters</span></td><td>83.50<span class="n">7 starters</span></td><td class="off">—</td><td class="tot">130.59</td></tr>
+      <tr><td class="l">4 · D-Unit</td><td>1</td><td class="off">—</td><td>9</td><td class="off">—</td></tr>
+      <tr><td class="l">5 · The McClusterfucks</td><td>1</td><td>1</td><td>7</td><td>1</td></tr>
+      <tr><td class="l">3 · Ken You Not Pickett</td><td>1</td><td>2</td><td>7</td><td class="off">—</td></tr>
+      <tr><td class="l">6 · Team KAS</td><td>1</td><td>2</td><td>7</td><td class="off">—</td></tr>
     </tbody>
   </table></div>
-  <div class="narrow reveal"><p class="mapnote">*With a healthy flex in place of Bucky Irving. Tonight’s game has a starter from all four teams; Monday night belongs to The McClusterfucks alone.</p></div>
+  <div class="narrow reveal"><p class="mapnote">Tonight’s game has a starter from all four teams; Monday night belongs to The McClusterfucks alone.</p></div>
 </div></section>
 
 <section class="act"><div class="wrap">
   <div class="narrow reveal">
     <div class="kicker">The Quarterfinals</div>
     <h2>One result. No net.</h2>
-    <div class="bigcall"><b>The Real Line</b>Yahoo has Team KAS by <span class="gold">14.01</span>. That spread counts Bucky Irving, projected for 0.09 in Ken You Not Pickett’s flex. Put a healthy body there and it’s <span class="gold">3.35</span>. The market is off by 10.66 points, and all of it is one Buccaneer.</div>
+    <div class="bigcall"><b>The Real Line</b>Yahoo’s line in the 3-versus-6 game counts a Buccaneer projected for less than a point. Put a healthy flex in his place and Mohn’s number turns a comfortable favorite into a coin flip.</div>
   </div>
   <article class="matchup reveal">
-    <div class="mhead"><div class="mtitle">Ken You Not Pickett <span class="sm">Rob</span> vs. Team KAS</div><div class="flag">Quarterfinal · 3 v 6</div></div>
-    <div class="swingbar"><div class="sb now"><div class="lbl">Ken You Not Pickett</div><div class="val">127.24</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">Team KAS</div><div class="val">130.59</div></div></div>
+    <div class="mhead"><div class="mtitle">Ken You Not Pickett <span class="sm">Rob</span> vs. Team KAS</div><div class="flag">Quarterfinal</div></div>
+    <div class="lines"><div><b>Yahoo</b>Team KAS by 13.96</div><div class="m"><b>Mohn</b>Team KAS by 0.61, with a healthy Pickett flex</div></div>
     <div class="beats">
-      <div class="beat"><span class="vl">The line</span><p>Team KAS by 3.35 with a healthy Pickett flex. Yahoo lists 14.01.</p></div>
-      <div class="beat"><span class="vl">The swing</span><p>Tuesday it was Rob by 11.99; even with a real flex he’s down 11.30 since then, Team KAS is up 4.04, and the 6 seed is the favorite.</p></div>
-      <div class="beat"><span class="vl">The hinge</span><p>Saturday night in Buffalo, where Josh Allen (26.48) and Caleb Williams (21.51) play the same game and the 4.97 between them is bigger than the spread. An hour earlier, Saquon Barkley gets 10.28 against the Seattle defense Team KAS is starting.</p></div>
-      <div class="beat"><span class="vl">The verdict</span><p>Rob’s 11–3 against the median doesn’t travel; his 7–7 against people does. Team KAS is here only because Rob beat Janice, and has never won a playoff game. Team KAS by 3.35.</p></div>
+      <div class="beat"><span class="vl">The swing</span><p>Tuesday’s recap had Rob favored by 11.99; Bucky Irving’s week and a Saquon Barkley projection that sank to about ten points against Seattle flipped it.</p></div>
+      <div class="beat"><span class="vl">The hinge</span><p>Saturday night in Buffalo, where Josh Allen and Caleb Williams play the same game and Allen is projected for 4.95 more, a bigger gap than Mohn’s whole spread.</p></div>
+      <div class="beat"><span class="vl">Verdict</span><p>Only Rob’s 7–7 against people plays this week, and Team KAS is here because Rob beat Janice. Team KAS, by a whisker.</p></div>
     </div>
   </article>
   <article class="matchup reveal">
-    <div class="mhead"><div class="mtitle">D-Unit <span class="sm">Dao</span> vs. The McClusterfucks <span class="sm">Eric</span></div><div class="flag">Quarterfinal · 4 v 5</div></div>
-    <div class="swingbar"><div class="sb now"><div class="lbl">D-Unit</div><div class="val">154.32</div></div><div class="arrow" style="transform:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase">vs</div><div class="sb"><div class="lbl">The McClusterfucks</div><div class="val">143.59</div></div></div>
+    <div class="mhead"><div class="mtitle">D-Unit <span class="sm">Dao</span> vs. The McClusterfucks <span class="sm">Eric</span></div><div class="flag">Quarterfinal</div></div>
+    <div class="lines"><div><b>Yahoo</b>D-Unit by 10.35</div></div>
     <div class="beats">
-      <div class="beat"><span class="vl">The line</span><p>D-Unit by 10.73.</p></div>
-      <div class="beat"><span class="vl">The swing</span><p>Tuesday it was Eric by 2.44. Jahmyr Gibbs is expected back from his ankle, and D-Unit is up 12.19 since.</p></div>
-      <div class="beat"><span class="vl">The hinge</span><p>Gibbs, projected for 21.82 on Sunday night as D-Unit’s last starter, behind a Joe Burrow–Ja’Marr Chase stack worth 46.41 at Carolina. Eric has Christian McCaffrey tonight and Travis Kelce alone on Monday, so he’ll know his number before his last starter plays.</p></div>
-      <div class="beat"><span class="vl">The verdict</span><p>All season a D-Unit loss could still come with a median win. This week an off week is Dao’s fourth straight quarterfinal loss, against a commissioner who is 14–5 in playoff games. D-Unit by 10.73.</p></div>
+      <div class="beat"><span class="vl">The swing</span><p>Tuesday it was Eric by 2.44; Jahmyr Gibbs is expected back from his ankle, and that’s most of the turn.</p></div>
+      <div class="beat"><span class="vl">The hinge</span><p>Gibbs on Sunday night, D-Unit’s last starter to play, behind a Joe Burrow–Ja’Marr Chase stack at Carolina. Eric has Christian McCaffrey tonight and Travis Kelce alone on Monday, so he’ll know his number before his last starter kicks off.</p></div>
+      <div class="beat"><span class="vl">Verdict</span><p>Dao has the better roster and the worse history, and the commissioner is 14–5 in playoff games. D-Unit, if the ankle holds.</p></div>
     </div>
   </article>
 </div></section>
@@ -324,28 +325,27 @@ footer a{color:var(--gold);text-decoration:none}
 
 <section class="act"><div class="wrap narrow reveal">
   <div class="kicker">The Wire</div>
-  <h2>Nobody paid a dollar.</h2>
-  <p>Team KAS put free-agent Pat Freiermuth straight in at tight end, and D-Unit cut Sione Vaki, its $5 Gibbs insurance, which is a bet on an ankle. The byes went shopping anyway: Nico’d &amp; Dimed claimed Sean Tucker for $0, and TEAM HoldMyCHUBBBA added Marvin Harrison Jr. and Jonathon Brooks.</p>
+  <p>One move touched a live lineup: Team KAS picked up Pat Freiermuth off free agency Wednesday morning and has him at tight end.</p>
 </div></section>
 
 <section class="act"><div class="wrap narrow reveal">
   <div class="kicker">On Bye</div>
-  <h2>Two seeds on the couch.</h2>
-  <p>Nico’d &amp; Dimed and TEAM HoldMyCHUBBBA watch, and there’s no reseeding. The D-Unit/McClusterfucks winner draws TJ, who is 0–2 against Dao in the playoffs and beat Eric in last year’s quarterfinal; the Pickett/Team KAS winner draws Chad.</p>
+  <p>Nico’d &amp; Dimed and TEAM HoldMyCHUBBBA watch, with no reseeding: TJ draws the D-Unit/McClusterfucks winner and should be rooting for Eric, since he’s never beaten Dao in the playoffs and beat Eric last year. Chad draws the Pickett/Team KAS winner, having already beaten both of them in big games.</p>
 </div></section>
 
 <section class="act"><div class="wrap narrow reveal">
   <div class="kicker">Final Word</div>
   <h2>Four teams. One result each.</h2>
   <p class="pull">Fourteen weeks of a second game every Sunday, and now it’s just the one.</p>
-  <p>Rob: your quarterback plays theirs Saturday night, and the gap between them is bigger than the spread. Win that and you’re probably winning.</p>
+  <p>Rob: your quarterback plays theirs Saturday night. Win that and you’re probably winning.</p>
   <p>Team KAS: nobody expected you here, Yahoo and the scenarios page included. Being the favorite is new. Try not to waste it.</p>
-  <p>Dao: the money for most points is already in your pocket. Your last starter kicks off at 8:20 Sunday night, which is a long time to sit with your quarterfinal record.</p>
+  <p>Dao: the money for most points is already in your pocket. Your last starter kicks off Sunday night, which is a long time to sit with your quarterfinal record.</p>
   <p>Eric: most points allowed in the league and four straight wins anyway. Monday night it’s you, Kelce and a calculator.</p>
   <p class="sig">— Mohn Jadden. Keep it real for a while.</p>
 </div></section>
 <div class="wrap"><footer>
-  The Franchise, 2026 Week 15, Quarterfinals. Single elimination; seeds 1 and 2 on bye, no reseeding after this round. Numbers as of Thursday morning, December 17, before kickoff; lineups can still change. Projections are Yahoo’s. Historical notes from the Franchise Chronicle, 2014–2025.
+  The Franchise, 2026 Week 15, Quarterfinals. Single elimination, no reseeding. Numbers as of Thursday afternoon, December 17, before kickoff; lineups can still change. Projections from Yahoo; Mohn lines from Black Hat Fantasy. History from the Franchise Chronicle, 2014–2025.
+  · <a href="/the-franchise-2026-recap/week-15/">Week 15 recap</a>
   · <a href="/the-franchise-2026-recap/week-14/">Week 14 recap</a>
   · <a href="/the-franchise-2026-playoff-scenarios/">Week 14 scenarios</a>
   · <a href="/the-franchise-2026-primer/week-14/">Week 14 primer</a>
