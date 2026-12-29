@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07090E">
+<title>The Franchise &mdash; Week 16 Recap</title>
+<meta name="description" content="Both bye teams lose, Team KAS and D-Unit come from behind to reach the final, and the 6 seed omen goes four for four. The Franchise semifinals.">
+<link rel="canonical" href="/the-franchise-2026-recap/week-16/">
+<style>
+  :root{
+    --ink:#07090E; --p1:#0D1119; --p2:#141A25; --p3:#1D2534;
+    --line:#2A3446; --edge:#28324399;
+    --text:#EDF1F8; --dim:#93A3B9; --faint:#61728A;
+    --gold:#E8B44A; --good:#3DDC97; --bad:#FF6B6B; --hot:#FF8355;
+    --serif: ui-serif,'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    --sans: 'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --s1:8px; --s2:16px; --s3:26px; --s4:44px; --s5:76px; --s6:120px;
+    --sh1: 0 1px 2px rgba(2,5,10,.55), 0 3px 10px rgba(2,5,10,.4);
+    --sh2: 0 3px 8px rgba(2,5,10,.6), 0 16px 40px rgba(2,5,10,.5);
+    --sh3: 0 6px 16px rgba(2,5,10,.65), 0 32px 80px rgba(232,180,74,.07);
+    --pad: clamp(16px,4vw,26px);
+  }
+  *{box-sizing:border-box;}
+  html,body{background:var(--ink);}
+  body{
+    margin:0;
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    background-image:
+      radial-gradient(1100px 620px at 8% -6%, rgba(232,180,74,.10), transparent 62%),
+      radial-gradient(900px 560px at 96% 12%, rgba(63,199,174,.07), transparent 60%),
+      radial-gradient(900px 700px at 40% 62%, rgba(240,137,77,.06), transparent 64%),
+      radial-gradient(800px 600px at 70% 100%, rgba(176,126,240,.05), transparent 62%);
+    background-attachment:fixed;
+  }
+  .grain{
+    position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 var(--pad); position:relative; z-index:2;}
+  .narrow{max-width:720px; margin:0 auto;}
+
+  .sitenav{display:flex;flex-wrap:wrap;align-items:center;padding:12px 0 0}
+  .sitenav .brand{flex:1 1 auto;min-width:min(100%,160px);padding:10px 12px 10px 0;
+    font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .sitenav .links{display:flex;flex-wrap:wrap}
+  .sitenav a{color:var(--faint);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  .sitenav a:hover{color:var(--gold);background:rgba(232,180,74,.08)}
+  .sitenav a.here{color:var(--gold)}
+  .sitenav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  header.hero{padding:var(--s5) 0 var(--s4);}
+  .kicker{font-size:11.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:600;}
+  h1{font-family:var(--serif); font-weight:600; letter-spacing:-.035em; line-height:.98; font-size:clamp(34px,9vw,84px); margin:14px 0 0;}
+  .lede{font-size:clamp(17px,2.6vw,21px); color:var(--dim); max-width:64ch; margin:var(--s3) 0 0;}
+  .lede strong{color:var(--text); font-weight:700;}
+  .figs{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px,4vw,44px); margin-top:var(--s4);}
+  .fig .v{font-family:var(--serif); font-size:clamp(24px,5vw,38px); line-height:1; letter-spacing:-.03em; color:var(--gold);}
+  .fig .l{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--faint); margin-top:8px;}
+
+  .pod{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:var(--s4);
+    padding:16px 18px;background:linear-gradient(165deg,#15241C,var(--p1));
+    border:1px solid rgba(29,185,84,.32);border-radius:16px;text-decoration:none;color:inherit;
+    box-shadow:var(--sh2);position:relative;overflow:hidden;min-height:44px;
+    transition:transform .3s cubic-bezier(.2,.9,.3,1.25),box-shadow .3s}
+  .pod::before{content:'';position:absolute;inset:0 0 auto 0;height:2px;
+    background:linear-gradient(90deg,#1DB954,transparent 70%)}
+  .pod-play{flex:none;width:52px;height:52px;border-radius:50%;background:#1DB954;color:#04110a;
+    display:grid;place-items:center;box-shadow:0 8px 20px rgba(29,185,84,.28)}
+  .pod-play svg{width:22px;height:22px;margin-left:3px}
+  .pod-copy{flex:1 1 200px;min-width:0}
+  .pod-copy .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  .pod-copy strong{display:block;font-family:var(--serif);font-size:clamp(18px,2.8vw,24px);
+    letter-spacing:-.02em;line-height:1.2;margin:5px 0 4px;font-weight:600;color:var(--text)}
+  .pod-copy .m{font-size:13.5px;color:var(--dim);line-height:1.45}
+  .pod-go{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1DB954;font-weight:600}
+  @media(hover:hover) and (pointer:fine){
+    .pod:hover{transform:translateY(-3px);box-shadow:var(--sh3)}
+  }
+  .pod:focus-visible{outline:2px solid #1DB954;outline-offset:3px}
+
+  section{padding:clamp(40px,9vw,84px) 0; position:relative;}
+  section.act{border-top:1px solid var(--edge);}
+  h2{font-family:var(--serif); font-weight:600; letter-spacing:-.03em; line-height:1.08; font-size:clamp(24px,4.6vw,44px); margin:10px 0 0;}
+  h3{font-family:var(--serif); font-size:clamp(18px,2.4vw,24px); letter-spacing:-.02em; font-weight:600; margin:0;}
+  .narrow > p.intro{color:var(--dim); font-size:15px; max-width:60ch; margin:14px 0 0;}
+
+  .panel{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .panel h3{color:var(--gold); margin-bottom:10px;}
+  .panel p{color:var(--dim); font-size:14.5px; line-height:1.75; margin:0 0 10px;}
+  .panel p:last-child{margin-bottom:0;}
+  .panel p strong{color:var(--text);}
+
+  .matchup{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:17px; padding:clamp(16px,3vw,28px); box-shadow:var(--sh2); margin-top:var(--s3);}
+  .mrow{display:flex; align-items:center; gap:clamp(10px,3vw,22px);}
+  .side{flex:1 1 0; min-width:0;}
+  .side.r{text-align:right;}
+  .side .team{font-family:var(--serif); font-size:clamp(17px,2.8vw,22px); letter-spacing:-.02em; line-height:1.15;}
+  .side .mgr{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:4px;}
+  .side .score{font-family:var(--serif); font-size:clamp(28px,4.6vw,38px); letter-spacing:-.03em; color:var(--faint); margin-top:8px; font-variant-numeric:tabular-nums;}
+  .side .score.win{color:var(--gold);}
+  .vs{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); flex:0 0 auto; padding:0 4px;}
+  .statlines{margin-top:var(--s2); display:flex; flex-direction:column; gap:8px;}
+  .statline{display:flex; align-items:baseline; gap:10px; font-size:13px; padding:8px 10px; background:#141C29; border:1px solid #1B2432; border-radius:9px; flex-wrap:wrap;}
+  .statline .tag{font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; padding:2px 6px; border-radius:5px; flex:0 0 auto;}
+  .statline.good .tag{color:var(--good); background:rgba(61,220,151,.12);}
+  .statline.bad .tag{color:var(--bad); background:rgba(255,107,107,.12);}
+  .statline .who{color:var(--text); font-weight:600; flex:1 1 0; min-width:120px;}
+  .statline .ctx{color:var(--faint); font-size:12px;}
+  .statline .pts{font-variant-numeric:tabular-nums; font-weight:700; color:var(--text); flex:0 0 auto;}
+  .statline .d{font-variant-numeric:tabular-nums; font-size:11.5px; flex:0 0 auto;}
+  .statline.good .d{color:var(--good);}
+  .statline.bad .d{color:var(--bad);}
+  .matchup .verdict{font-size:14.5px; color:var(--dim); line-height:1.7; margin-top:var(--s3);}
+  .pred{margin-top:var(--s2); font-size:13.5px; color:var(--text); padding-top:12px; border-top:1px solid var(--edge);}
+  .pred b{color:var(--gold); text-transform:uppercase; letter-spacing:.1em; font-size:10.5px; margin-right:6px;}
+  .pred.alt{margin-top:6px; padding-top:0; border-top:none; color:var(--faint); font-size:12.5px;}
+  .pred.alt b{color:var(--faint);}
+  .pred .call{color:var(--faint);}
+  .pred.hit .call{color:var(--good);}
+  .pred.miss .call{color:var(--bad);}
+
+  .recbook{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; margin-top:var(--s3);}
+  .rec{background:linear-gradient(165deg,var(--p3),var(--p1)); border:1px solid var(--edge); border-radius:14px; padding:18px 20px;}
+  .rec .k{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); display:block;}
+  .rec .v{font-family:var(--serif); font-size:1.4rem; color:var(--text); font-variant-numeric:tabular-nums; display:block; margin-top:6px;}
+  .rec .v.bad{color:var(--bad);}
+  .rec .v.gold{color:var(--gold);}
+  .rec .s{color:var(--dim); font-size:13.5px; line-height:1.6; margin:8px 0 0;}
+  .rec .s .bad{color:var(--bad); font-weight:700;}
+  .rec .award-name{font-family:var(--serif); color:var(--gold); font-size:1.05rem; display:block;}
+  @media(hover:hover) and (pointer:fine){
+    .matchup:hover{box-shadow:var(--sh3)}
+  }
+
+  .keystat{background:linear-gradient(170deg,var(--p2),var(--p1)); border:1px solid var(--edge); border-radius:11px; padding:14px 18px; margin-top:var(--s3); font-size:13.5px; color:var(--dim);}
+  .keystat b{color:var(--gold); font-weight:600;}
+
+  .pull{font-family:var(--serif); font-size:clamp(20px,3.6vw,32px); line-height:1.3; letter-spacing:-.02em; color:var(--text); border-left:2px solid var(--gold); padding-left:clamp(14px,3vw,26px); margin:var(--s4) 0 0; font-style:italic;}
+  .sig{font-family:var(--serif); font-style:italic; color:var(--gold); font-size:17px; margin-top:var(--s4); padding-top:var(--s2); border-top:1px solid var(--edge);}
+
+  footer{border-top:1px solid var(--edge); padding:var(--s4) 0 var(--s5); color:var(--faint); font-size:13.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  footer a{color:var(--gold)}
+
+  @media (max-width:720px){
+    .figs{grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px;}
+    .mrow{flex-wrap:wrap;}
+    .side.r{text-align:left;}
+    .vs{order:3; width:100%; text-align:left; padding:2px 0;}
+    .recbook{grid-template-columns:1fr;}
+    .pod{padding:14px 14px 16px;align-items:flex-start}
+    .pod-go{width:100%}
+    body{background-attachment:scroll}
+    .sitenav .links{width:100%}
+    .sitenav a{flex:1 1 auto;justify-content:center;padding:12px 8px}
+  }
+  .vhead{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:var(--s3);}
+  .vhead + .verdict{margin-top:6px;}
+  .divs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s3);}
+  .divs h3{color:var(--gold);font-size:18px;margin-bottom:10px;}
+  .shout{margin:var(--s3) 0 0;padding:0;list-style:none;}
+  .shout li{color:var(--dim);font-size:15px;line-height:1.6;padding:8px 0;border-bottom:1px solid var(--edge);}
+  .shout li b{color:var(--text);}
+  .bless{color:var(--dim);font-size:16px;margin-top:var(--s3);}
+  .tagline{font-family:var(--serif);color:var(--gold);font-size:19px;margin-top:var(--s2);}
+  @media (max-width:720px){ .divs{grid-template-columns:1fr;} }
+  .stdiv h3{color:var(--gold);font-size:18px;margin:0 0 12px;}
+  .srow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;column-gap:12px;row-gap:10px;align-items:center;
+    background:linear-gradient(165deg,var(--p2),var(--p1));border:1px solid var(--edge);border-left:3px solid var(--line);
+    border-radius:12px;padding:14px 16px;margin-bottom:10px;}
+  .srow.good{border-left-color:var(--good);} .srow.bad{border-left-color:var(--bad);}
+  .srow .rk{display:flex;flex-direction:column;align-items:center;line-height:1;}
+  .srow .rk .n{font-family:var(--serif);font-size:26px;color:var(--text);font-variant-numeric:tabular-nums;}
+  .srow .mv{font-size:10.5px;font-weight:700;margin-top:5px;letter-spacing:.02em;}
+  .srow .mv.up{color:var(--good);} .srow .mv.down{color:var(--bad);}
+  .srow .nm{font-family:var(--serif);font-size:18px;letter-spacing:-.01em;line-height:1.2;color:var(--text);}
+  .srow .mg{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:3px;}
+  .srow .rc{font-family:var(--serif);font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right;line-height:1;}
+  .srow .stk{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.1em;margin-top:6px;}
+  .srow .stk.w{color:var(--good);} .srow .stk.l{color:var(--bad);}
+  .srow .nums{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;}
+  .srow .nums span{background:#141C29;border:1px solid #1B2432;border-radius:8px;padding:6px 7px;min-width:0;
+    font-variant-numeric:tabular-nums;font-size:13px;color:var(--text);font-weight:600;line-height:1.3;}
+  .srow .nums i{display:block;font-style:normal;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;}
+  .srow .nums b{font-weight:600;} .srow .nums b.hi{color:var(--gold);} .srow .nums b.lo{color:var(--bad);}
+  .srow .tag2{grid-column:1 / -1;margin:0;color:var(--dim);font-size:13.5px;line-height:1.55;}
+  .skey{color:var(--faint);font-size:12px;margin:6px 0 0;}
+  @media (max-width:359px){ .srow .nums{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  .checkup{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; margin-top:var(--s3);}
+  .check .q{font-family:var(--serif); font-size:1.1rem; line-height:1.4; color:var(--text); display:block; margin-top:4px;}
+  .check .verdict-tag{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--gold); display:block; margin-top:10px;}
+  @media (max-width:720px){ .checkup{grid-template-columns:1fr;} }
+  .leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:var(--s3);}
+  .lcard{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:18px 18px 16px;border-top:2px solid var(--gold);display:flex;flex-direction:column;}
+  .lcard.good{border-top-color:var(--good);} .lcard.bad{border-top-color:var(--bad);}
+  .lhead{display:flex;flex-direction:column;gap:2px;margin-bottom:12px;}
+  .lhead .lt{font-family:var(--serif);font-size:19px;letter-spacing:-.01em;color:var(--text);}
+  .lhead .ls{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);}
+  .lrows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;}
+  .lrows li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:10px;row-gap:5px;align-items:baseline;}
+  .lrows .lr{font-family:var(--serif);font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums;}
+  .lrows .ln{font-size:13.5px;color:var(--text);font-weight:600;line-height:1.25;min-width:0;overflow-wrap:anywhere;}
+  .lrows .ln i,.lrows .lv i{display:block;font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;margin-top:2px;}
+  .lrows .lv{font-family:var(--serif);font-size:17px;color:var(--text);font-variant-numeric:tabular-nums;text-align:right;line-height:1.1;}
+  .lrows .lv i{letter-spacing:.06em;text-transform:none;}
+  .lrows .lbar{grid-column:2 / -1;height:4px;border-radius:3px;background:#1B2432;overflow:hidden;}
+  .lrows .lbar b{display:block;height:100%;border-radius:3px;background:var(--dim);opacity:.55;}
+  .lcard.gold li.top .lv,.lcard.gold li.top .lr{color:var(--gold);} .lcard.gold li.top .lbar b{background:var(--gold);opacity:1;}
+  .lcard.good li.top .lv,.lcard.good li.top .lr{color:var(--good);} .lcard.good li.top .lbar b{background:var(--good);opacity:1;}
+  .lcard.bad li.top .lv,.lcard.bad li.top .lr{color:var(--bad);} .lcard.bad li.top .lbar b{background:var(--bad);opacity:1;}
+  .lrows li.last{margin-top:6px;padding-top:10px;border-top:1px dashed var(--edge);}
+  .lrows li.last .lv,.lrows li.last .lr{color:var(--bad);} .lrows li.last .lbar b{background:var(--bad);opacity:.8;}
+  .lq{color:var(--dim);font-size:13px;line-height:1.55;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--edge);}
+  @media (max-width:900px){ .leaders{grid-template-columns:1fr;} }
+  .fn{color:var(--faint);font-size:13px;line-height:1.6;max-width:72ch;margin:var(--s3) 0 0;padding-left:12px;border-left:2px solid var(--line);}
+  .fn b{color:var(--gold);font-weight:700;}
+</style>
+</head>
+<body>
+<style>
+.rcpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:var(--s3)}
+.rcpt{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-top:2px solid var(--gold);border-radius:14px;padding:16px 18px 14px;box-shadow:var(--sh1);font:500 12.5px/1.5 ui-monospace,'SF Mono',Menlo,Consolas,monospace;color:var(--text);max-width:420px;width:100%;justify-self:center}
+.rcpt .rh{font:600 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.rcpt .rt{font:600 21px/1.2 var(--serif);margin:8px 0 2px;color:var(--text)}
+.rcpt .rw{font:500 12px/1.4 var(--sans);letter-spacing:.02em;color:var(--faint);margin-bottom:10px}
+.rcpt .ln{display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding:6px 0;color:var(--dim)}
+.rcpt .ln span:last-child{white-space:nowrap;color:var(--text)}
+.rcpt .tot{border-top:1px solid var(--gold);margin-top:2px;padding-top:8px;font-weight:700}
+.rcpt .tot span{color:var(--gold)!important}
+.rcpt .ft{margin-top:10px;font:400 13px/1.5 var(--sans);color:var(--dim)}
+.elim{margin-top:var(--s3);display:grid;gap:10px}
+.elim .e{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-left:3px solid var(--bad);border-radius:12px;padding:14px 16px}
+.elim .e .n{font:600 26px/1 var(--serif);color:var(--faint)}
+.elim .e b{display:block;font:600 17px/1.3 var(--serif);color:var(--text)}
+.elim .e i{font-style:normal;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.elim .e p{margin:6px 0 0;color:var(--dim);font-size:14.5px}
+.brk{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:auto auto;column-gap:34px;row-gap:16px;margin-top:var(--s3)}
+.bm{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:12px 14px;box-shadow:var(--sh1);position:relative;align-self:center}
+.bm .bl{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px}
+.bm .bt{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;padding:7px 0}
+.bm .bt+.bt{border-top:1px solid var(--line)}
+.bm .sd{font:600 15px/1 var(--serif);color:var(--gold);text-align:center}
+.bm .tn{font-size:14.5px;color:var(--text);line-height:1.25}
+.bm .tn i{display:block;font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:2px}
+.bm .pj{font-size:12px;color:var(--dim);white-space:nowrap}
+.bm .tbd .tn{color:var(--faint);font-style:italic}
+.bm .nt{margin-top:8px;font-size:12.5px;color:var(--dim);line-height:1.5}
+.bm.qf1{grid-column:1;grid-row:1}.bm.qf2{grid-column:1;grid-row:2}
+.bm.sf1{grid-column:2;grid-row:1}.bm.sf2{grid-column:2;grid-row:2}
+.bm.fin{grid-column:3;grid-row:1/3;border-color:var(--gold);box-shadow:var(--sh3)}
+.bm.fin .tro{font-size:34px;text-align:center;margin:4px 0 6px}
+.bm.qf1::after,.bm.qf2::after,.bm.sf1::after,.bm.sf2::after{content:'';position:absolute;right:-35px;top:50%;width:34px;border-top:1px solid var(--gold);opacity:.55}
+.ties{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:var(--s3)}
+.tie{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:16px 18px}
+.tie .tl{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.tie .tr{font:600 22px/1.2 var(--serif);color:var(--text);margin:4px 0 10px}
+.tie .row{display:grid;grid-template-columns:28px 1fr auto;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--text)}
+.tie .row .s{font:600 14px/1.3 var(--serif);color:var(--gold)}
+.tie .row .v{color:var(--dim);white-space:nowrap}
+.tie p{margin:10px 0 0;font-size:13.5px;color:var(--dim)}
+.rules{margin-top:var(--s3);font-size:14.5px;color:var(--dim)}
+.rules b{color:var(--text)}
+.purse{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:var(--s3)}
+.pz{background:linear-gradient(165deg,var(--p3),var(--p1));border:1px solid var(--edge);border-radius:14px;padding:16px;text-align:center}
+.pz .pi{font-size:26px}.pz .pa{font:600 30px/1.1 var(--serif);color:var(--gold);margin:6px 0 2px}
+.pz .pl{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.pz .pw{margin-top:8px;font-size:13px;color:var(--dim)}
+.pz.won{border-color:var(--good)}.pz.won .pa{color:var(--good)}
+@media(max-width:900px){.ties{grid-template-columns:1fr}.purse{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .brk{grid-template-columns:1fr;grid-template-rows:none;row-gap:14px}
+ .bm.qf1,.bm.qf2,.bm.sf1,.bm.sf2,.bm.fin{grid-column:1;grid-row:auto}
+ .bm.qf1::after,.bm.qf2::after,.bm.sf1::after,.bm.sf2::after{display:none}}
+@media(max-width:420px){.purse{grid-template-columns:1fr 1fr}.pz .pa{font-size:25px}}
+@media(min-width:901px){.checkup{grid-template-columns:repeat(2,minmax(0,1fr))!important}.checkup>:last-child:nth-child(odd){grid-column:1/-1}}
+.rcpts{grid-template-columns:repeat(2,minmax(0,1fr))}.rcpt{max-width:none}
+@media(max-width:700px){.rcpts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.tape{margin-top:var(--s3);background:linear-gradient(170deg,var(--p2),var(--p1));border:1px solid var(--gold);border-radius:17px;padding:clamp(14px,3vw,26px);box-shadow:var(--sh3)}
+.tape .r{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;align-items:center;text-align:center;padding:10px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.tape .r:first-child{border-top:0;font:600 clamp(18px,3.4vw,28px)/1.2 var(--serif)}
+.tape .r:first-child i{display:block;font:600 10.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.tape .l{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);line-height:1.4}
+.tape .v{font-size:15.5px;font-weight:600;color:var(--text)}.tape .hi{color:var(--gold)}
+</style>
+<div class="grain"></div>
+<div class="wrap">
+  <nav class="sitenav" aria-label="Site">
+    <a class="brand" href="/">Mohn Jadden</a>
+    <div class="links">
+      <a href="/">Home</a>
+      <a href="/the-franchise-2026-primer/">Primer</a>
+      <a class="here" href="/the-franchise-2026-recap/">Recap</a>
+      <a href="/the-franchise-2026-preseason/">Preseason</a>
+      <a href="/the-franchise-chronicle/">The Franchise</a>
+      <a href="/the-franchise-2026-draft-grades/">Draft Grades</a>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="kicker">The Franchise · Week 16 · Semifinals · By Mohn Jadden</div>
+    <h1>We Did<br>Warn You.</h1>
+    <p class="lede">Last week I told TJ and Chad about the 6 seed omen, and then I wished them both a good morning. They had the top two seeds, a week of rest, and a lead going into their final game of the weekend. They are now playing each other for $200. Dao and Team KAS are playing for the title, and only one of those names was on anybody’s list. <strong>IT HAPPENED AGAIN.</strong></p>
+  </header>
+  <div style="margin:0 0 8px">
+    <a class="pod" href="https://open.spotify.com/episode/7yfMEq6TcGLaKTGZmxzLxy" target="_blank" rel="noopener noreferrer">
+      <span class="pod-play" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg>
+      </span>
+      <span class="pod-copy">
+        <span class="k">Podcast version</span>
+        <strong>The Franchise — Week 16: They Weren’t Listening</strong>
+        <span class="m">The omen comes true, Monday night collects from TJ, and Mohn finds a second curse waiting for Dao in the final, on Black Hat Fantasy Football: Mohn Jadden’s Playbook.</span>
+      </span>
+      <span class="pod-go">Play on Spotify &rarr;</span>
+    </a>
+  </div>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Headline</div>
+      <h2>Both Byes Are Dead</h2>
+    </div>
+    <div class="panel"><p>Three times before this year, a 6 seed won its quarterfinal, and all three times <strong>both</strong> bye teams lost the next week. Make it four for four. Team KAS 136.14, Chad 123.80. D-Unit 114.98, TJ 105.74. The two best records left in the bracket got a week off to prepare and went 0–2.</p>
+    <p>Here’s the cruel part: they were both winning. Chad led when Sunday night kicked off, his kicker against three of Team KAS’s starters. Cam Little gave him 18.00, about all you can ask of a man’s foot. George Pickens scored 26.30. A night later TJ had the lead, Jameson Williams, and only Jahmyr Gibbs to survive. Gibbs scored twice before halftime. A year ago TJ stole the title on a Monday night. <strong>Monday came to collect.</strong></p></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Storyline Checkup</div>
+      <h2>Last Week, On The Record</h2>
+    </div>
+    <div class="checkup"><div class="rec check"><span class="k">Week 15 said</span><span class="q">“TJ, Chad: good morning.”</span><span class="verdict-tag">Verdict: good night</span><p class="s">I’d like it noted that I used my inside voice.</p></div><div class="rec check"><span class="k">Week 15 said</span><span class="q">“Mohn’s Pick, Revised: D-Unit. Sorry, Dao.”</span><span class="verdict-tag">Verdict: alive, no thanks to me</span><p class="s">I picked him and he scored 56.50 fewer points than the week before.</p></div><div class="rec check"><span class="k">Week 15 said</span><span class="q">“An opponent who has never beaten him in the playoffs.” (TJ, against Dao)</span><span class="verdict-tag">Verdict: still hasn’t</span><p class="s">2015, 2017, 2026. At least he’s consistent.</p></div><div class="rec check"><span class="k">Week 15 said</span><span class="q">“Yahoo watched that game and picked the other guy.” (Chad vs. Team KAS)</span><span class="verdict-tag">Verdict: Yahoo was right</span><p class="s">It took me a full day to type that.</p></div></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Scoreboard</div>
+      <h2>Two Leads, Two Comebacks</h2>
+    </div>
+    <div class="matchup"><div class="mrow">
+      <div class="side"><div class="team">D-Unit</div><div class="mgr">Dao</div><div class="score win">114.98</div></div>
+      <div class="vs">def.</div>
+      <div class="side r"><div class="team">Nico’d &amp; Dimed</div><div class="mgr">TJ</div><div class="score">105.74</div></div></div>
+      <div class="statlines"><div class="statline good"><span class="tag">Closer</span><span class="who">Jahmyr Gibbs <span class="ctx">FLEX · D-Unit · two TDs on Monday night</span></span><span class="pts">24.90</span></div><div class="statline good"><span class="tag">Boom</span><span class="who">Sean Tucker <span class="ctx">RB · Nico’d &amp; Dimed · a $0 pickup</span></span><span class="pts">24.40</span><span class="d">+7.15</span></div><div class="statline bad"><span class="tag">Bust</span><span class="who">Brock Purdy <span class="ctx">QB · Nico’d &amp; Dimed · three turnovers on his birthday</span></span><span class="pts">6.84</span><span class="d">−15.34</span></div><div class="statline bad"><span class="tag">Bust</span><span class="who">Parker Washington <span class="ctx">WR · D-Unit · one catch</span></span><span class="pts">0.90</span><span class="d">−14.30</span></div></div>
+      <span class="vhead">Verdict: Won Ugly, Won Anyway</span>
+      <p class="verdict">That’s the third-lowest score ever to win a semifinal. Last December Dao put up 114.58 in the playoffs and lost by 55.56; this December he put up 114.98 and he’s in the final. TJ wins by 0.16 with Jalen Coker in for Nico Collins, and Collins was the right call, which makes it worse. <strong>“Nico” is in the team name. Nico scored 2.90.</strong></p>
+      <div class="pred hit"><b>Yahoo, at kickoff</b>D-Unit by 27.19 <span class="call">— favorite won, by 9.24</span></div></div>    <div class="matchup"><div class="mrow">
+      <div class="side"><div class="team">Team KAS</div><div class="score win">136.14</div></div>
+      <div class="vs">def.</div>
+      <div class="side r"><div class="team">TEAM HoldMyCHUBBBA</div><div class="mgr">Chad</div><div class="score">123.80</div></div></div>
+      <div class="statlines"><div class="statline good"><span class="tag">Boom</span><span class="who">George Pickens <span class="ctx">FLEX · Team KAS · two TDs on Sunday night</span></span><span class="pts">26.30</span><span class="d">+12.43</span></div><div class="statline good"><span class="tag">Boom</span><span class="who">Ashton Jeanty <span class="ctx">RB · Team KAS</span></span><span class="pts">25.60</span><span class="d">+8.00</span></div><div class="statline bad"><span class="tag">Bust</span><span class="who">Cam Ward <span class="ctx">QB · CHUBBBA</span></span><span class="pts">11.80</span><span class="d">−10.20</span></div><div class="statline bad"><span class="tag">Hurt</span><span class="who">Kyle Monangai <span class="ctx">FLEX · CHUBBBA · knee, carted off</span></span><span class="pts">8.60</span><span class="d">−1.34</span></div></div>
+      <span class="vhead">Verdict: Check for a Pulse</span>
+      <p class="verdict">In Week 14 Chad beat this team by 42.60, and they made the playoffs anyway by 6.08 points on the season. You have to finish the job. Allen, Jeanty and Pickens scored 81.04; the other seven managed 55.10. Chad won his first four semifinals and has lost three straight since. <strong>He had them in the ground two weeks ago. He forgot the dirt.</strong></p>
+      <div class="pred hit"><b>Yahoo, at kickoff</b>Team KAS by 4.79 <span class="call">— favorite won, by 12.34</span></div></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Awards</div>
+      <h2>🏆 Weekly Hardware</h2>
+    </div>
+    <div class="rcpts"><div class="rcpt"><div class="rh">🪦 Award</div><div class="rt">The Frequent Victim</div><div class="rw">Chad, in years a 6 seed won its quarterfinal</div><div class="ln"><span>2014</span><span>out, by 96.66</span></div><div class="ln"><span>2022</span><span>out, by 0.68</span></div><div class="ln"><span>2025</span><span>out, by 24.38</span></div><div class="ln"><span>2026</span><span>out, by 12.34</span></div><div class="ln tot"><span>Survival rate</span><span>0 for 4</span></div><div class="ft">When a 6 seed gets loose in this league, somebody check on Chad.</div></div><div class="rcpt"><div class="rh">🏚️ Award</div><div class="rt">The Eviction Notice</div><div class="rw">Team KAS</div><div class="ln"><span>Lifetime vs. Rob, before the playoffs</span><span>4–11</span></div><div class="ln"><span>Beat him</span><span>by 10.10</span></div><div class="ln"><span>Lifetime vs. Chad, before Sunday</span><span>5–11</span></div><div class="ln"><span>Beat him</span><span>by 12.34</span></div><div class="ln tot"><span>Lifetime vs. Dao</span><span>4–10</span></div><div class="ft">Two landlords down. One to go.</div></div><div class="rcpt"><div class="rh">🕯️ Award</div><div class="rt">Nine Out of Ten</div><div class="rw">D-Unit · Dao</div><div class="ln"><span>Projected</span><span>165.35</span></div><div class="ln"><span>Scored</span><span>114.98</span></div><div class="ln"><span>Starters who missed projection</span><span>9 of 10</span></div><div class="ln"><span>The one who didn’t</span><span>Bucs defense</span></div><div class="ln tot"><span>Result</span><span>In the final</span></div><div class="ft">The whole band missed the gig and he still got an encore.</div></div><div class="rcpt"><div class="rh">📉 Award</div><div class="rt">Getting Warmer</div><div class="rw">TJ vs. Dao, playoffs only</div><div class="ln"><span>2015</span><span>lost by 21.76</span></div><div class="ln"><span>2017</span><span>lost by 11.32</span></div><div class="ln"><span>2026</span><span>lost by 9.24</span></div><div class="ln tot"><span>Career record</span><span>0–3</span></div><div class="ft">Closer every time. At this rate he gets him sometime in the 2030s.</div></div></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Door Shuts</div>
+      <h2>🚪 The Eliminated</h2>
+    </div>
+    <div class="elim"><div class="e"><span class="n">1</span><div><b>Nico’d &amp; Dimed</b><i>TJ · 18–10</i><p>The title defense is over, and Eric is still the only manager who’s ever gone back-to-back. TJ didn’t have Bijan Robinson, and that’s nobody’s fault. Purdy, Trey McBride and Collins combining for 12.94 is a crime scene. His leading scorer was Sean Tucker, who cost him nothing. First 1 seed of his life, one game, and the same guy who knocked him out in 2015 and 2017.</p></div></div><div class="e"><span class="n">2</span><div><b>TEAM HoldMyCHUBBBA</b><i>Chad · 18–10</i><p>Best head-to-head record in the league at 10–4. Second straight year he earned a bye and lost the first game he played. No single bench swap saves him, so he can’t even blame himself properly. He’s 9–9 in playoff games now: four finals, one title, and a perfectly balanced sense of dread.</p></div></div></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">The Playoffs · Weeks 15–17</div>
+      <h2>🏈 The Bracket</h2>
+    </div>
+    <div class="brk"><div class="bm qf1"><div class="bl">Quarterfinal · Final</div><div class="bt"><span class="sd">4</span><span class="tn">D-Unit<i>Dao</i></span><span class="pj"><b style="color:var(--good);font-weight:700">171.48</b></span></div><div class="bt"><span class="sd">5</span><span class="tn">The McClusterfucks<i>Eric</i></span><span class="pj">99.90</span></div><div class="nt">The easy one.</div></div><div class="bm qf2"><div class="bl">Quarterfinal · Final</div><div class="bt"><span class="sd">3</span><span class="tn">Ken You Not Pickett<i>Rob</i></span><span class="pj">116.04</span></div><div class="bt"><span class="sd">6</span><span class="tn">Team KAS</span><span class="pj"><b style="color:var(--good);font-weight:700">126.14</b></span></div><div class="nt">The one that started all this.</div></div><div class="bm sf1"><div class="bl">Semifinal · Final</div><div class="bt"><span class="sd">1</span><span class="tn">Nico’d &amp; Dimed<i>TJ</i></span><span class="pj">105.74</span></div><div class="bt"><span class="sd">4</span><span class="tn">D-Unit<i>Dao</i></span><span class="pj"><b style="color:var(--good);font-weight:700">114.98</b></span></div><div class="nt">Decided Monday night.</div></div><div class="bm sf2"><div class="bl">Semifinal · Final</div><div class="bt"><span class="sd">2</span><span class="tn">TEAM HoldMyCHUBBBA<i>Chad</i></span><span class="pj">123.80</span></div><div class="bt"><span class="sd">6</span><span class="tn">Team KAS</span><span class="pj"><b style="color:var(--good);font-weight:700">136.14</b></span></div><div class="nt">Decided Sunday night.</div></div><div class="bm fin"><div class="bl">Final · Week 17</div><div class="tro">🏆</div><div class="bt"><span class="sd">4</span><span class="tn">D-Unit<i>Dao</i></span><span class="pj">155.59</span></div><div class="bt"><span class="sd">6</span><span class="tn">Team KAS</span><span class="pj">128.52</span></div><div class="nt">$1,200 to the winner, $400 to the loser.</div></div></div>
+    <p class="rules"><b>For $200:</b> TJ vs. Chad for third, Yahoo has TJ by 11.03. TJ knocked Chad out of last year’s semifinal; Chad won their only meeting this season, 123.42–121.06. Final and third-place numbers are Yahoo’s projections as of Tuesday morning.</p>
+    <div class="keystat"><b>The 6 Seed File, now closed.</b> Four 6 seeds have won a quarterfinal: 2014, 2022, 2025 and 2026. All four made the final, and all four years both bye teams lost their semifinal. The first three went 1–2 once they got there.</div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Championship Week</div>
+      <h2>🥊 The Final: Tale of the Tape</h2>
+    </div>
+    <div class="tape"><div class="r"><span>D-Unit<i>Dao</i></span><span class="l">vs.</span><span>Team KAS</span></div><div class="r"><span class="v">4</span><span class="l">Seed</span><span class="v">6</span></div><div class="r"><span class="v hi">17–11</span><span class="l">Record</span><span class="v">13–15</span></div><div class="r"><span class="v hi">2,055.60 (1st)</span><span class="l">Regular-season points</span><span class="v">1,703.82 (6th)</span></div><div class="r"><span class="v hi">Fifth</span><span class="l">Trip to the final</span><span class="v">First</span></div><div class="r"><span class="v hi">2019, 2021</span><span class="l">Titles</span><span class="v">None</span></div><div class="r"><span class="v hi">12–8</span><span class="l">Playoff games</span><span class="v">2–2</span></div><div class="r"><span class="v hi">10</span><span class="l">All-time head-to-head</span><span class="v">4</span></div><div class="r"><span class="v">108.72</span><span class="l">Their only game this year, Week 4</span><span class="v hi">112.62</span></div><div class="r"><span class="v hi">155.59</span><span class="l">Yahoo projection</span><span class="v">128.52</span></div></div>
+    <div class="panel"><p>On paper this is a mugging. Dao made the final in 2017, 2019, 2021 and 2023, he’s been through the commissioner and the defending champ to get back, and a win makes him the only manager besides Eric with more than two titles. Team KAS had never won a playoff game until this month and could be a champion with a losing record.</p><p>But I went digging, and Dao has taken this exact road before. In 2017 he beat Eric in the quarterfinal, beat TJ in the semifinal, and walked into the final. <strong>He lost it by 35.38.</strong> To Chad, of all people.</p><p>Now find the one gold number on the right side of that table. <strong>They’ve played once this year. Dao lost.</strong></p></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Who Wins It All</div>
+      <h2>🔮 Mohn’s Pick, Final Answer</h2>
+    </div>
+    <div class="panel"><p><b>D-Unit. Again.</b> My first pick lost by 71.58. My second lost 56.50 points off his score in a week and needed Monday night to survive. A responsible man would stop picking. <strong>Team KAS, you’re welcome.</strong></p></div>
+  </section>
+  <section class="act">
+    <div class="narrow">
+      <div class="kicker">Mohn’s Closing Thought</div>
+      <p class="pull">The regular season tells you who’s good. The playoffs only tell you who’s left.</p>
+      <p class="bless"><b style="color:var(--text)">Special Shoutouts:</b></p>
+      <ul class="shout">
+        <li><b>TJ</b>, for beating Dao in Week 14, costing him the bye, and giving him an extra round to warm up.</li>
+        <li><b>Chad</b>, for getting 18.00 points out of a kicker and still needing 12.35 more.</li>
+        <li><b>Dao</b>, for knocking out the only four-time champ and the defending champ, and getting my endorsement as a thank-you.</li>
+        <li><b>Team KAS</b>, for being so far down the list of threats that nobody even bothered to be scared.</li>
+      </ul>
+      <p class="bless">May your starters stay healthy, your bench stay quiet, and your opponent pick up the guy you just cut.</p>
+      <p class="tagline">The Franchise Recap: one more week, then somebody gets to be unbearable until September.</p>
+      <p class="sig">Mohn Jadden — Keeping it real for a while</p>
+    </div>
+  </section>
+  <footer>
+    <span>The Franchise · Week 16, 2026 · Compiled by Mohn Jadden.</span>
+    <span><a href="/the-franchise-2026-recap/">All recaps</a> · <a href="/the-franchise-2026-recap/week-15/">Week 15 recap</a></span>
+  </footer>
+</div>
+</body>
+</html>
